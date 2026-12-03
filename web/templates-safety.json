@@ -1,0 +1,49 @@
+{
+  "category": "safety",
+  "templates": [
+    {"id":"safety-shock-24","name":"当心触电","category":"safety","tape_mm":24,"keywords":["触电","高压","电","危险","警示","配电箱","带电","电力"],
+      "document": {"schema_version":1,"width_mm":72,"height_mm":18,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"f1","type":"frame","x_mm":2,"y_mm":0.3,"width_mm":68,"height_mm":17.4,"rotation":0,"frame_id":"hazard","stroke_mm":0.5,"corner_mm":2.2},
+        {"id":"s2","type":"symbol","x_mm":5.6,"y_mm":3.5,"width_mm":11,"height_mm":11,"rotation":0,"symbol_id":"high-voltage"},
+        {"id":"t3","type":"text","x_mm":18.4,"y_mm":3.4,"width_mm":48.4,"height_mm":6.6,"rotation":0,"text":"当心触电","font_size_mm":5.4,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"letter_spacing_mm":0.8},
+        {"id":"t4","type":"text","x_mm":18.4,"y_mm":10.2,"width_mm":48.4,"height_mm":4.0,"rotation":0,"text":"非专业人员禁止操作","font_size_mm":2.8,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false}
+      ],
+      "table_groups": []}},
+    {"id":"safety-noswitch-36","name":"禁止合闸","category":"safety","tape_mm":36,"keywords":["禁止","合闸","检修","有人工作","停电","警示","挂牌","上锁"],
+      "document": {"schema_version":1,"width_mm":110,"height_mm":27,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"t1","type":"text","x_mm":2,"y_mm":0.6,"width_mm":78,"height_mm":14,"rotation":0,"text":"禁止合闸","font_size_mm":10,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"invert_text":true,"letter_spacing_mm":1.5},
+        {"id":"t2","type":"text","x_mm":2,"y_mm":15.4,"width_mm":78,"height_mm":11,"rotation":0,"text":"有人工作","font_size_mm":8,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"letter_spacing_mm":1.2},
+        {"id":"s3","type":"symbol","x_mm":82,"y_mm":1,"width_mm":25,"height_mm":25,"rotation":0,"symbol_id":"no-switching"}
+      ],
+      "table_groups": []}},
+    {"id":"safety-hot-12","name":"当心高温","category":"safety","tape_mm":12,"keywords":["高温","烫","发热","警示","设备","当心","烫伤"],
+      "document": {"schema_version":1,"width_mm":46,"height_mm":9.8,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"s1","type":"symbol","x_mm":2,"y_mm":0.6,"width_mm":8.6,"height_mm":8.6,"rotation":0,"symbol_id":"hot-surface"},
+        {"id":"t2","type":"text","x_mm":11.4,"y_mm":0.4,"width_mm":32.6,"height_mm":5.2,"rotation":0,"text":"当心高温","font_size_mm":4,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"letter_spacing_mm":0.4},
+        {"id":"t3","type":"text","x_mm":11.4,"y_mm":5.8,"width_mm":32.6,"height_mm":3.4,"rotation":0,"text":"表面烫手 勿触摸","font_size_mm":2.2,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false}
+      ],
+      "table_groups": []}},
+    {"id":"safety-fragile-18","name":"易碎轻放","category":"safety","tape_mm":18,"keywords":["易碎","轻放","向上","防潮","搬运","包装","小心轻放","玻璃","快递"],
+      "document": {"schema_version":1,"width_mm":76,"height_mm":15.2,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"s1","type":"symbol","x_mm":2,"y_mm":1.2,"width_mm":12.8,"height_mm":12.8,"rotation":0,"symbol_id":"fragile"},
+        {"id":"s2","type":"symbol","x_mm":15.4,"y_mm":1.2,"width_mm":12.8,"height_mm":12.8,"rotation":0,"symbol_id":"this-way-up"},
+        {"id":"s3","type":"symbol","x_mm":28.8,"y_mm":1.2,"width_mm":12.8,"height_mm":12.8,"rotation":0,"symbol_id":"keep-dry"},
+        {"id":"t4","type":"text","x_mm":43,"y_mm":1.8,"width_mm":31,"height_mm":6.6,"rotation":0,"text":"易碎物品","font_size_mm":5,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"letter_spacing_mm":0.5},
+        {"id":"t5","type":"text","x_mm":43,"y_mm":8.8,"width_mm":31,"height_mm":3.8,"rotation":0,"text":"小心轻放 · 向上 · 防潮","font_size_mm":2.8,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false}
+      ],
+      "table_groups": []}},
+    {"id":"safety-extinguisher-9","name":"灭火器位置","category":"safety","tape_mm":9,"keywords":["灭火器","消防","位置","指示","安全","消防器材","灭火","箭头"],
+      "document": {"schema_version":1,"width_mm":44,"height_mm":7,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"s1","type":"symbol","x_mm":2,"y_mm":0.3,"width_mm":6.4,"height_mm":6.4,"rotation":0,"symbol_id":"fire-extinguisher"},
+        {"id":"t2","type":"text","x_mm":9.2,"y_mm":0.3,"width_mm":17,"height_mm":6.4,"rotation":0,"text":"灭火器","font_size_mm":3.6,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"invert_text":true},
+        {"id":"s3","type":"symbol","x_mm":27,"y_mm":1,"width_mm":5,"height_mm":5,"rotation":0,"symbol_id":"arrow-right"},
+        {"id":"t4","type":"text","x_mm":32.4,"y_mm":0.3,"width_mm":9.6,"height_mm":6.4,"rotation":0,"text":"在此","font_size_mm":3,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true}
+      ],
+      "table_groups": []}}
+  ]
+}

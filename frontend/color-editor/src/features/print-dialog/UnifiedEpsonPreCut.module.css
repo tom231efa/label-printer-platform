@@ -1,0 +1,22 @@
+.previewPadFrame {
+  display: inline-flex;
+  align-items: stretch;
+  max-width: 100%;
+  background: #ffffff;
+  border: 1px solid var(--ce-stroke-strong, var(--stroke-strong, #d1d1d1));
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.14);
+}
+
+.previewPadFrame > img {
+  border: 0;
+  box-shadow: none;
+  min-width: 0;
+}
+
+.previewLeadPad {
+  display: block;
+  flex: 0 0 auto;
+  background: repeating-linear-gradient(135deg, #f5f7fa 0, #f5f7fa 4px, #e8edf3 4px, #e8edf3 8px);
+  border-right: 1px dashed var(--ce-stroke-strong, #8a8886);
+  box-sizing: border-box;
+}

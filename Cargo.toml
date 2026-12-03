@@ -1,0 +1,49 @@
+[workspace]
+members = [".", "crates/lp-agent-proto", "crates/lp-agent"]
+default-members = ["."]
+resolver = "3"
+
+[package]
+name = "label-printer-platform"
+version = "0.5.0-beta.1"
+edition = "2024"
+rust-version = "1.89"
+license = "MIT"
+publish = false
+
+[dependencies]
+anyhow = "1.0.105"
+axum = "0.8.9"
+base64 = "0.23.1"
+futures-util = { version = "0.3.34", default-features = false, features = ["sink", "std"] }
+hyper = { version = "1.13.0", default-features = false, features = ["http1", "server"] }
+hyper-util = { version = "0.1.21", default-features = false, features = ["tokio"] }
+lp-agent-proto = { path = "crates/lp-agent-proto" }
+tokio-tungstenite = { version = "0.30.0", default-features = false, features = ["handshake"] }
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg", "gif", "bmp", "tiff", "webp"] }
+calamine = "0.38.0"
+csv = "1.4.0"
+cfb = "0.16.0"
+encoding_rs = "0.8.44"
+flate2 = "1.1.11"
+quick-xml = "0.42.0"
+zip = { version = "9.9.0", default-features = false, features = ["deflate"] }
+pdf-writer = "0.15.0"
+rust_xlsxwriter = "0.104.0"
+rxing = { git = "https://github.com/rxing-core/rxing", rev = "1ccd966a82189c2fe3a54ebd5a1fd57ae582e087", default-features = false, features = ["encoders", "decoders", "full_barcode_format_support", "encoding_rs", "multi_barcode_readers"] }
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls"] }
+rusqlite = { version = "0.43.0", features = ["bundled"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+sha2 = "0.11.2"
+tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread", "net", "io-util", "time", "signal", "sync"] }
+uuid = { version = "1.29.3", features = ["v4"] }
+
+[dev-dependencies]
+tokio = { version = "1.54.1", features = ["test-util"] }
+tokio-tungstenite = { version = "0.30.0", default-features = false, features = ["connect", "handshake"] }
+tower = { version = "0.5.3", features = ["util"] }
+
+[profile.release]
+strip = true
+lto = "thin"

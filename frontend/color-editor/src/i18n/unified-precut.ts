@@ -1,0 +1,18 @@
+export const UNIFIED_PRECUT_LABELS_ZH_CN: Readonly<Record<string, string>> = {
+  "uPrint.cut.prePrintCut": "打印前裁切",
+  "uPrint.cut.prePrintCutTip": "裁掉带头空白",
+  "uPrint.epson.prePrintCutUnsupported": "当前耗材不支持关闭打印前裁切",
+  "uPrint.preview.preCutOn": "打印前裁切",
+  "uPrint.preview.preCutOnTip": "开始打印前先裁掉带头空白",
+  "uPrint.preview.preCutSettingOn": "已开打印前裁切",
+  "uPrint.preview.preCutSettingOnTip": "按实际分派决定是否先裁切",
+  "uPrint.preview.preCutOff": "打印前不裁切",
+  "uPrint.preview.preCutPadTip": "前端补空白 {pad}",
+  "uPrint.preview.preCutPadMaxTip": "前端最多补空白 {pad}",
+  "uPrint.preview.preCutNoPadTip": "前端空白已够，不会先裁切",
+  "uPrint.preview.printAreaTipPreCutPad": "图像 {image} + 前端补空白 {pad}",
+  "uPrint.preview.printAreaTipPreCutPadMax": "图像 {image} + 前端最多补空白 {pad}",
+  "uPrint.preview.sizeMmMax": "最多 {width} × {height} mm",
+  "uPrint.preview.sizeInMax": "最多 {width} × {height} in",
+  "uPrint.preview.estimatedUsageMax": "预计耗材最多 {length}",
+};

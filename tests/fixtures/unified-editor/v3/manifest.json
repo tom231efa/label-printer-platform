@@ -1,0 +1,1922 @@
+{
+  "schema_version": 3,
+  "generator": "node tests/fixtures/unified-editor/generate-v3-fixtures.mjs",
+  "count": 186,
+  "fixtures": [
+    {
+      "file": "golden-v1/01-text-effects-all9.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-01-text-effects-all9",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 9,
+      "group_count": 1,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/02-text-modes-arc-vertical.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-02-text-modes-arc-vertical",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 9,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/03-datetime-and-sequence.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-03-datetime-and-sequence",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/04-shapes-patterns-all10.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-04-shapes-patterns-all10",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 11,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/05-lines-styles-caps.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-05-lines-styles-caps",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 7,
+      "group_count": 1,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/06-frames-batch-a.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-06-frames-batch-a",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 10,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/07-frames-batch-b.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-07-frames-batch-b",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 10,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/08-symbols-all10-packs.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-08-symbols-all10-packs",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 21,
+      "group_count": 1,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/09-images-crop-key-mirror.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-09-images-crop-key-mirror",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/10-barcodes-1d-2d-mm.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-10-barcodes-1d-2d-mm",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/11-table-merged-borders-cells.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-11-table-merged-borders-cells",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 12,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/12-cable-wrap-layout.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-12-cable-wrap-layout",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/13-cable-flag-layout.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-13-cable-flag-layout",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/14-mirror-portrait-auto.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-14-mirror-portrait-auto",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 7,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/15-asymmetric-dpi-720x360.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-15-asymmetric-dpi-720x360",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 10,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/16-omitted-invert-text-defaults.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-16-omitted-invert-text-defaults",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 11,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/17-omitted-shapes-table-defaults.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-17-omitted-shapes-table-defaults",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 18,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v1/18-table-cell-barcode-mm.json",
+      "source_kind": "golden_v1",
+      "source_id": "v1-18-table-cell-barcode-mm",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 8,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/01-fullcolor-solid-bg-text-deco--convert-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-01-fullcolor-solid-bg-text-deco",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/01-fullcolor-solid-bg-text-deco--convert-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-01-fullcolor-solid-bg-text-deco",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/01-fullcolor-solid-bg-text-deco--remove-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-01-fullcolor-solid-bg-text-deco",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/01-fullcolor-solid-bg-text-deco--remove-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-01-fullcolor-solid-bg-text-deco",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/01-fullcolor-solid-bg-text-deco.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-01-fullcolor-solid-bg-text-deco",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/02-fullcolor-pattern-bg-all-shapes--convert-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-02-fullcolor-pattern-bg-all-shapes",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 8,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/02-fullcolor-pattern-bg-all-shapes--convert-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-02-fullcolor-pattern-bg-all-shapes",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 8,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/02-fullcolor-pattern-bg-all-shapes--remove-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-02-fullcolor-pattern-bg-all-shapes",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/02-fullcolor-pattern-bg-all-shapes--remove-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-02-fullcolor-pattern-bg-all-shapes",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/02-fullcolor-pattern-bg-all-shapes.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-02-fullcolor-pattern-bg-all-shapes",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 8,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/03-fullcolor-image-bg-vertical--convert-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-03-fullcolor-image-bg-vertical",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/03-fullcolor-image-bg-vertical--convert-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-03-fullcolor-image-bg-vertical",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/03-fullcolor-image-bg-vertical--remove-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-03-fullcolor-image-bg-vertical",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/03-fullcolor-image-bg-vertical--remove-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-03-fullcolor-image-bg-vertical",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/03-fullcolor-image-bg-vertical.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-03-fullcolor-image-bg-vertical",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-bg-01"
+      ]
+    },
+    {
+      "file": "golden-v2/04-fullcolor-stickers-palettes--convert-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-04-fullcolor-stickers-palettes",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/04-fullcolor-stickers-palettes--convert-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-04-fullcolor-stickers-palettes",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/04-fullcolor-stickers-palettes--remove-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-04-fullcolor-stickers-palettes",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/04-fullcolor-stickers-palettes--remove-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-04-fullcolor-stickers-palettes",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/04-fullcolor-stickers-palettes.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-04-fullcolor-stickers-palettes",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/05-fullcolor-image-masks-all8--convert-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-05-fullcolor-image-masks-all8",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 8,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-badge-02",
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "golden-v2/05-fullcolor-image-masks-all8--convert-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-05-fullcolor-image-masks-all8",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 8,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-badge-02",
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "golden-v2/05-fullcolor-image-masks-all8--remove-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-05-fullcolor-image-masks-all8",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/05-fullcolor-image-masks-all8--remove-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-05-fullcolor-image-masks-all8",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/05-fullcolor-image-masks-all8.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-05-fullcolor-image-masks-all8",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 8,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-badge-02",
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "golden-v2/06-fullcolor-image-filters-all6--convert-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-06-fullcolor-image-filters-all6",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "golden-v2/06-fullcolor-image-filters-all6--convert-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-06-fullcolor-image-filters-all6",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "golden-v2/06-fullcolor-image-filters-all6--remove-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-06-fullcolor-image-filters-all6",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/06-fullcolor-image-filters-all6--remove-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-06-fullcolor-image-filters-all6",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/06-fullcolor-image-filters-all6.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-06-fullcolor-image-filters-all6",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "golden-v2/07-fullcolor-mixed-colors-downgrade--convert-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-07-fullcolor-mixed-colors-downgrade",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 9,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "golden-v2/07-fullcolor-mixed-colors-downgrade--convert-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-07-fullcolor-mixed-colors-downgrade",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 9,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "golden-v2/07-fullcolor-mixed-colors-downgrade--remove-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-07-fullcolor-mixed-colors-downgrade",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/07-fullcolor-mixed-colors-downgrade--remove-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-07-fullcolor-mixed-colors-downgrade",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/07-fullcolor-mixed-colors-downgrade.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-07-fullcolor-mixed-colors-downgrade",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 9,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "golden-v2/08-fullcolor-narrow-9mm-zero-impact--convert-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-08-fullcolor-narrow-9mm-zero-impact",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/08-fullcolor-narrow-9mm-zero-impact--convert-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-08-fullcolor-narrow-9mm-zero-impact",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/08-fullcolor-narrow-9mm-zero-impact--remove-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-08-fullcolor-narrow-9mm-zero-impact",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/08-fullcolor-narrow-9mm-zero-impact--remove-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-08-fullcolor-narrow-9mm-zero-impact",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/08-fullcolor-narrow-9mm-zero-impact.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-08-fullcolor-narrow-9mm-zero-impact",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/09-bicolor-ql62-full-featured--convert-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-09-bicolor-ql62-full-featured",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 8,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-badge-02",
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "golden-v2/09-bicolor-ql62-full-featured--remove-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-09-bicolor-ql62-full-featured",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/09-bicolor-ql62-full-featured.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-09-bicolor-ql62-full-featured",
+      "transform": "direct",
+      "color_mode": "bicolor_black_red",
+      "object_count": 8,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-badge-02",
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "golden-v2/10-bicolor-ql62-vertical-solid-red--convert-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-10-bicolor-ql62-vertical-solid-red",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/10-bicolor-ql62-vertical-solid-red--remove-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-10-bicolor-ql62-vertical-solid-red",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/10-bicolor-ql62-vertical-solid-red.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-10-bicolor-ql62-vertical-solid-red",
+      "transform": "direct",
+      "color_mode": "bicolor_black_red",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/11-fullcolor-migration-parity-edges--convert-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-11-fullcolor-migration-parity-edges",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 10,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "golden-v2/11-fullcolor-migration-parity-edges--convert-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-11-fullcolor-migration-parity-edges",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 10,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "golden-v2/11-fullcolor-migration-parity-edges--remove-bicolor.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-11-fullcolor-migration-parity-edges",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/11-fullcolor-migration-parity-edges--remove-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-11-fullcolor-migration-parity-edges",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 1,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/11-fullcolor-migration-parity-edges.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-11-fullcolor-migration-parity-edges",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 10,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "golden-v2/12-bicolor-opacity-zero-and-edges--convert-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-12-bicolor-opacity-zero-and-edges",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 10,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-badge-02",
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "golden-v2/12-bicolor-opacity-zero-and-edges--remove-mono.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-12-bicolor-opacity-zero-and-edges",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "golden-v2/12-bicolor-opacity-zero-and-edges.json",
+      "source_kind": "golden_v2",
+      "source_id": "v2-12-bicolor-opacity-zero-and-edges",
+      "transform": "direct",
+      "color_mode": "bicolor_black_red",
+      "object_count": 10,
+      "group_count": 0,
+      "asset_references": [
+        "asset-fixture-badge-02",
+        "asset-fixture-photo-01"
+      ]
+    },
+    {
+      "file": "synthetic/full-contract-v3--convert-bicolor.json",
+      "source_kind": "synthetic_v3",
+      "source_id": "synthetic-full-contract-v3",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 10,
+      "group_count": 2,
+      "asset_references": [
+        "sha256_cell_contract_03",
+        "sha256_obj_contract_02"
+      ]
+    },
+    {
+      "file": "synthetic/full-contract-v3--convert-mono.json",
+      "source_kind": "synthetic_v3",
+      "source_id": "synthetic-full-contract-v3",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 10,
+      "group_count": 2,
+      "asset_references": [
+        "sha256_cell_contract_03",
+        "sha256_obj_contract_02"
+      ]
+    },
+    {
+      "file": "synthetic/full-contract-v3--remove-bicolor.json",
+      "source_kind": "synthetic_v3",
+      "source_id": "synthetic-full-contract-v3",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 2,
+      "group_count": 2,
+      "asset_references": [
+        "sha256_cell_contract_03"
+      ]
+    },
+    {
+      "file": "synthetic/full-contract-v3--remove-mono.json",
+      "source_kind": "synthetic_v3",
+      "source_id": "synthetic-full-contract-v3",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 1,
+      "group_count": 0,
+      "asset_references": [
+        "sha256_cell_contract_03"
+      ]
+    },
+    {
+      "file": "synthetic/full-contract-v3.json",
+      "source_kind": "synthetic_v3",
+      "source_id": "synthetic-full-contract-v3",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 10,
+      "group_count": 2,
+      "asset_references": [
+        "sha256_bg_contract_01",
+        "sha256_cell_contract_03",
+        "sha256_obj_contract_02"
+      ]
+    },
+    {
+      "file": "synthetic/text-autofit-v3--convert-bicolor.json",
+      "source_kind": "synthetic_v3",
+      "source_id": "synthetic-text-autofit-v3",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "synthetic/text-autofit-v3--convert-mono.json",
+      "source_kind": "synthetic_v3",
+      "source_id": "synthetic-text-autofit-v3",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "synthetic/text-autofit-v3--remove-bicolor.json",
+      "source_kind": "synthetic_v3",
+      "source_id": "synthetic-text-autofit-v3",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "synthetic/text-autofit-v3--remove-mono.json",
+      "source_kind": "synthetic_v3",
+      "source_id": "synthetic-text-autofit-v3",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "synthetic/text-autofit-v3.json",
+      "source_kind": "synthetic_v3",
+      "source_id": "synthetic-text-autofit-v3",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-address--convert-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-address",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-address--convert-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-address",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-address--remove-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-address",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-address--remove-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-address",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-address.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-address",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-cable-tag--convert-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-cable-tag",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-cable-tag--convert-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-cable-tag",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-cable-tag--remove-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-cable-tag",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 1,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-cable-tag--remove-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-cable-tag",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 1,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-cable-tag.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-cable-tag",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-event-badge--convert-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-event-badge",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-event-badge--remove-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-event-badge",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-event-badge.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-event-badge",
+      "transform": "direct",
+      "color_mode": "bicolor_black_red",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-fragile--convert-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-fragile",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-fragile--remove-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-fragile",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 1,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-fragile.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-fragile",
+      "transform": "direct",
+      "color_mode": "bicolor_black_red",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-freezer-date--convert-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-freezer-date",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-freezer-date--convert-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-freezer-date",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-freezer-date--remove-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-freezer-date",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-freezer-date--remove-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-freezer-date",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-freezer-date.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-freezer-date",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-gift-tag--convert-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-gift-tag",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-gift-tag--convert-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-gift-tag",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-gift-tag--remove-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-gift-tag",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-gift-tag--remove-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-gift-tag",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-gift-tag.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-gift-tag",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-maintenance--convert-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-maintenance",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-maintenance--remove-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-maintenance",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-maintenance.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-maintenance",
+      "transform": "direct",
+      "color_mode": "bicolor_black_red",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-name-tag--convert-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-name-tag",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-name-tag--convert-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-name-tag",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-name-tag--remove-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-name-tag",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-name-tag--remove-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-name-tag",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-name-tag.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-name-tag",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-price-tag--convert-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-price-tag",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-price-tag--convert-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-price-tag",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-price-tag--remove-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-price-tag",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-price-tag--remove-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-price-tag",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-price-tag.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-price-tag",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-shelf-location--convert-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-shelf-location",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 7,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-shelf-location--remove-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-shelf-location",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-shelf-location.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-shelf-location",
+      "transform": "direct",
+      "color_mode": "bicolor_black_red",
+      "object_count": 7,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-spice-jar--convert-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-spice-jar",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-spice-jar--convert-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-spice-jar",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-spice-jar--remove-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-spice-jar",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-spice-jar--remove-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-spice-jar",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-spice-jar.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-spice-jar",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-storage-box--convert-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-storage-box",
+      "transform": "convert_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-storage-box--convert-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-storage-box",
+      "transform": "convert_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-storage-box--remove-bicolor.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-storage-box",
+      "transform": "remove_to_bicolor_black_red",
+      "color_mode": "bicolor_black_red",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-storage-box--remove-mono.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-storage-box",
+      "transform": "remove_to_monochrome",
+      "color_mode": "monochrome",
+      "object_count": 0,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-color/template-storage-box.json",
+      "source_kind": "builtin_color_template",
+      "source_id": "template-storage-box",
+      "transform": "direct",
+      "color_mode": "full_color",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/archive-archive-box-62x100.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "archive:archive-box-62x100",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 27,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/archive-archive-cd-58dia.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "archive:archive-cd-58dia",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/archive-archive-code-18.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "archive:archive-code-18",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/archive-archive-folder-12.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "archive:archive-folder-12",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/archive-archive-folder-18.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "archive:archive-folder-18",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/archive-archive-secret-12.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "archive:archive-secret-12",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/archive-archive-spine-36.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "archive:archive-spine-36",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 7,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/asset-asset-card-62x29.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "asset:asset-card-62x29",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 16,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/asset-asset-mini-12.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "asset:asset-mini-12",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/asset-asset-qr-18.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "asset:asset-qr-18",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/asset-asset-rfid-100x50.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "asset:asset-rfid-100x50",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 8,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/asset-asset-tag-24.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "asset:asset-tag-24",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 9,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/cable-cable-device-9.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "cable:cable-device-9",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/cable-cable-ends-12.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "cable:cable-ends-12",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/cable-cable-fiber-6.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "cable:cable-fiber-6",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/cable-cable-fle-flag-21x45.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "cable:cable-fle-flag-21x45",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/cable-cable-hse-tube-12.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "cable:cable-hse-tube-12",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/cable-cable-panel-12.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "cable:cable-panel-12",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 12,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/cable-cable-power-18.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "cable:cable-power-18",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/cable-cable-pvc-tube-12.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "cable:cable-pvc-tube-12",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/cable-cable-selflam-24.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "cable:cable-selflam-24",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 2,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/expiry-expiry-cold-9.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "expiry:expiry-cold-9",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/expiry-expiry-material-18.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "expiry:expiry-material-18",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 8,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/expiry-expiry-opened-12.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "expiry:expiry-opened-12",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/expiry-expiry-round-25.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "expiry:expiry-round-25",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/expiry-expiry-sample-24.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "expiry:expiry-sample-24",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 17,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/home-home-box-12.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "home:home-box-12",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/home-home-cable-6.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "home:home-cable-6",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/home-home-fabric-name-12.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "home:home-fabric-name-12",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/home-home-item-62x29.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "home:home-item-62x29",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/home-home-oval-38x25.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "home:home-oval-38x25",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/home-home-ribbon-gift-12.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "home:home-ribbon-gift-12",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/home-home-spice-9.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "home:home-spice-9",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/office-office-desk-18.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "office:office-desk-18",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/office-office-door-36.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "office:office-door-36",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/office-office-name-24.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "office:office-name-24",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/office-office-property-12.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "office:office-property-12",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/office-office-visitor-47x71.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "office:office-visitor-47x71",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 10,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/office-office-wristband-25x254.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "office:office-wristband-25x254",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/safety-safety-extinguisher-9.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "safety:safety-extinguisher-9",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/safety-safety-fragile-18.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "safety:safety-fragile-18",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/safety-safety-hot-12.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "safety:safety-hot-12",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/safety-safety-noswitch-36.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "safety:safety-noswitch-36",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/safety-safety-shock-24.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "safety:safety-shock-24",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/storage-storage-bin-24.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "storage:storage-bin-24",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/storage-storage-crate-24.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "storage:storage-crate-24",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/storage-storage-glasses-35x21.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "storage:storage-glasses-35x21",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 4,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/storage-storage-item-18.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "storage:storage-item-18",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/storage-storage-pricetag-57x26.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "storage:storage-pricetag-57x26",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 6,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/storage-storage-round-24.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "storage:storage-round-24",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 3,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/storage-storage-shelf-36.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "storage:storage-shelf-36",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 5,
+      "group_count": 0,
+      "asset_references": []
+    },
+    {
+      "file": "tpl-mono/storage-storage-shipping-102x51.json",
+      "source_kind": "builtin_mono_template",
+      "source_id": "storage:storage-shipping-102x51",
+      "transform": "migrate_v1",
+      "color_mode": "monochrome",
+      "object_count": 11,
+      "group_count": 0,
+      "asset_references": []
+    }
+  ]
+}

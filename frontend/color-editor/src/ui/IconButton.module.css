@@ -1,0 +1,118 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ce-btn-gap, 5px);
+  min-width: var(--ce-btn-size, 30px);
+  min-height: var(--ce-btn-size, 30px);
+  padding: 0 var(--ce-btn-px, 7px);
+  border: 1px solid transparent;
+  border-radius: var(--ce-radius, 4px);
+  background: transparent;
+  color: var(--ce-text, #242424);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    background-color 0.1s ease,
+    border-color 0.1s ease;
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: 1px;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  color: var(--ce-disabled, #bdbdbd);
+  background: transparent;
+  border-color: transparent;
+}
+
+.button:hover:not(:disabled) {
+  background: var(--ce-hover, #f0f0f0);
+}
+
+.button:active:not(:disabled) {
+  background: var(--ce-pressed, #e0e0e0);
+}
+
+.iconOnly {
+  padding: 0;
+  width: var(--ce-btn-size, 30px);
+  height: var(--ce-btn-size, 30px);
+}
+
+.compact {
+  min-width: 24px;
+  min-height: 24px;
+  height: 24px;
+  padding: 0 4px;
+}
+
+.compact.iconOnly {
+  width: 24px;
+}
+
+.accentIcon {
+  color: var(--ce-brand, #0f6cbd);
+}
+
+.primary .accentIcon {
+  color: #ffffff;
+}
+
+.danger .accentIcon {
+  color: var(--ce-bad, #c50f1f);
+}
+
+.button:disabled .accentIcon {
+  color: var(--ce-disabled, #bdbdbd);
+}
+
+.active {
+  background: var(--ce-brand-tint, #ebf3fc);
+  border-color: var(--ce-brand, #0f6cbd);
+  color: var(--ce-brand-pressed, #0c3b5e);
+}
+
+.active:hover:not(:disabled) {
+  background: #dcebfa;
+}
+
+.primary {
+  background: var(--ce-brand, #0f6cbd);
+  border-color: var(--ce-brand, #0f6cbd);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0 var(--ce-btn-primary-px, 12px);
+}
+
+.primary:hover:not(:disabled) {
+  background: var(--ce-brand-hover, #115ea3);
+  border-color: var(--ce-brand-hover, #115ea3);
+}
+
+.primary:active:not(:disabled) {
+  background: var(--ce-brand-pressed, #0c3b5e);
+}
+
+.outlined {
+  background: var(--ce-surface, #ffffff);
+  border-color: var(--ce-stroke-strong, #d1d1d1);
+}
+
+.outlined:hover:not(:disabled) {
+  background: var(--ce-subtle, #fafafa);
+  border-color: #c7c7c7;
+}
+
+.danger:hover:not(:disabled) {
+  background: var(--ce-bad-bg, #fdf3f4);
+  color: var(--ce-bad, #c50f1f);
+}

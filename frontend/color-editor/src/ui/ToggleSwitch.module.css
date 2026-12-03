@@ -1,0 +1,143 @@
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 28px;
+  margin: 0;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  color: var(--ce-text, var(--text, #242424));
+  cursor: pointer;
+  user-select: none;
+}
+
+.disabled {
+  cursor: not-allowed;
+  color: var(--ce-text-3, var(--text-3, #8a8886));
+}
+
+.label {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.labelGroup {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.labelInline {
+  flex: 0 1 auto;
+  min-width: 0;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.row .track {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex: none;
+  box-sizing: border-box;
+  width: 36px;
+  min-width: 36px;
+  height: 18px;
+  min-height: 18px;
+  margin: 0;
+  padding: 2px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--ce-surface, var(--surface, #ffffff));
+  box-shadow: inset 0 0 0 1px var(--ce-stroke-input, var(--stroke-input, #8a8886));
+  cursor: pointer;
+  transition:
+    background-color 0.12s ease,
+    box-shadow 0.12s ease;
+}
+
+.row .track:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: var(--ce-surface, var(--surface, #ffffff));
+  box-shadow: inset 0 0 0 1px var(--ce-stroke-input, var(--stroke-input, #8a8886));
+}
+
+.row .track:focus-visible {
+  outline: 2px solid var(--ce-brand, var(--brand, #0f6cbd));
+  outline-offset: 2px;
+}
+
+.row .track[aria-checked="true"] {
+  background: var(--ce-brand, var(--brand, #0f6cbd));
+  box-shadow: inset 0 0 0 1px var(--ce-brand, var(--brand, #0f6cbd));
+}
+
+.row .track[aria-checked="true"]:disabled {
+  background: var(--ce-brand, var(--brand, #0f6cbd));
+  box-shadow: inset 0 0 0 1px var(--ce-brand, var(--brand, #0f6cbd));
+}
+
+.row:hover .track:not(:disabled) {
+  background: var(--ce-subtle, var(--subtle, #fafafa));
+  box-shadow: inset 0 0 0 1px var(--ce-text, var(--text, #242424));
+}
+
+.row .track:active:not(:disabled) {
+  background: var(--ce-hover, var(--hover, #f0f0f0));
+  box-shadow: inset 0 0 0 1px var(--ce-text, var(--text, #242424));
+}
+
+.row:hover .track[aria-checked="true"]:not(:disabled) {
+  background: var(--ce-brand-hover, var(--brand-hover, #115ea3));
+  box-shadow: inset 0 0 0 1px var(--ce-brand-hover, var(--brand-hover, #115ea3));
+}
+
+.row .track[aria-checked="true"]:active:not(:disabled) {
+  background: var(--ce-brand-pressed, var(--brand-pressed, #0c3b5e));
+  box-shadow: inset 0 0 0 1px var(--ce-brand-pressed, var(--brand-pressed, #0c3b5e));
+}
+
+.row .thumb {
+  display: block;
+  flex: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--ce-text-2, var(--text-2, #616161));
+  pointer-events: none;
+  transform: translateX(0);
+  transition:
+    transform 0.12s ease,
+    background-color 0.12s ease;
+}
+
+.row .track[aria-checked="true"] .thumb {
+  transform: translateX(18px);
+  background: #ffffff;
+}
+
+@media (forced-colors: active) {
+  .row .track {
+    border: 1px solid ButtonText;
+    padding: 1px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .row .track,
+  .row .thumb {
+    transition: none;
+  }
+}

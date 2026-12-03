@@ -1,0 +1,63 @@
+/* Shared square checkbox with pixel-centered original SVG check & indeterminate glyphs.
+ * Uses inset box-shadow instead of border so the 16x16 paint box never shifts at 100%/125%/150% DPR.
+ * Overrides any host global input[type=checkbox] styles cleanly. */
+input[type="checkbox"].checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  position: relative;
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  min-height: 16px;
+  margin: 0;
+  padding: 0;
+  flex: none;
+  vertical-align: middle;
+  box-sizing: border-box;
+  border: 0;
+  border-radius: 3px;
+  background-color: var(--ce-surface, #ffffff);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 16px 16px;
+  box-shadow: inset 0 0 0 1.5px var(--ce-stroke-input, #8a8886);
+  cursor: pointer;
+  transition:
+    background-color 0.12s,
+    box-shadow 0.12s;
+}
+
+input[type="checkbox"].checkbox::before,
+input[type="checkbox"].checkbox::after {
+  content: none;
+  display: none;
+}
+
+input[type="checkbox"].checkbox:checked,
+input[type="checkbox"].checkbox:indeterminate {
+  background-color: var(--ce-brand, #0f6cbd);
+  box-shadow: none;
+}
+
+input[type="checkbox"].checkbox:checked {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.8 8.2L6.6 11L12.2 5' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+input[type="checkbox"].checkbox:indeterminate {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='4' y='7' width='8' height='2' rx='1' fill='%23ffffff'/%3E%3C/svg%3E");
+}
+
+input[type="checkbox"].checkbox:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+input[type="checkbox"].checkbox:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: 2px;
+}
+
+input[type="checkbox"].checkbox:hover:not(:disabled):not(:checked):not(:indeterminate) {
+  box-shadow: inset 0 0 0 1.5px var(--ce-brand, #0f6cbd);
+}

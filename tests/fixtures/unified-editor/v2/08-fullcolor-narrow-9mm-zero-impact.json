@@ -1,0 +1,86 @@
+{
+  "schema_version": 2,
+  "color_mode": "full_color",
+  "canvas": {
+    "width_mm": 9,
+    "length_mm": 45,
+    "auto_length": false,
+    "orientation": "horizontal",
+    "margin_preset": "none",
+    "margin_mm": { "top": 0, "right": 0, "bottom": 0, "left": 0 },
+    "bleed_mm": 0.508,
+    "reference_dpi": 320
+  },
+  "background": {
+    "kind": "color",
+    "color": "#FFFFFF"
+  },
+  "frame": null,
+  "objects": [
+    {
+      "id": "z-mono-txt",
+      "type": "text",
+      "name": "纯黑窄带文字",
+      "x_mm": 2,
+      "y_mm": 1.2,
+      "width_mm": 41,
+      "height_mm": 5,
+      "rotation_deg": 0,
+      "flip_x": false,
+      "flip_y": false,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "content": "PORT-01 · 零影响降级",
+      "font_family": "sans-serif",
+      "font_size_pt": 9,
+      "bold": true,
+      "italic": false,
+      "underline": false,
+      "align": "center",
+      "vertical": false,
+      "line_height": 1.2,
+      "letter_spacing": 0,
+      "fill": { "kind": "solid", "color": "#000000" },
+      "deco": {
+        "style": "none",
+        "stroke_color": "#FFFFFF",
+        "stroke_width_mm": 0.4,
+        "shadow_color": "rgba(0,0,0,0.35)",
+        "shadow_blur_mm": 0.8,
+        "shadow_offset_x_mm": 0.4,
+        "shadow_offset_y_mm": 0.4
+      }
+    },
+    {
+      "id": "z-mono-line",
+      "type": "line",
+      "name": "纯黑底线",
+      "x_mm": 3,
+      "y_mm": 7.4,
+      "width_mm": 39,
+      "height_mm": 0,
+      "rotation_deg": 0,
+      "flip_x": false,
+      "flip_y": false,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "x1_mm": 3,
+      "y1_mm": 7.4,
+      "x2_mm": 42,
+      "y2_mm": 7.4,
+      "stroke_color": "#000000",
+      "stroke_width_mm": 0.3,
+      "dash": [],
+      "start_cap": "none",
+      "end_cap": "none"
+    }
+  ],
+  "print_prefs": {
+    "mode": "vivid",
+    "brightness": 0,
+    "color_balance": [0, 0, 0],
+    "cut_mode": "full"
+  }
+}

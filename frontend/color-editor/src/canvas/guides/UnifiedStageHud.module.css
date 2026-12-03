@@ -1,0 +1,96 @@
+.floatingBar {
+  position: absolute;
+  top: 30px;
+  left: 32px;
+  right: 12px;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.groupBreadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border: 1px solid var(--ce-stroke-strong, #cbd5e1);
+  border-radius: 999px;
+  background: var(--ce-surface, #ffffff);
+  box-shadow: var(--ce-shadow-4, 0 2px 4px rgba(0, 0, 0, 0.12));
+  color: var(--ce-text, #242424);
+  font-size: 12px;
+  line-height: 16px;
+  pointer-events: auto;
+}
+
+.crumbButton {
+  padding: 1px 4px;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: var(--ce-brand, #0f6cbd);
+  font: inherit;
+  cursor: pointer;
+}
+
+.crumbButton:hover {
+  background: var(--ce-brand-tint, #ebf3fc);
+}
+
+.crumbCurrent {
+  padding: 1px 4px;
+  font-weight: 600;
+  color: var(--ce-text, #242424);
+}
+
+.crumbSep {
+  color: var(--ce-text-3, #8a8886);
+}
+
+.exitGroupBtn {
+  margin-left: 4px;
+  padding: 1px 8px;
+  border: 1px solid var(--ce-stroke-strong, #cbd5e1);
+  border-radius: 999px;
+  background: var(--ce-subtle, #f8fafc);
+  color: var(--ce-text-2, #475569);
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.exitGroupBtn:hover {
+  background: var(--ce-hover, #f0f0f0);
+  color: var(--ce-text, #242424);
+}
+
+.tapeBadge {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 8px;
+  border: 1px solid var(--ce-stroke-strong, #cbd5e1);
+  border-radius: 999px;
+  background: var(--ce-surface, #ffffff);
+  box-shadow: var(--ce-shadow-4, 0 2px 4px rgba(0, 0, 0, 0.12));
+  color: var(--ce-text-2, #475569);
+  font-size: 11px;
+  line-height: 16px;
+  pointer-events: auto;
+}
+
+.tapeSwatch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 12px;
+  border-radius: 2px;
+  border: 1px solid rgba(15, 23, 42, 0.25);
+  font-size: 8px;
+  font-weight: 700;
+  line-height: 1;
+}

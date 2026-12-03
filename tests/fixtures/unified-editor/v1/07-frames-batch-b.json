@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "width_mm": 90,
+  "height_mm": 36,
+  "dpi": 360,
+  "type_id": "",
+  "orientation": "landscape",
+  "length_mode": "fixed",
+  "margins_mm": { "top": 1.5, "right": 1.5, "bottom": 1.5, "left": 1.5 },
+  "margin_uniform": true,
+  "image_settings": {},
+  "mirror_output": false,
+  "objects": [
+    { "id": "fr-title-bar", "type": "frame", "name": "标题栏", "x_mm": 2, "y_mm": 2, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "title_bar", "stroke_mm": 0.4, "corner_mm": 3 },
+    { "id": "fr-side-tab", "type": "frame", "name": "侧栏", "x_mm": 19.5, "y_mm": 2, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "side_tab", "stroke_mm": 0.4, "corner_mm": 4.2 },
+    { "id": "fr-capsule", "type": "frame", "name": "胶囊", "x_mm": 37, "y_mm": 2, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "capsule", "stroke_mm": 0.4, "corner_mm": 2 },
+    { "id": "fr-ribbon", "type": "frame", "name": "缎带", "x_mm": 54.5, "y_mm": 2, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "ribbon", "stroke_mm": 0.4, "corner_mm": 3 },
+    { "id": "fr-tag", "type": "frame", "name": "吊牌", "x_mm": 72, "y_mm": 2, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "tag", "stroke_mm": 0.4, "corner_mm": 4 },
+    { "id": "fr-dashed", "type": "frame", "name": "虚线", "x_mm": 2, "y_mm": 19, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "dashed", "stroke_mm": 0.4, "corner_mm": 2.4 },
+    { "id": "fr-dotted", "type": "frame", "name": "圆点", "x_mm": 19.5, "y_mm": 19, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "dotted", "stroke_mm": 0.45, "corner_mm": 1.6 },
+    { "id": "fr-stamp", "type": "frame", "name": "邮票", "x_mm": 37, "y_mm": 19, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "stamp", "stroke_mm": 0.35, "corner_mm": 2 },
+    { "id": "fr-scallop", "type": "frame", "name": "花边", "x_mm": 54.5, "y_mm": 19, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "scallop", "stroke_mm": 0.35, "corner_mm": 1.8 },
+    { "id": "fr-hazard", "type": "frame", "name": "警示斜纹", "x_mm": 72, "y_mm": 19, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "hazard", "stroke_mm": 0.35, "corner_mm": 2.2 }
+  ],
+  "table_groups": []
+}

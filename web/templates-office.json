@@ -1,0 +1,76 @@
+{
+  "category": "office",
+  "templates": [
+    {"id":"office-name-24","name":"姓名牌","category":"office","tape_mm":24,"keywords":["姓名","名牌","桌牌","胸牌","会议","席卡","座签"],
+      "document": {"schema_version":1,"width_mm":80,"height_mm":18,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"f1","type":"frame","x_mm":2,"y_mm":0.5,"width_mm":76,"height_mm":17,"rotation":0,"frame_id":"double","stroke_mm":0.4},
+        {"id":"t2","type":"text","x_mm":4,"y_mm":2.4,"width_mm":72,"height_mm":8.4,"rotation":0,"text":"姓名","font_size_mm":6.4,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"letter_spacing_mm":1.2,"name":"姓名"},
+        {"id":"r3","type":"rect","x_mm":28,"y_mm":11.3,"width_mm":24,"height_mm":0.3,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"t4","type":"text","x_mm":4,"y_mm":11.9,"width_mm":72,"height_mm":3.8,"rotation":0,"text":"职务 · 部门","font_size_mm":2.8,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"职务"}
+      ],
+      "table_groups": []}},
+    {"id":"office-door-36","name":"门牌","category":"office","tape_mm":36,"keywords":["门牌","房间","会议室","办公室","大字","门牌号","科室"],
+      "document": {"schema_version":1,"width_mm":112,"height_mm":27,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"f1","type":"frame","x_mm":2,"y_mm":0.5,"width_mm":108,"height_mm":26,"rotation":0,"frame_id":"rounded","stroke_mm":0.45,"corner_mm":2.2},
+        {"id":"t2","type":"text","x_mm":3.6,"y_mm":2,"width_mm":36,"height_mm":16,"rotation":0,"text":"302","font_size_mm":13,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"房间号"},
+        {"id":"t3","type":"text","x_mm":3.6,"y_mm":18.6,"width_mm":36,"height_mm":4.8,"rotation":0,"text":"三层 · 东区","font_size_mm":3,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"位置"},
+        {"id":"r4","type":"rect","x_mm":41.4,"y_mm":3.6,"width_mm":0.4,"height_mm":19.8,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"t5","type":"text","x_mm":45,"y_mm":3,"width_mm":62,"height_mm":11,"rotation":0,"text":"房间名称","font_size_mm":8,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"房间名称"},
+        {"id":"t6","type":"text","x_mm":45,"y_mm":18.6,"width_mm":62,"height_mm":4.8,"rotation":0,"text":"可容纳 12 人 · 使用前请预约","font_size_mm":3.0,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"说明"}
+      ],
+      "table_groups": []}},
+    {"id":"office-desk-18","name":"工位牌","category":"office","tape_mm":18,"keywords":["工位","姓名","分机","电话","座位","座位牌","桌牌"],
+      "document": {"schema_version":1,"width_mm":70,"height_mm":15.2,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"s1","type":"symbol","x_mm":2.4,"y_mm":1.6,"width_mm":12,"height_mm":12,"rotation":0,"symbol_id":"user"},
+        {"id":"t2","type":"text","x_mm":16,"y_mm":0.8,"width_mm":40,"height_mm":6.4,"rotation":0,"text":"姓名","font_size_mm":5,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"letter_spacing_mm":0.6,"name":"姓名"},
+        {"id":"t3","type":"text","x_mm":16,"y_mm":7.6,"width_mm":40,"height_mm":3.4,"rotation":0,"text":"部门 · 职务","font_size_mm":2.6,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"部门"},
+        {"id":"s4","type":"symbol","x_mm":16,"y_mm":11.4,"width_mm":3.4,"height_mm":3.4,"rotation":0,"symbol_id":"phone"},
+        {"id":"t5","type":"text","x_mm":20,"y_mm":11.2,"width_mm":36,"height_mm":3.6,"rotation":0,"text":"分机 8001","font_size_mm":2.4,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"分机"},
+        {"id":"t6","type":"text","x_mm":57,"y_mm":0.8,"width_mm":11,"height_mm":13.6,"rotation":0,"text":"A-12","font_size_mm":3.2,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"invert_text":true,"name":"工位号"}
+      ],
+      "table_groups": []}},
+    {"id":"office-property-12","name":"物品归属标","category":"office","tape_mm":12,"keywords":["物品","归属","公用","部门","办公用品","资产归属","标识"],
+      "document": {"schema_version":1,"width_mm":56,"height_mm":9.8,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"s1","type":"symbol","x_mm":2,"y_mm":1.2,"width_mm":7.4,"height_mm":7.4,"rotation":0,"symbol_id":"shield"},
+        {"id":"t2","type":"text","x_mm":10.6,"y_mm":0.5,"width_mm":43.4,"height_mm":4.8,"rotation":0,"text":"部门名称 · 公用","font_size_mm":3.2,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"归属"},
+        {"id":"t3","type":"text","x_mm":10.6,"y_mm":5.6,"width_mm":43.4,"height_mm":3.6,"rotation":0,"text":"编号 BG-012 · 请勿带离","font_size_mm":2.2,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"编号"}
+      ],
+      "table_groups": []}},
+    {"id":"office-wristband-25x254","name":"活动腕带标","category":"office","label_mm":[138.01,21.42],"media_kinds":["wristband"],"media_shape":"wristband","keywords":["腕带","手环","活动","医疗","会务","二维码","嘉宾","入场"],
+      "document": {"schema_version":1,"width_mm":138.01,"height_mm":21.42,"dpi":300,"type_id":"wristband","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":1,"right":1,"bottom":1,"left":1},"margin_uniform":true,"image_settings":{},"mirror_output":false,
+      "label_shape":{"kind":"wristband","tails":{"leading_mm":80.01,"trailing_mm":35.98}},
+      "objects": [
+        {"id":"b1","type":"barcode","x_mm":6.5,"y_mm":2.7,"width_mm":16,"height_mm":16,"rotation":0,"symbology":"QR_CODE","text":"WB-2026-001","size_mode":"mm","narrow_bar_mm":0.35,"include_text":false,"qr_ec_level":"M","name":"腕带二维码"},
+        {"id":"t2","type":"text","x_mm":24.5,"y_mm":2.2,"width_mm":104,"height_mm":8.4,"rotation":0,"text":"参会嘉宾 · 张明","font_size_mm":5.4,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"佩戴人"},
+        {"id":"r3","type":"rect","x_mm":24.5,"y_mm":11.4,"width_mm":104,"height_mm":0.3,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"t4","type":"text","x_mm":24.5,"y_mm":12.6,"width_mm":62,"height_mm":6.4,"rotation":0,"text":"主会场 A 区 · 08 排","font_size_mm":3.2,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"区域座位"},
+        {"id":"t5","type":"text","x_mm":90,"y_mm":12.6,"width_mm":38.5,"height_mm":6.4,"rotation":0,"text":"WB-2026-001","font_size_mm":3.0,"line_height":1.15,"align":"right","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"编号"}
+      ],
+      "guide_regions": [
+        {"x_mm":1,"y_mm":1,"width_mm":4,"height_mm":19.42,"name":"前导空白 80 mm"},
+        {"x_mm":133.01,"y_mm":1,"width_mm":4,"height_mm":19.42,"name":"粘合尾 36 mm"}
+      ],
+      "table_groups": []}},
+    {"id":"office-visitor-47x71","name":"自失效标签","category":"office","label_mm":[65.11,44.03],"media_kinds":["self_expiring"],"media_shape":"self_expiring","keywords":["访客","自失效","自失效标签","访客证","胸牌","变色","安保","通行证","前台"],
+      "document": {"schema_version":1,"width_mm":65.11,"height_mm":44.03,"dpi":300,"type_id":"self_expiring","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":1.5,"right":1.5,"bottom":1.5,"left":1.5},"margin_uniform":true,"image_settings":{},"mirror_output":false,
+      "label_shape":{"kind":"self_expiring"},
+      "objects": [
+        {"id":"r1","type":"rect","x_mm":1.5,"y_mm":1.5,"width_mm":62.11,"height_mm":8.0,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"t2","type":"text","x_mm":2.5,"y_mm":2.0,"width_mm":60.11,"height_mm":7.0,"rotation":0,"text":"访客通行证","font_size_mm":4.4,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"color":"#ffffff"},
+        {"id":"s3","type":"symbol","x_mm":2.5,"y_mm":12.0,"width_mm":9.0,"height_mm":9.0,"rotation":0,"symbol_id":"user"},
+        {"id":"t4","type":"text","x_mm":13.0,"y_mm":11.8,"width_mm":32.0,"height_mm":6.4,"rotation":0,"text":"来访人姓名","font_size_mm":4.6,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"访客姓名"},
+        {"id":"t5","type":"text","x_mm":13.0,"y_mm":18.6,"width_mm":32.0,"height_mm":4.4,"rotation":0,"text":"来访单位名称","font_size_mm":2.8,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"来访单位"},
+        {"id":"r6","type":"rect","x_mm":2.5,"y_mm":24.4,"width_mm":42.5,"height_mm":0.3,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"t7","type":"text","x_mm":2.5,"y_mm":26.2,"width_mm":42.5,"height_mm":4.4,"rotation":0,"text":"接待部门：研发部","font_size_mm":2.8,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"接待部门"},
+        {"id":"d8","type":"datetime","x_mm":2.5,"y_mm":31.6,"width_mm":42.5,"height_mm":4.8,"rotation":0,"dt_format":"[日期 ]YYYY-MM-DD","dt_update_mode":"at_print","font_size_mm":2.8,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"dt_offset":{"years":0,"months":0,"weeks":0,"days":0,"hours":0,"minutes":0},"bold":true,"name":"来访日期"},
+        {"id":"t9","type":"text","x_mm":2.5,"y_mm":37.2,"width_mm":42.5,"height_mm":4.0,"rotation":0,"text":"当日有效 · 出门交回","font_size_mm":2.4,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false},
+        {"id":"b10","type":"barcode","x_mm":49.0,"y_mm":11.5,"width_mm":13.5,"height_mm":13.5,"rotation":0,"symbology":"QR_CODE","text":"VISITOR-001","size_mode":"mm","narrow_bar_mm":0.35,"include_text":false,"qr_ec_level":"M","name":"访客二维码"}
+      ],
+      "guide_regions": [],
+      "table_groups": []}}
+  ]
+}

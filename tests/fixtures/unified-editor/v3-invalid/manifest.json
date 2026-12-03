@@ -1,0 +1,406 @@
+{
+  "schema_version": 3,
+  "count": 50,
+  "fixtures": [
+    {
+      "id": "01-not-an-object",
+      "file": "01-not-an-object.json",
+      "reason": "Top-level payload must be a JSON object",
+      "expected_frontend_codes": [
+        "DOC_NOT_OBJECT"
+      ]
+    },
+    {
+      "id": "02-wrong-schema-version",
+      "file": "02-wrong-schema-version.json",
+      "reason": "schema_version must be 3",
+      "expected_frontend_codes": [
+        "SCHEMA_VERSION_UNSUPPORTED"
+      ]
+    },
+    {
+      "id": "03-invalid-color-mode",
+      "file": "03-invalid-color-mode.json",
+      "reason": "Unsupported color_mode value",
+      "expected_frontend_codes": [
+        "COLOR_MODE_INVALID"
+      ]
+    },
+    {
+      "id": "04-canvas-size-out-of-range",
+      "file": "04-canvas-size-out-of-range.json",
+      "reason": "canvas.width_mm > 1000",
+      "expected_frontend_codes": [
+        "CANVAS_SIZE_OUT_OF_RANGE"
+      ]
+    },
+    {
+      "id": "05-canvas-dpi-out-of-range",
+      "file": "05-canvas-dpi-out-of-range.json",
+      "reason": "canvas.dpi < 72",
+      "expected_frontend_codes": [
+        "CANVAS_DPI_INVALID"
+      ]
+    },
+    {
+      "id": "06-canvas-pixel-budget-exceeded",
+      "file": "06-canvas-pixel-budget-exceeded.json",
+      "reason": "500x500mm @ 600dpi exceeds 16M pixel budget",
+      "expected_frontend_codes": [
+        "CANVAS_PIXEL_BUDGET_EXCEEDED"
+      ]
+    },
+    {
+      "id": "07-canvas-margins-exceed-size",
+      "file": "07-canvas-margins-exceed-size.json",
+      "reason": "margins_mm.left + right >= width_mm",
+      "expected_frontend_codes": [
+        "CANVAS_MARGIN_EXCEEDS_SIZE"
+      ]
+    },
+    {
+      "id": "08-canvas-missing-type-id",
+      "file": "08-canvas-missing-type-id.json",
+      "reason": "canvas.type_id is required string",
+      "expected_frontend_codes": [
+        "CANVAS_INVALID"
+      ]
+    },
+    {
+      "id": "09-missing-top-level-table-groups",
+      "file": "09-missing-top-level-table-groups.json",
+      "reason": "table_groups key is required",
+      "expected_frontend_codes": [
+        "TABLE_GROUPS_INVALID"
+      ]
+    },
+    {
+      "id": "10-mono-non-white-background",
+      "file": "10-mono-non-white-background.json",
+      "reason": "Monochrome background color must be #FFFFFF",
+      "expected_frontend_codes": [
+        "COLOR_NOT_ALLOWED_IN_MODE"
+      ]
+    },
+    {
+      "id": "11-mono-pattern-background",
+      "file": "11-mono-pattern-background.json",
+      "reason": "Monochrome disallows pattern background",
+      "expected_frontend_codes": [
+        "BACKGROUND_NOT_ALLOWED_IN_MODE"
+      ]
+    },
+    {
+      "id": "12-bicolor-image-background",
+      "file": "12-bicolor-image-background.json",
+      "reason": "Bicolor disallows photo image background",
+      "expected_frontend_codes": [
+        "BACKGROUND_NOT_ALLOWED_IN_MODE"
+      ]
+    },
+    {
+      "id": "13-translucent-hex8-color",
+      "file": "13-translucent-hex8-color.json",
+      "reason": "v3 color fields reject translucent #RRGGBBAA",
+      "expected_frontend_codes": [
+        "COLOR_INVALID"
+      ]
+    },
+    {
+      "id": "14-translucent-rgba-color",
+      "file": "14-translucent-rgba-color.json",
+      "reason": "v3 color fields reject translucent rgba(..., 0.5)",
+      "expected_frontend_codes": [
+        "COLOR_INVALID"
+      ]
+    },
+    {
+      "id": "15-bicolor-out-of-palette-color",
+      "file": "15-bicolor-out-of-palette-color.json",
+      "reason": "Bicolor rejects non-black/red/white colors",
+      "expected_frontend_codes": [
+        "COLOR_NOT_ALLOWED_IN_MODE"
+      ]
+    },
+    {
+      "id": "16-bicolor-object-opacity",
+      "file": "16-bicolor-object-opacity.json",
+      "reason": "Bicolor rejects object opacity != 1",
+      "expected_frontend_codes": [
+        "OBJECT_OPACITY_NOT_ALLOWED_IN_MODE"
+      ]
+    },
+    {
+      "id": "17-mono-sticker-empty-overrides",
+      "file": "17-mono-sticker-empty-overrides.json",
+      "reason": "Monochrome sticker requires explicit mono palette_overrides",
+      "expected_frontend_codes": [
+        "STICKER_INVALID"
+      ]
+    },
+    {
+      "id": "18-mono-sticker-colored-override",
+      "file": "18-mono-sticker-colored-override.json",
+      "reason": "Monochrome sticker rejects red palette override",
+      "expected_frontend_codes": [
+        "COLOR_NOT_ALLOWED_IN_MODE"
+      ]
+    },
+    {
+      "id": "19-bicolor-text-shadow-deco",
+      "file": "19-bicolor-text-shadow-deco.json",
+      "reason": "Bicolor rejects shadow text decoration",
+      "expected_frontend_codes": [
+        "TEXT_DECO_NOT_ALLOWED_IN_MODE"
+      ]
+    },
+    {
+      "id": "20-mono-text-outline-deco",
+      "file": "20-mono-text-outline-deco.json",
+      "reason": "Monochrome rejects outline color_deco",
+      "expected_frontend_codes": [
+        "TEXT_DECO_NOT_ALLOWED_IN_MODE"
+      ]
+    },
+    {
+      "id": "21-text-missing-shadow-opacity",
+      "file": "21-text-missing-shadow-opacity.json",
+      "reason": "color_deco.shadow_opacity is required",
+      "expected_frontend_codes": [
+        "TEXT_INVALID"
+      ]
+    },
+    {
+      "id": "22-text-shadow-offset-out-of-range",
+      "file": "22-text-shadow-offset-out-of-range.json",
+      "reason": "color_deco.shadow_offset_x_mm outside [-100, 100]",
+      "expected_frontend_codes": [
+        "TEXT_INVALID"
+      ]
+    },
+    {
+      "id": "23-text-arc-degrees-zero",
+      "file": "23-text-arc-degrees-zero.json",
+      "reason": "arc_degrees must satisfy 1 <= |deg| <= 330",
+      "expected_frontend_codes": [
+        "TEXT_INVALID"
+      ]
+    },
+    {
+      "id": "24-text-outline-width-out-of-range",
+      "file": "24-text-outline-width-out-of-range.json",
+      "reason": "outline_width_mm must be in [0.1, 2.0]",
+      "expected_frontend_codes": [
+        "TEXT_INVALID"
+      ]
+    },
+    {
+      "id": "25-text-content-too-long",
+      "file": "25-text-content-too-long.json",
+      "reason": "text.content exceeds 10000 UTF-16 code units",
+      "expected_frontend_codes": [
+        "TEXT_CONTENT_TOO_LONG"
+      ]
+    },
+    {
+      "id": "26-object-name-too-long",
+      "file": "26-object-name-too-long.json",
+      "reason": "object.name exceeds 100 UTF-16 code units",
+      "expected_frontend_codes": [
+        "OBJECT_INVALID"
+      ]
+    },
+    {
+      "id": "27-object-missing-parent-id",
+      "file": "27-object-missing-parent-id.json",
+      "reason": "object.parent_id key is required (null or group id)",
+      "expected_frontend_codes": [
+        "GROUP_TREE_INVALID"
+      ]
+    },
+    {
+      "id": "28-line-zero-height",
+      "file": "28-line-zero-height.json",
+      "reason": "line.height_mm must be strictly > 0",
+      "expected_frontend_codes": [
+        "OBJECT_GEOMETRY_INVALID"
+      ]
+    },
+    {
+      "id": "29-object-group-id-collision",
+      "file": "29-object-group-id-collision.json",
+      "reason": "Object ID cannot collide with Group ID",
+      "expected_frontend_codes": [
+        "OBJECT_ID_DUPLICATE"
+      ]
+    },
+    {
+      "id": "30-group-cycle",
+      "file": "30-group-cycle.json",
+      "reason": "Group parent chain cannot contain cycles",
+      "expected_frontend_codes": [
+        "GROUP_TREE_INVALID"
+      ]
+    },
+    {
+      "id": "31-group-depth-exceeded",
+      "file": "31-group-depth-exceeded.json",
+      "reason": "Group nesting depth cannot exceed 8",
+      "expected_frontend_codes": [
+        "GROUP_TREE_INVALID"
+      ]
+    },
+    {
+      "id": "32-group-non-contiguous-zband",
+      "file": "32-group-non-contiguous-zband.json",
+      "reason": "Group members must occupy a contiguous z-band in objects[]",
+      "expected_frontend_codes": [
+        "GROUP_TREE_INVALID"
+      ]
+    },
+    {
+      "id": "33-frame-legacy-frame-style-only",
+      "file": "33-frame-legacy-frame-style-only.json",
+      "reason": "Frame object requires canonical frame_id (frame_style alias rejected)",
+      "expected_frontend_codes": [
+        "FRAME_INVALID"
+      ]
+    },
+    {
+      "id": "34-barcode-flipped",
+      "file": "34-barcode-flipped.json",
+      "reason": "Barcode objects cannot be flipped",
+      "expected_frontend_codes": [
+        "BARCODE_FLIP_UNSUPPORTED"
+      ]
+    },
+    {
+      "id": "35-barcode-stringified-option",
+      "file": "35-barcode-stringified-option.json",
+      "reason": "Barcode numeric options must be JSON numbers, not strings",
+      "expected_frontend_codes": [
+        "BARCODE_INVALID"
+      ]
+    },
+    {
+      "id": "36-barcode-partial-seq-invalid",
+      "file": "36-barcode-partial-seq-invalid.json",
+      "reason": "Barcode partial_sequence.length must be >= 1",
+      "expected_frontend_codes": [
+        "BARCODE_INVALID"
+      ]
+    },
+    {
+      "id": "37-bicolor-barcode-red",
+      "file": "37-bicolor-barcode-red.json",
+      "reason": "Bicolor barcodes must be #000000",
+      "expected_frontend_codes": [
+        "COLOR_NOT_ALLOWED_IN_MODE"
+      ]
+    },
+    {
+      "id": "38-datetime-non-leap-day",
+      "file": "38-datetime-non-leap-day.json",
+      "reason": "dt_fixed_value rejects invalid calendar date 2025-02-29",
+      "expected_frontend_codes": [
+        "DATETIME_INVALID"
+      ]
+    },
+    {
+      "id": "39-image-empty-inline-source",
+      "file": "39-image-empty-inline-source.json",
+      "reason": "image.inline_source cannot be empty string",
+      "expected_frontend_codes": [
+        "IMAGE_SOURCE_INVALID"
+      ]
+    },
+    {
+      "id": "40-bicolor-image-active-filter",
+      "file": "40-bicolor-image-active-filter.json",
+      "reason": "Bicolor rejects non-identity image filter",
+      "expected_frontend_codes": [
+        "IMAGE_FILTER_NOT_ALLOWED_IN_MODE"
+      ]
+    },
+    {
+      "id": "41-object-base-table-cell-out-of-range",
+      "file": "41-object-base-table-cell-out-of-range.json",
+      "reason": "Object base table_cell coordinates must be in 0..=100",
+      "expected_frontend_codes": [
+        "OBJECT_INVALID"
+      ]
+    },
+    {
+      "id": "42-table-line-color-out-of-palette",
+      "file": "42-table-line-color-out-of-palette.json",
+      "reason": "Monochrome table line_color cannot be red",
+      "expected_frontend_codes": [
+        "COLOR_NOT_ALLOWED_IN_MODE"
+      ]
+    },
+    {
+      "id": "43-table-cell-image-path-traversal",
+      "file": "43-table-cell-image-path-traversal.json",
+      "reason": "Table image cell rejects traversal asset_id even when inline_source is present",
+      "expected_frontend_codes": [
+        "TABLE_CELL_INVALID"
+      ]
+    },
+    {
+      "id": "44-table-cell-barcode-mm-missing-narrow",
+      "file": "44-table-cell-barcode-mm-missing-narrow.json",
+      "reason": "Table barcode cell in mm mode requires narrow_bar_mm",
+      "expected_frontend_codes": [
+        "TABLE_CELL_INVALID"
+      ]
+    },
+    {
+      "id": "45-image-settings-out-of-range",
+      "file": "45-image-settings-out-of-range.json",
+      "reason": "image_settings enforces brightness in [-1, 1] and odd adaptive_window in 3..=101",
+      "expected_frontend_codes": [
+        "IMAGE_SETTINGS_INVALID"
+      ]
+    },
+    {
+      "id": "46-sequence-invalid-segment",
+      "file": "46-sequence-invalid-segment.json",
+      "reason": "sequence.segments numeric variant requires valid radix and all numeric fields",
+      "expected_frontend_codes": [
+        "SEQUENCE_INVALID"
+      ]
+    },
+    {
+      "id": "47-guide-region-zero-width",
+      "file": "47-guide-region-zero-width.json",
+      "reason": "guide_regions items require width_mm > 0",
+      "expected_frontend_codes": [
+        "GUIDE_REGIONS_INVALID"
+      ]
+    },
+    {
+      "id": "48-print-prefs-bicolor-half-cut",
+      "file": "48-print-prefs-bicolor-half-cut.json",
+      "reason": "bicolor_black_red rejects cut_mode half",
+      "expected_frontend_codes": [
+        "PRINT_PREFS_INVALID"
+      ]
+    },
+    {
+      "id": "49-text-auto-fit-non-boolean",
+      "file": "49-text-auto-fit-non-boolean.json",
+      "reason": "text.auto_fit optional flag must be a boolean",
+      "expected_frontend_codes": [
+        "TEXT_INVALID"
+      ]
+    },
+    {
+      "id": "50-text-auto-fit-anchor-invalid",
+      "file": "50-text-auto-fit-anchor-invalid.json",
+      "reason": "text.auto_fit_anchor requires finite numeric x_mm and y_mm",
+      "expected_frontend_codes": [
+        "TEXT_INVALID"
+      ]
+    }
+  ]
+}

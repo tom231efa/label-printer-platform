@@ -1,0 +1,573 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  height: 100%;
+  min-height: 0;
+  background: var(--ce-surface, #ffffff);
+  border-right: 1px solid var(--ce-stroke, #e0e0e0);
+  color: var(--ce-text, #242424);
+  user-select: none;
+}
+
+.panelCollapsed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 36px;
+  height: 100%;
+  padding: 8px 4px;
+  background: var(--ce-subtle, #fafafa);
+  border-right: 1px solid var(--ce-stroke, #e0e0e0);
+  color: var(--ce-text-2, #616161);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  height: 34px;
+  padding: 0 6px 0 10px;
+  border-bottom: 1px solid var(--ce-stroke, #e0e0e0);
+  background: var(--ce-subtle, #fafafa);
+  flex: none;
+  min-width: 0;
+}
+
+.headerTitle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ce-text, #242424);
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.headerActions {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex: none;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1px;
+  padding: 4px 4px;
+  border-bottom: 1px solid var(--ce-stroke, #e0e0e0);
+  background: var(--ce-surface, #ffffff);
+  flex: none;
+  min-width: 0;
+}
+
+.toolbarGroup {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  min-width: 0;
+}
+
+.toolbarDivider {
+  width: 1px;
+  height: 14px;
+  margin: 0 1px;
+  background: var(--ce-stroke, #e0e0e0);
+  flex: none;
+}
+
+.toolBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--ce-radius, 4px);
+  background: transparent;
+  color: var(--ce-text-2, #616161);
+  cursor: pointer;
+  flex: none;
+}
+
+.toolBtn:disabled {
+  color: var(--ce-disabled, #bdbdbd);
+  cursor: not-allowed;
+}
+
+.toolBtn:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: -1px;
+}
+
+.toolBtn:hover:not(:disabled) {
+  background: var(--ce-hover, #f0f0f0);
+  color: var(--ce-text, #242424);
+}
+
+.toolBtn:active:not(:disabled) {
+  background: var(--ce-pressed, #e0e0e0);
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px 6px;
+  border-bottom: 1px solid var(--ce-stroke, #e0e0e0);
+  background: var(--ce-brand-tint, #ebf3fc);
+  font-size: 11px;
+  flex: none;
+  min-height: 26px;
+  overflow-x: auto;
+}
+
+.crumbList {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+}
+
+.crumbBtn {
+  display: inline-flex;
+  align-items: center;
+  max-width: 90px;
+  padding: 1px 4px;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: var(--ce-brand-pressed, #0c3b5e);
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.crumbBtn:hover {
+  background: rgba(15, 108, 189, 0.14);
+}
+
+.crumbActive {
+  font-weight: 600;
+  color: var(--ce-brand, #0f6cbd);
+  cursor: default;
+}
+
+.crumbSep {
+  color: var(--ce-text-3, #8a8886);
+  flex: none;
+}
+
+.feedback {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--ce-bad, #c50f1f);
+  background: var(--ce-bad-bg, #fdf3f4);
+  color: var(--ce-bad, #c50f1f);
+  font-size: 11px;
+  line-height: 15px;
+  flex: none;
+}
+
+.feedbackText {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.feedbackClose {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  flex: none;
+}
+
+.feedbackClose:hover {
+  background: rgba(197, 15, 31, 0.12);
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 4px 4px 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.tree {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  outline: none;
+}
+
+.row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 28px;
+  padding-right: 4px;
+  padding-left: calc(4px + var(--layer-depth, 0) * 14px);
+  border: 1px solid transparent;
+  border-radius: var(--ce-radius, 4px);
+  background: transparent;
+  color: var(--ce-text, #242424);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.row:hover {
+  background: var(--ce-hover, #f0f0f0);
+}
+
+.row:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: -2px;
+}
+
+.rowSelected {
+  background: var(--ce-brand-tint, #ebf3fc);
+  border-color: rgba(15, 108, 189, 0.32);
+}
+
+.rowSelected::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 3px;
+  bottom: 3px;
+  width: 2px;
+  border-radius: 1px;
+  background: var(--ce-brand, #0f6cbd);
+}
+
+.rowSelected:hover {
+  background: #dcebfa;
+}
+
+.rowAncestorSelected {
+  background: rgba(15, 108, 189, 0.06);
+}
+
+.rowEditingGroup {
+  border-color: var(--ce-brand, #0f6cbd);
+  background: rgba(15, 108, 189, 0.08);
+}
+
+.rowHasSelectedDescendant {
+  background: rgba(15, 108, 189, 0.06);
+}
+
+.rowHasSelectedDescendant::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  border-radius: 1px;
+  background: var(--ce-brand, #0f6cbd);
+}
+
+.rowHidden {
+  color: var(--ce-text-3, #8a8886);
+}
+
+.rowLocked {
+  color: var(--ce-text-2, #616161);
+}
+
+.rowDragging {
+  opacity: 0.42;
+}
+
+.rowCell {
+  height: 25px;
+  font-size: 11px;
+  color: var(--ce-text-2, #616161);
+}
+
+.rowDropAbove::after {
+  content: "";
+  position: absolute;
+  left: calc(4px + var(--layer-depth, 0) * 14px);
+  right: 4px;
+  top: -1px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--ce-brand, #0f6cbd);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.rowDropBelow::after {
+  content: "";
+  position: absolute;
+  left: calc(4px + var(--layer-depth, 0) * 14px);
+  right: 4px;
+  bottom: -1px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--ce-brand, #0f6cbd);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.rowDropInside {
+  border-color: var(--ce-brand, #0f6cbd);
+  background: var(--ce-brand-tint, #ebf3fc);
+  box-shadow: inset 0 0 0 1px var(--ce-brand, #0f6cbd);
+}
+
+.rowDropForbidden {
+  border-color: var(--ce-bad, #c50f1f);
+  border-style: dashed;
+  background: var(--ce-bad-bg, #fdf3f4);
+}
+
+.indentGuides {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+
+.indentGuide {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--ce-stroke, #e0e0e0);
+}
+
+.chevronBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: var(--ce-text-2, #616161);
+  cursor: pointer;
+  flex: none;
+}
+
+.chevronBtn:hover {
+  background: rgba(0, 0, 0, 0.06);
+  color: var(--ce-text, #242424);
+}
+
+.chevronSpacer {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
+.rowIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  color: var(--ce-text-2, #616161);
+  flex: none;
+}
+
+.rowIconGroup {
+  color: var(--ce-brand, #0f6cbd);
+}
+
+.rowIconTable {
+  color: var(--ce-text-2, #616161);
+}
+
+.nameBtn {
+  display: block;
+  flex: 1;
+  min-width: 0;
+  height: 22px;
+  padding: 0 2px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  line-height: 22px;
+  text-align: left;
+  justify-content: flex-start;
+  cursor: inherit;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nameBtnGroup {
+  font-weight: 500;
+}
+
+.renameInput {
+  flex: 1;
+  min-width: 0;
+  height: 22px;
+  padding: 0 5px;
+  border: 1px solid var(--ce-brand, #0f6cbd);
+  border-radius: 3px;
+  background: var(--ce-surface, #ffffff);
+  color: var(--ce-text, #242424);
+  font: inherit;
+  font-size: 12px;
+  outline: none;
+}
+
+.countBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 8px;
+  background: var(--ce-hover, #f0f0f0);
+  color: var(--ce-text-2, #616161);
+  font-size: 10px;
+  line-height: 14px;
+  flex: none;
+}
+
+.rowSelected .countBadge {
+  background: rgba(15, 108, 189, 0.14);
+  color: var(--ce-brand-pressed, #0c3b5e);
+}
+
+.rowHidden .rowIcon,
+.rowHidden .nameBtn,
+.rowHidden .countBadge {
+  opacity: 0.48;
+}
+
+.rowActions {
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  flex: none;
+  margin-left: auto;
+}
+
+.rowActionBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: var(--ce-text-3, #8a8886);
+  cursor: pointer;
+  opacity: 0.45;
+}
+
+.rowActionBtnActive {
+  color: var(--ce-brand, #0f6cbd);
+  opacity: 1;
+}
+
+.rowActionBtnInherited {
+  color: var(--ce-text-3, #8a8886);
+  opacity: 0.65;
+}
+
+.rowSelected .rowActionBtn {
+  opacity: 1;
+}
+
+.rowActionBtn:hover {
+  background: rgba(0, 0, 0, 0.08);
+  color: var(--ce-text, #242424);
+  opacity: 1;
+}
+
+.row:hover .rowActionBtn,
+.row:focus-within .rowActionBtn {
+  opacity: 1;
+}
+
+.rootDropZone {
+  flex: 1;
+  min-height: 24px;
+  margin-top: 2px;
+  border-radius: var(--ce-radius, 4px);
+  border: 1px dashed transparent;
+  transition:
+    border-color 120ms ease,
+    background-color 120ms ease;
+}
+
+.rootDropZoneActive {
+  border-color: var(--ce-brand, #0f6cbd);
+  background: var(--ce-brand-tint, #ebf3fc);
+}
+
+.emptyState {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 8px;
+}
+
+.emptyAddBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 28px;
+  padding: 0 12px;
+  border: 1px solid var(--ce-stroke-strong, #d1d1d1);
+  border-radius: var(--ce-radius, 4px);
+  background: var(--ce-surface, #ffffff);
+  color: var(--ce-text, #242424);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.emptyAddBtn:hover {
+  background: var(--ce-hover, #f0f0f0);
+}

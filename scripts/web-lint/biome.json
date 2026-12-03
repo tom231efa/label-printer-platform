@@ -1,0 +1,10 @@
+{
+  "files": { "includes": ["**/*.js"] },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "none",
+      "correctness": { "noUndeclaredVariables": "error", "noUnusedImports": "error" }
+    }
+  }
+}

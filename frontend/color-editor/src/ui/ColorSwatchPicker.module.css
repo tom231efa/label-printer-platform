@@ -1,0 +1,205 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  position: relative;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.label {
+  font-size: 12px;
+  color: var(--ce-text-2, #616161);
+}
+
+.bicolorGroup {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.bicolorBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 26px;
+  padding: 2px 8px;
+  border: 1px solid var(--ce-stroke-strong, #d1d1d1);
+  border-radius: var(--ce-radius, 4px);
+  background: var(--ce-surface, #ffffff);
+  color: var(--ce-text, #242424);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.bicolorBtn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.bicolorBtn[aria-pressed="true"] {
+  border-color: var(--ce-brand, #0f6cbd);
+  background: var(--ce-brand-tint, #ebf3fc);
+  color: var(--ce-brand-pressed, #0c3b5e);
+  font-weight: 600;
+}
+
+.bicolorBtn:hover:not(:disabled) {
+  background: var(--ce-hover, #f0f0f0);
+}
+
+.swatchDot {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  flex: none;
+}
+
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  padding: 2px 8px;
+  border: 1px solid var(--ce-stroke-strong, #d1d1d1);
+  border-radius: var(--ce-radius, 4px);
+  background: var(--ce-surface, #ffffff);
+  color: var(--ce-text, #242424);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.trigger:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.trigger:hover:not(:disabled) {
+  background: var(--ce-subtle, #fafafa);
+  border-color: #c7c7c7;
+}
+
+.hexText {
+  font-family: var(--ce-mono, monospace);
+  font-size: 11px;
+  color: var(--ce-text-2, #616161);
+}
+
+.popover {
+  margin-top: 4px;
+  padding: 8px;
+  border: 1px solid var(--ce-stroke-strong, #d1d1d1);
+  border-radius: 6px;
+  background: var(--ce-surface, #ffffff);
+  box-shadow: var(--ce-shadow-16, 0 8px 16px rgba(0, 0, 0, 0.14));
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.satBox {
+  position: relative;
+  width: 100%;
+  height: 116px;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: crosshair;
+  touch-action: none;
+  border: 1px solid var(--ce-stroke, #e0e0e0);
+  background-image:
+    linear-gradient(to top, #000000, rgba(0, 0, 0, 0)),
+    linear-gradient(to right, #ffffff, rgba(255, 255, 255, 0));
+}
+
+.satThumb {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.45);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.hueBar {
+  position: relative;
+  width: 100%;
+  height: 14px;
+  border-radius: 7px;
+  cursor: ew-resize;
+  touch-action: none;
+  background: linear-gradient(
+    to right,
+    #ff0000 0%,
+    #ffff00 17%,
+    #00ff00 33%,
+    #00ffff 50%,
+    #0000ff 67%,
+    #ff00ff 83%,
+    #ff0000 100%
+  );
+  border: 1px solid var(--ce-stroke, #e0e0e0);
+}
+
+.hueThumb {
+  position: absolute;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.45);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.hexRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hexInput {
+  flex: 1;
+  min-width: 0;
+  min-height: 26px;
+  padding: 2px 6px;
+  border: 1px solid var(--ce-stroke-strong, #d1d1d1);
+  border-radius: var(--ce-radius, 4px);
+  font-family: var(--ce-mono, monospace);
+  font-size: 12px;
+  background: var(--ce-surface, #ffffff);
+  color: var(--ce-text, #242424);
+}
+
+.swatchGrid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 4px;
+}
+
+.swatchCell {
+  width: 100%;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.swatchCell[aria-pressed="true"] {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: 1px;
+}

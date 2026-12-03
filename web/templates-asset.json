@@ -1,0 +1,78 @@
+{
+  "category": "asset",
+  "templates": [
+    {"id":"asset-tag-24","name":"固定资产标签","category":"asset","tape_mm":24,"keywords":["资产","固定资产","设备","条码","编号","asset","资产标签","盘点"],
+      "document": {"schema_version":1,"width_mm":76,"height_mm":18,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"r1","type":"rect","x_mm":2,"y_mm":0.6,"width_mm":72,"height_mm":4.2,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"t2","type":"text","x_mm":3.2,"y_mm":0.7,"width_mm":30,"height_mm":4,"rotation":0,"text":"固定资产","font_size_mm":2.8,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"letter_spacing_mm":0.5,"color":"#ffffff"},
+        {"id":"t3","type":"text","x_mm":40,"y_mm":0.7,"width_mm":33,"height_mm":4,"rotation":0,"text":"单位名称","font_size_mm":2.2,"line_height":1.15,"align":"right","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"单位名称","color":"#ffffff"},
+        {"id":"t4","type":"text","x_mm":2,"y_mm":5.6,"width_mm":31,"height_mm":4.6,"rotation":0,"text":"设备名称","font_size_mm":3.6,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"设备名称"},
+        {"id":"t5","type":"text","x_mm":2,"y_mm":10.6,"width_mm":31,"height_mm":3,"rotation":0,"text":"部门：使用部门","font_size_mm":2.3,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"使用部门"},
+        {"id":"t6","type":"text","x_mm":2,"y_mm":13.8,"width_mm":31,"height_mm":3,"rotation":0,"text":"购置：2026-01","font_size_mm":2.3,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"购置日期"},
+        {"id":"r7","type":"rect","x_mm":34.2,"y_mm":6.2,"width_mm":0.25,"height_mm":10.6,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"b8","type":"barcode","x_mm":35.4,"y_mm":5.2,"width_mm":38.6,"height_mm":9.4,"rotation":0,"symbology":"CODE_128","text":"ZC0001","size_mode":"mm","narrow_bar_mm":0.25,"bar_height_mm":6,"include_text":false,"link_id":"asset-no","name":"资产编号"},
+        {"id":"t9","type":"text","x_mm":35.4,"y_mm":14.6,"width_mm":38.6,"height_mm":3,"rotation":0,"text":"ZC0001","font_size_mm":2.4,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"letter_spacing_mm":0.4,"link_id":"asset-no"}
+      ],
+      "table_groups": []}},
+    {"id":"asset-qr-18","name":"资产二维码","category":"asset","tape_mm":18,"keywords":["资产","二维码","编号","责任人","qr","固定资产","设备","扫码"],
+      "document": {"schema_version":1,"width_mm":52,"height_mm":15.2,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"t1","type":"text","x_mm":2,"y_mm":0.5,"width_mm":33.4,"height_mm":2.8,"rotation":0,"text":"资产编号","font_size_mm":2.0,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false},
+        {"id":"t2","type":"text","x_mm":2,"y_mm":3.3,"width_mm":33.4,"height_mm":5.4,"rotation":0,"text":"ZC0001","font_size_mm":4.6,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"link_id":"asset-no"},
+        {"id":"r3","type":"rect","x_mm":2,"y_mm":9.2,"width_mm":33.4,"height_mm":0.25,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"t4","type":"text","x_mm":2,"y_mm":9.7,"width_mm":33.4,"height_mm":3.0,"rotation":0,"text":"设备名称","font_size_mm":2.6,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"设备名称"},
+        {"id":"t5","type":"text","x_mm":2,"y_mm":12.6,"width_mm":33.4,"height_mm":2.5,"rotation":0,"text":"责任人：姓名","font_size_mm":2.0,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"责任人"},
+        {"id":"b6","type":"barcode","x_mm":36,"y_mm":0.6,"width_mm":14,"height_mm":14,"rotation":0,"symbology":"QR_CODE","text":"ZC0001","size_mode":"mm","narrow_bar_mm":0.35,"include_text":false,"qr_ec_level":"M","link_id":"asset-no","name":"资产编号"}
+      ],
+      "table_groups": []}},
+    {"id":"asset-mini-12","name":"资产小标","category":"asset","tape_mm":12,"keywords":["资产","小标","条码","编号","窄带","固定资产","设备"],
+      "document": {"schema_version":1,"width_mm":56,"height_mm":9.8,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"t1","type":"text","x_mm":2,"y_mm":0.4,"width_mm":16.2,"height_mm":5.0,"rotation":0,"text":"ZC0001","font_size_mm":4.0,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"link_id":"asset-no"},
+        {"id":"t2","type":"text","x_mm":2,"y_mm":5.4,"width_mm":16.2,"height_mm":3.9,"rotation":0,"text":"设备名称","font_size_mm":2.8,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"设备名称"},
+        {"id":"b3","type":"barcode","x_mm":18.4,"y_mm":0.3,"width_mm":35.6,"height_mm":9.2,"rotation":0,"symbology":"CODE_128","text":"ZC0001","size_mode":"mm","narrow_bar_mm":0.25,"bar_height_mm":6.0,"include_text":false,"link_id":"asset-no","name":"资产编号"}
+      ],
+      "table_groups": []}},
+    {"id":"asset-card-62x29","name":"资产卡片","category":"asset","label_mm":[62,29],"keywords":["资产","模切","二维码","表格","卡片","固定资产","设备","资产标签"],
+      "document": {"schema_version":1,"width_mm":62,"height_mm":29,"dpi":300,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":1.5,"right":1.5,"bottom":1.5,"left":1.5},"margin_uniform":true,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"r13","type":"rect","x_mm":1.5,"y_mm":1.5,"width_mm":59,"height_mm":5.2,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"t14","type":"text","x_mm":3,"y_mm":1.7,"width_mm":30,"height_mm":4.8,"rotation":0,"text":"资产标签","font_size_mm":3,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"letter_spacing_mm":0.5,"color":"#ffffff"},
+        {"id":"t15","type":"text","x_mm":32,"y_mm":1.7,"width_mm":27,"height_mm":4.8,"rotation":0,"text":"单位名称","font_size_mm":2.2,"line_height":1.15,"align":"right","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"单位名称","color":"#ffffff"},
+        {"id":"r1","type":"rect","x_mm":1.5,"y_mm":7.6,"width_mm":10,"height_mm":6.63,"rotation":0,"stroke_mm":0.25,"table_group":"t-asset","table_cell":"0:0","group_id":"t-asset"},
+        {"id":"t2","type":"text","x_mm":2,"y_mm":7.9,"width_mm":9,"height_mm":6.03,"rotation":0,"text":"名称","font_size_mm":2.4,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"table_group":"t-asset","table_cell":"0:0","group_id":"t-asset"},
+        {"id":"r3","type":"rect","x_mm":11.5,"y_mm":7.6,"width_mm":28,"height_mm":6.63,"rotation":0,"stroke_mm":0.25,"table_group":"t-asset","table_cell":"0:1","group_id":"t-asset"},
+        {"id":"t4","type":"text","x_mm":12,"y_mm":7.9,"width_mm":27,"height_mm":6.03,"rotation":0,"text":"设备名称","font_size_mm":2.8,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"设备名称","table_group":"t-asset","table_cell":"0:1","group_id":"t-asset"},
+        {"id":"r5","type":"rect","x_mm":1.5,"y_mm":14.23,"width_mm":10,"height_mm":6.63,"rotation":0,"stroke_mm":0.25,"table_group":"t-asset","table_cell":"1:0","group_id":"t-asset"},
+        {"id":"t6","type":"text","x_mm":2,"y_mm":14.53,"width_mm":9,"height_mm":6.03,"rotation":0,"text":"编号","font_size_mm":2.4,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"table_group":"t-asset","table_cell":"1:0","group_id":"t-asset"},
+        {"id":"r7","type":"rect","x_mm":11.5,"y_mm":14.23,"width_mm":28,"height_mm":6.63,"rotation":0,"stroke_mm":0.25,"table_group":"t-asset","table_cell":"1:1","group_id":"t-asset"},
+        {"id":"t8","type":"text","x_mm":12,"y_mm":14.53,"width_mm":27,"height_mm":6.03,"rotation":0,"text":"ZC0001","font_size_mm":2.8,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"资产编号","table_group":"t-asset","table_cell":"1:1","group_id":"t-asset"},
+        {"id":"r9","type":"rect","x_mm":1.5,"y_mm":20.86,"width_mm":10,"height_mm":6.64,"rotation":0,"stroke_mm":0.25,"table_group":"t-asset","table_cell":"2:0","group_id":"t-asset"},
+        {"id":"t10","type":"text","x_mm":2,"y_mm":21.16,"width_mm":9,"height_mm":6.04,"rotation":0,"text":"部门","font_size_mm":2.4,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"table_group":"t-asset","table_cell":"2:0","group_id":"t-asset"},
+        {"id":"r11","type":"rect","x_mm":11.5,"y_mm":20.86,"width_mm":28,"height_mm":6.64,"rotation":0,"stroke_mm":0.25,"table_group":"t-asset","table_cell":"2:1","group_id":"t-asset"},
+        {"id":"t12","type":"text","x_mm":12,"y_mm":21.16,"width_mm":27,"height_mm":6.04,"rotation":0,"text":"使用部门","font_size_mm":2.6,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"使用部门","table_group":"t-asset","table_cell":"2:1","group_id":"t-asset"},
+        {"id":"b16","type":"barcode","x_mm":41.4,"y_mm":8.1,"width_mm":19.1,"height_mm":19.1,"rotation":0,"symbology":"QR_CODE","text":"ZC0001","size_mode":"mm","narrow_bar_mm":0.5,"include_text":false,"qr_ec_level":"M","name":"二维码"}
+      ],
+      "table_groups": [
+        {"id":"t-asset","rows":3,"columns":2,"x_mm":1.5,"y_mm":7.6,"width_mm":38,"height_mm":19.9,"font_size_mm":2.2,"line_width_mm":0.25,"line_style":"solid","padding_mm":0.5,"cells":[{"row":0,"col":0,"rowspan":1,"colspan":1,"text":"名称","kind":"text"},{"row":0,"col":1,"rowspan":1,"colspan":1,"text":"设备名称","kind":"text"},{"row":1,"col":0,"rowspan":1,"colspan":1,"text":"编号","kind":"text"},{"row":1,"col":1,"rowspan":1,"colspan":1,"text":"ZC0001","kind":"text"},{"row":2,"col":0,"rowspan":1,"colspan":1,"text":"部门","kind":"text"},{"row":2,"col":1,"rowspan":1,"colspan":1,"text":"使用部门","kind":"text"}]}
+      ]}},
+    {"id":"asset-rfid-100x50","name":"RFID资产标","category":"asset","label_mm":[100,50],"media_kinds":["die_cut"],"media_shape":"rectangular","keywords":["RFID","智能标签","资产","芯片","禁压区","工业","模切","条码"],
+      "document": {"schema_version":1,"width_mm":100,"height_mm":50,"dpi":300,"type_id":"die_cut","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":2,"right":2,"bottom":2,"left":2},"margin_uniform":true,"image_settings":{},"mirror_output":false,
+      "label_shape":{"kind":"rectangular","keepout_zones":[{"kind":"rfid_inlay","enforcement":"warn","rect":{"feed_start_mm":70,"feed_end_mm":98,"cross_start_mm":2,"cross_end_mm":48}}]},
+      "objects": [
+        {"id":"r1","type":"rect","x_mm":2,"y_mm":2,"width_mm":66,"height_mm":8,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"t2","type":"text","x_mm":4,"y_mm":2.5,"width_mm":62,"height_mm":7,"rotation":0,"text":"RFID 固定资产","font_size_mm":4.6,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"color":"#ffffff"},
+        {"id":"s3","type":"symbol","x_mm":3,"y_mm":12.5,"width_mm":9,"height_mm":9,"rotation":0,"symbol_id":"chip"},
+        {"id":"t4","type":"text","x_mm":14,"y_mm":12,"width_mm":54,"height_mm":6,"rotation":0,"text":"工业控制终端","font_size_mm":4.4,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"设备名称"},
+        {"id":"t5","type":"text","x_mm":14,"y_mm":18.6,"width_mm":54,"height_mm":4.4,"rotation":0,"text":"EPC：E200-0010-2026","font_size_mm":2.8,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"编码"},
+        {"id":"r6","type":"rect","x_mm":2,"y_mm":24.5,"width_mm":66,"height_mm":0.3,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"b7","type":"barcode","x_mm":3,"y_mm":26.5,"width_mm":64,"height_mm":13.5,"rotation":0,"symbology":"CODE_128","text":"RF20260001","size_mode":"mm","narrow_bar_mm":0.35,"bar_height_mm":11,"include_text":false,"link_id":"rfid-epc","name":"资产条码"},
+        {"id":"t8","type":"text","x_mm":3,"y_mm":41.2,"width_mm":64,"height_mm":5.4,"rotation":0,"text":"RF20260001","font_size_mm":3.6,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"link_id":"rfid-epc"}
+      ],
+      "guide_regions": [
+        {"x_mm":70,"y_mm":2,"width_mm":28,"height_mm":46,"name":"RFID 芯片禁压区"}
+      ],
+      "table_groups": []}}
+  ]
+}

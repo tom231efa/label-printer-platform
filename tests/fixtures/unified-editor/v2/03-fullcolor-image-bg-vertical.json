@@ -1,0 +1,94 @@
+{
+  "schema_version": 2,
+  "color_mode": "full_color",
+  "canvas": {
+    "width_mm": 19,
+    "length_mm": 60,
+    "auto_length": true,
+    "orientation": "vertical",
+    "margin_preset": "small",
+    "margin_mm": { "top": 2, "right": 2, "bottom": 2, "left": 2 },
+    "bleed_mm": 0.508,
+    "reference_dpi": 320
+  },
+  "background": {
+    "kind": "image",
+    "asset_id": "asset-fixture-bg-01",
+    "fit": "cover",
+    "crop_rect": { "x": 0.05, "y": 0.05, "w": 0.9, "h": 0.9 },
+    "filter": {
+      "preset": "vivid",
+      "brightness": 10,
+      "contrast": 15,
+      "saturation": 20
+    },
+    "opacity": 0.7
+  },
+  "frame": {
+    "frame_id": "frame-ribbon",
+    "primary_color": "#2B2F36",
+    "secondary_color": "#E05A4F",
+    "inset_mm": 0.8,
+    "stroke_scale": 0.9
+  },
+  "objects": [
+    {
+      "id": "v2-v-title",
+      "type": "text",
+      "name": "纵向标题",
+      "x_mm": 2.5,
+      "y_mm": 6,
+      "width_mm": 14,
+      "height_mm": 12,
+      "rotation_deg": 0,
+      "flip_x": false,
+      "flip_y": false,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "content": "照片背景",
+      "font_family": "sans-serif",
+      "font_size_pt": 11,
+      "bold": true,
+      "italic": false,
+      "underline": false,
+      "align": "center",
+      "vertical": false,
+      "line_height": 1.2,
+      "letter_spacing": 0,
+      "fill": { "kind": "solid", "color": "#FFFFFF" },
+      "deco": {
+        "style": "outline",
+        "stroke_color": "#1F2937",
+        "stroke_width_mm": 0.45,
+        "shadow_color": "rgba(0,0,0,0.35)",
+        "shadow_blur_mm": 0.6,
+        "shadow_offset_x_mm": 0.3,
+        "shadow_offset_y_mm": 0.3
+      }
+    },
+    {
+      "id": "v2-v-sticker",
+      "type": "sticker",
+      "name": "太阳贴纸",
+      "x_mm": 3.5,
+      "y_mm": 24,
+      "width_mm": 12,
+      "height_mm": 12,
+      "rotation_deg": 0,
+      "flip_x": false,
+      "flip_y": false,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "sticker_id": "nature-sun",
+      "palette_overrides": {}
+    }
+  ],
+  "print_prefs": {
+    "mode": "color",
+    "brightness": 0,
+    "color_balance": [0, 1, 0],
+    "cut_mode": "full"
+  }
+}

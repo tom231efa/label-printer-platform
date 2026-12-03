@@ -1,0 +1,313 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 920;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.44);
+}
+
+.backdropDismiss {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  cursor: default;
+}
+
+.dialog {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  width: min(440px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  border: 1px solid var(--ce-stroke, #e0e0e0);
+  border-radius: 8px;
+  background: var(--ce-surface, #ffffff);
+  color: var(--ce-text, #242424);
+  box-shadow:
+    0 24px 48px rgba(0, 0, 0, 0.24),
+    0 0 2px rgba(0, 0, 0, 0.12);
+  font-family: var(--ce-font, sans-serif);
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--ce-stroke, #e0e0e0);
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.title {
+  margin: 0;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--ce-text, #242424);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px 16px;
+  overflow-y: auto;
+}
+
+.contextRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.lead {
+  margin: 0;
+  font-size: 13px;
+  line-height: 19px;
+  font-weight: 600;
+  color: var(--ce-text, #242424);
+}
+
+.targetChip {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding: 2px 8px;
+  border: 1px solid var(--ce-stroke, #e0e0e0);
+  border-radius: 10px;
+  background: var(--ce-subtle, #fafafa);
+  color: var(--ce-text-2, #616161);
+  font-size: 12px;
+  line-height: 16px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.transitionBar {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  padding: 4px 10px;
+  border: 1px solid var(--ce-stroke, #e0e0e0);
+  border-radius: var(--ce-radius, 4px);
+  background: var(--ce-subtle, #fafafa);
+}
+
+.modeChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--ce-text-2, #616161);
+}
+
+.modeChipTarget {
+  color: var(--ce-text, #242424);
+  font-weight: 600;
+}
+
+.transitionArrow {
+  display: inline-flex;
+  align-items: center;
+  color: var(--ce-text-3, #8a8886);
+}
+
+.impactBox {
+  border: 1px solid var(--ce-stroke, #e0e0e0);
+  border-radius: calc(var(--ce-radius, 4px) + 2px);
+  background: var(--ce-subtle, #fafafa);
+  overflow: hidden;
+}
+
+.impactHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--ce-stroke, #e0e0e0);
+  background: var(--ce-surface, #ffffff);
+}
+
+.impactHeading {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ce-text-2, #616161);
+}
+
+.totalBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 7px;
+  border-radius: 10px;
+  background: var(--ce-warn-bg, #fff9e6);
+  border: 1px solid #f0d78c;
+  color: var(--ce-warn, #8a5300);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.impactList {
+  list-style: none;
+  margin: 0;
+  padding: 6px 12px;
+  max-height: 176px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.impactRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 24px;
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.impactLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ce-text, #242424);
+}
+
+.impactBullet {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--ce-warn, #8a5300);
+  flex: none;
+}
+
+.impactCount {
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--ce-text-2, #616161);
+  white-space: nowrap;
+}
+
+.hintBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.undoHint {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--ce-text-2, #616161);
+}
+
+.cancelHint {
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--ce-text-3, #8a8886);
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 11px 16px 14px;
+  border-top: 1px solid var(--ce-stroke, #e0e0e0);
+  background: var(--ce-subtle, #fafafa);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 0 14px;
+  border: 1px solid var(--ce-stroke-strong, #d1d1d1);
+  border-radius: var(--ce-radius, 4px);
+  background: var(--ce-surface, #ffffff);
+  color: var(--ce-text, #242424);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 0.12s ease,
+    border-color 0.12s ease,
+    color 0.12s ease;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: 2px;
+}
+
+.btn:hover:not(:disabled) {
+  background: var(--ce-hover, #f0f0f0);
+  border-color: var(--ce-stroke-strong, #d1d1d1);
+}
+
+.btn:active:not(:disabled) {
+  background: var(--ce-pressed, #e0e0e0);
+  border-color: var(--ce-stroke-strong, #d1d1d1);
+}
+
+.dangerBtn {
+  border-color: #e4a3a9;
+  background: var(--ce-bad-bg, #fdf3f4);
+  color: var(--ce-bad, #c50f1f);
+}
+
+.dangerBtn:hover:not(:disabled) {
+  border-color: var(--ce-bad, #c50f1f);
+  background: #f9e1e4;
+}
+
+.dangerBtn:active:not(:disabled) {
+  border-color: var(--ce-bad, #c50f1f);
+  background: #f3cdd2;
+}
+
+.primaryBtn {
+  border-color: var(--ce-brand, #0f6cbd);
+  background: var(--ce-brand, #0f6cbd);
+  color: #ffffff;
+}
+
+.primaryBtn:hover:not(:disabled) {
+  border-color: var(--ce-brand-hover, #115ea3);
+  background: var(--ce-brand-hover, #115ea3);
+}
+
+.primaryBtn:active:not(:disabled) {
+  border-color: var(--ce-brand-pressed, #0c3b5e);
+  background: var(--ce-brand-pressed, #0c3b5e);
+}

@@ -1,0 +1,407 @@
+/* Shared modal overlay & widget styles for TileSelectModal, ResumeCutModal, and VendorOptionsPanel graphics */
+
+.subBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 960;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.48);
+}
+
+.subDialog {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  width: min(520px, calc(100vw - 32px));
+  max-height: calc(100vh - 40px);
+  border: 1px solid var(--ce-stroke, var(--stroke, #e0e0e0));
+  border-radius: 8px;
+  background: var(--ce-surface, var(--surface, #ffffff));
+  color: var(--ce-text, var(--text, #242424));
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.28);
+  font-family: var(--ce-font, var(--font, sans-serif));
+  overflow: hidden;
+}
+
+.subHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--ce-stroke, var(--stroke, #e0e0e0));
+}
+
+.subTitle {
+  margin: 0;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+}
+
+.subBody {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px 16px;
+  overflow-y: auto;
+}
+
+.subFooter {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 10px 16px;
+  border-top: 1px solid var(--ce-stroke, var(--stroke, #e0e0e0));
+  background: var(--ce-subtle, var(--subtle, #fafafa));
+  flex-wrap: wrap;
+}
+
+/* Cut mode graphic cards */
+.cutCardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
+  gap: 6px;
+}
+
+.cutCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 6px 4px;
+  border: 1px solid var(--ce-stroke-strong, var(--stroke-strong, #d1d1d1));
+  border-radius: 5px;
+  background: var(--ce-surface, var(--surface, #ffffff));
+  color: var(--ce-text, var(--text, #242424));
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+button.cutCard:disabled {
+  opacity: 1;
+  border-color: var(--ce-stroke-strong, var(--stroke-strong, #c8c8c8));
+  background: var(--ce-subtle, var(--subtle, #f3f3f3));
+  color: var(--ce-text-2, var(--text-2, #616161));
+  cursor: not-allowed;
+}
+
+.cutCardActive {
+  border-color: var(--ce-brand, var(--brand, #0f6cbd));
+  background: var(--ce-brand-tint, var(--brand-tint, #ebf3fc));
+  color: var(--ce-brand-pressed, var(--brand-pressed, #0c3b5e));
+  font-weight: 600;
+}
+
+.cutArtBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 22px;
+}
+
+.cutArtBox svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Supply preview badge */
+.supplyPreviewRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.supplyArtBox {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 30px;
+  padding: 3px 1px;
+  border: 1px solid var(--ce-stroke-strong, var(--stroke-strong, #d1d1d1));
+  border-radius: 4px;
+  background: var(--ce-surface, var(--surface, #ffffff));
+  overflow: hidden;
+}
+
+.supplyArtBox svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Compact inline info trigger & floating note popover */
+.infoPopoverWrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.infoTriggerBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ce-text-2, var(--text-2, #616161));
+  cursor: pointer;
+}
+
+.infoTriggerBtn:hover {
+  background: var(--ce-hover, var(--hover, #f0f0f0));
+  color: var(--ce-text, var(--text, #242424));
+}
+
+.infoPopoverBox {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 30;
+  min-width: 180px;
+  max-width: 260px;
+  padding: 6px 10px;
+  border: 1px solid var(--ce-stroke-strong, var(--stroke-strong, #d1d1d1));
+  border-radius: 6px;
+  background: var(--ce-surface, var(--surface, #ffffff));
+  color: var(--ce-text, var(--text, #242424));
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 17px;
+  white-space: normal;
+}
+
+.infoPopoverBoxRight {
+  left: auto;
+  right: 0;
+}
+
+.autoCfgMenu {
+  min-width: 148px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.autoCfgItem {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  min-height: 28px;
+  padding: 5px 10px;
+  border: 0;
+  border-radius: var(--ce-radius, 4px);
+  background: transparent;
+  color: var(--ce-text, var(--text, #242424));
+  font: inherit;
+  font-size: 12px;
+  line-height: 16px;
+  text-align: left;
+  cursor: pointer;
+}
+
+button.autoCfgItem:disabled {
+  opacity: 1;
+  border-color: transparent;
+  background: transparent;
+  color: var(--ce-text-3, var(--text-3, #767676));
+  cursor: not-allowed;
+}
+
+.autoCfgItem:focus-visible {
+  outline: 2px solid var(--ce-brand, var(--brand, #0f6cbd));
+  outline-offset: -2px;
+}
+
+.autoCfgItem:hover:not(:disabled) {
+  background: var(--ce-hover, var(--hover, #f0f0f0));
+}
+
+/* TileSelectModal 2D picker */
+.tilePickerHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--ce-text-2, var(--text-2, #616161));
+}
+
+.tilePickerActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tileGrid {
+  display: grid;
+  grid-template-columns: repeat(var(--tile-cols, 2), minmax(0, 1fr));
+  gap: 6px;
+}
+
+.tileCell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 4px 8px;
+  border: 1px solid var(--ce-stroke-strong, var(--stroke-strong, #d1d1d1));
+  border-radius: 5px;
+  background: var(--ce-surface, var(--surface, #ffffff));
+  color: var(--ce-text, var(--text, #242424));
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  user-select: none;
+}
+
+.tileCell:focus-within {
+  outline: 2px solid var(--ce-brand, var(--brand, #0f6cbd));
+  outline-offset: 1px;
+}
+
+/* Immune to global switch styling on input[type="checkbox"] in web/style.css */
+.tileCell input[type="checkbox"].tileCheckboxInput {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  opacity: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  pointer-events: none;
+  background: transparent;
+}
+
+.tileCell input[type="checkbox"].tileCheckboxInput::before,
+.tileCell input[type="checkbox"].tileCheckboxInput::after {
+  content: none;
+  display: none;
+}
+
+.tileCheckBox {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  border: 1.5px solid var(--ce-stroke-strong, var(--stroke-strong, #8a8a8a));
+  border-radius: 3px;
+  background: var(--ce-surface, var(--surface, #ffffff));
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.tileCheckBoxChecked {
+  border-color: var(--ce-brand, var(--brand, #0f6cbd));
+  background: var(--ce-brand, var(--brand, #0f6cbd));
+}
+
+.tileCellSelected {
+  border-color: var(--ce-brand, var(--brand, #0f6cbd));
+  background: var(--ce-brand-tint, var(--brand-tint, #ebf3fc));
+  color: var(--ce-brand-pressed, var(--brand-pressed, #0c3b5e));
+  font-weight: 600;
+}
+
+/* ResumeCutModal candidate rows */
+.recoverySummary {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--ce-stroke, var(--stroke, #e0e0e0));
+  border-radius: 6px;
+  background: var(--ce-subtle, var(--subtle, #fafafa));
+  font-size: 12px;
+}
+
+.recoveryTitleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.candidateList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.candidateRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--ce-stroke, var(--stroke, #e0e0e0));
+  border-radius: 5px;
+  background: var(--ce-surface, var(--surface, #ffffff));
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.candidateRowDisabled {
+  opacity: 0.56;
+  cursor: not-allowed;
+}
+
+.candidateMain {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.candidateMeta {
+  font-size: 11px;
+  color: var(--ce-text-2, var(--text-2, #616161));
+  text-align: right;
+}
+
+.candidatePositive {
+  color: #107c10;
+}
+
+.candidateWarn {
+  color: var(--ce-warn, #8a5300);
+}
+
+/* Epson die-cut label alignment group */
+.dieCutGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 9px 10px;
+  border: 1px solid var(--ce-stroke, var(--stroke, #e0e0e0));
+  border-radius: 5px;
+  background: var(--ce-surface, var(--surface, #ffffff));
+}
+
+.dieCutGroupTitle {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  color: var(--ce-text, var(--text, #242424));
+}

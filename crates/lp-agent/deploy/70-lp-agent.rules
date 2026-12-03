@@ -1,0 +1,17 @@
+# Local Printer Agent udev rules (whitelist vendors only; never wildcard all USB devices)
+# Install to: /etc/udev/rules.d/70-lp-agent.rules
+# Reload: sudo udevadm control --reload-rules && sudo udevadm trigger
+
+# Brother USB label printers (Printer Class 0x07/01 or labeler PID range 0x2000-0x2FFF; VID 0x04F9)
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="04f9", ENV{ID_USB_INTERFACES}=="*:0701*", MODE="0660", GROUP="lp", TAG+="uaccess"
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="04f9", ATTR{idProduct}=="2*", MODE="0660", GROUP="lp", TAG+="uaccess"
+
+# Epson LabelWorks USB printers (VID 0x04B8, shared PIDs 0x0705 and 0x0704)
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="04b8", ATTR{idProduct}=="0705", MODE="0660", GROUP="lp", TAG+="uaccess"
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="04b8", ATTR{idProduct}=="0704", MODE="0660", GROUP="lp", TAG+="uaccess"
+
+# K-Sun LabelWorks regional alias USB printers (VID 0x144D, PID 0x2012-0x2015)
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="144d", ATTR{idProduct}=="2012", MODE="0660", GROUP="lp", TAG+="uaccess"
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="144d", ATTR{idProduct}=="2013", MODE="0660", GROUP="lp", TAG+="uaccess"
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="144d", ATTR{idProduct}=="2014", MODE="0660", GROUP="lp", TAG+="uaccess"
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="144d", ATTR{idProduct}=="2015", MODE="0660", GROUP="lp", TAG+="uaccess"

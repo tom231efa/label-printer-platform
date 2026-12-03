@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "width_mm": 90,
+  "height_mm": 36,
+  "dpi": 360,
+  "type_id": "",
+  "orientation": "landscape",
+  "length_mode": "fixed",
+  "margins_mm": { "top": 1.5, "right": 1.5, "bottom": 1.5, "left": 1.5 },
+  "margin_uniform": true,
+  "image_settings": {},
+  "mirror_output": false,
+  "objects": [
+    { "id": "fr-single", "type": "frame", "name": "单线", "x_mm": 2, "y_mm": 2, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "single", "stroke_mm": 0.4, "corner_mm": 1.5 },
+    { "id": "fr-double", "type": "frame", "name": "双线", "x_mm": 19.5, "y_mm": 2, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "double", "stroke_mm": 0.35, "corner_mm": 1.5 },
+    { "id": "fr-bold-thin", "type": "frame", "name": "粗细线", "x_mm": 37, "y_mm": 2, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "bold_thin", "stroke_mm": 0.35, "corner_mm": 1.5 },
+    { "id": "fr-rounded", "type": "frame", "name": "圆角", "x_mm": 54.5, "y_mm": 2, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "rounded", "stroke_mm": 0.4, "corner_mm": 2.5 },
+    { "id": "fr-rounded-double", "type": "frame", "name": "圆角双线", "x_mm": 72, "y_mm": 2, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "rounded_double", "stroke_mm": 0.35, "corner_mm": 2.5 },
+    { "id": "fr-chamfer", "type": "frame", "name": "切角", "x_mm": 2, "y_mm": 19, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "chamfer", "stroke_mm": 0.4, "corner_mm": 2.2 },
+    { "id": "fr-notched", "type": "frame", "name": "内凹角", "x_mm": 19.5, "y_mm": 19, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "notched", "stroke_mm": 0.4, "corner_mm": 2.2 },
+    { "id": "fr-folded", "type": "frame", "name": "折角", "x_mm": 37, "y_mm": 19, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "folded", "stroke_mm": 0.4, "corner_mm": 3 },
+    { "id": "fr-brackets", "type": "frame", "name": "角括", "x_mm": 54.5, "y_mm": 19, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "brackets", "stroke_mm": 0.45, "corner_mm": 3 },
+    { "id": "fr-ornate", "type": "frame", "name": "角花", "x_mm": 72, "y_mm": 19, "width_mm": 15.5, "height_mm": 14.5, "rotation": 0, "locked": false, "hidden": false, "frame_id": "ornate", "stroke_mm": 0.35, "corner_mm": 3.2 }
+  ],
+  "table_groups": []
+}

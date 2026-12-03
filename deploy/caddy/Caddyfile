@@ -1,0 +1,11 @@
+{
+	default_sni {$LP_GATEWAY_DEFAULT_SNI:localhost}
+}
+
+{$LP_PUBLIC_ORIGIN} {
+	encode zstd gzip
+	header Strict-Transport-Security "max-age=31536000"
+	reverse_proxy platform:8080 {
+		header_up X-Forwarded-For {remote_host}
+	}
+}

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>标签打印</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/editor.css">
+  <script type="module" src="/app.js"></script>
+  <!-- Fetch the whole module graph at once instead of discovering it import by import. -->
+  <link rel="modulepreload" href="/agent-helpers.js">
+  <link rel="modulepreload" href="/agent-wifi-direct.js">
+  <link rel="modulepreload" href="/agent-wifi-direct-ui.js">
+  <link rel="modulepreload" href="/app-agents.js">
+  <link rel="modulepreload" href="/app-common.js">
+  <link rel="modulepreload" href="/app-jobs.js">
+  <link rel="modulepreload" href="/app-printers.js">
+  <link rel="modulepreload" href="/art-select.js">
+  <link rel="modulepreload" href="/audit-format.js">
+  <link rel="modulepreload" href="/catalog-filter.js">
+  <link rel="modulepreload" href="/channel-link.js">
+  <link rel="modulepreload" href="/cut-mode-art.js">
+  <link rel="modulepreload" href="/data-view.js">
+  <link rel="modulepreload" href="/device-settings.js">
+  <link rel="modulepreload" href="/discovery.js">
+  <link rel="modulepreload" href="/editor-barcode.js">
+  <link rel="modulepreload" href="/editor-barcode-sequence.js">
+  <link rel="modulepreload" href="/editor-canvas-guides.js">
+  <link rel="modulepreload" href="/editor-data.js">
+  <link rel="modulepreload" href="/editor-data-dock.js">
+  <link rel="modulepreload" href="/editor-data-model.js">
+  <link rel="modulepreload" href="/editor-data-ops.js">
+  <link rel="modulepreload" href="/editor-data-ui.js">
+  <link rel="modulepreload" href="/editor-datetime.js">
+  <link rel="modulepreload" href="/editor-overlay-palette.js">
+  <link rel="modulepreload" href="/editor-margins.js">
+  <link rel="modulepreload" href="/editor-model.js">
+  <link rel="modulepreload" href="/editor-page.js">
+  <link rel="modulepreload" href="/editor-page-units.js">
+  <link rel="modulepreload" href="/editor-native-print.js">
+  <link rel="modulepreload" href="/editor-routing.js">
+  <link rel="modulepreload" href="/editor-sequence.js">
+  <link rel="modulepreload" href="/editor-shapes.js">
+  <link rel="modulepreload" href="/editor-symbols.js">
+  <link rel="modulepreload" href="/editor-frames.js">
+  <link rel="modulepreload" href="/editor-table-borders.js">
+  <link rel="modulepreload" href="/editor-table-cell-content.js">
+  <link rel="modulepreload" href="/editor-table-grid.js">
+  <link rel="modulepreload" href="/editor-text-layout.js">
+  <link rel="modulepreload" href="/epson-precut-ui.js">
+  <link rel="modulepreload" href="/icons.js">
+  <link rel="modulepreload" href="/issues.js">
+  <link rel="modulepreload" href="/job-recovery.js">
+  <link rel="modulepreload" href="/job-recovery-helpers.js">
+  <link rel="modulepreload" href="/label-style-art-parts.js">
+  <link rel="modulepreload" href="/notice-details.js">
+  <link rel="modulepreload" href="/notice-timer.js">
+  <link rel="modulepreload" href="/notice-toast.js">
+  <link rel="modulepreload" href="/print-configuration.js">
+  <link rel="modulepreload" href="/print-coordination.js">
+  <link rel="modulepreload" href="/print-pool.js">
+  <link rel="modulepreload" href="/print-pool-variants.js">
+  <link rel="modulepreload" href="/print-settings.js">
+  <link rel="modulepreload" href="/print-settings-brother.js">
+  <link rel="modulepreload" href="/print-settings-ql2.js">
+  <link rel="modulepreload" href="/print-settings-rules.js">
+  <link rel="modulepreload" href="/printer-linkage.js">
+  <link rel="modulepreload" href="/quick-print.js">
+  <link rel="modulepreload" href="/supply-art.js">
+  <link rel="modulepreload" href="/supply-select.js">
+  <link rel="modulepreload" href="/ui.js">
+  <link rel="modulepreload" href="/unified-editor-host.js">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转至主要内容</a>
+
+  <section id="login-screen" class="login-screen">
+    <div class="login-card">
+      <div class="login-brand"><span class="brand-tile" aria-hidden="true"></span>标签打印</div>
+      <h1>登录</h1>
+      <form id="login-form">
+        <label for="admin-token">访问密钥 <button type="button" class="info" aria-label="说明" data-tip="有效期 8 小时"></button></label>
+        <div class="password-field">
+          <input id="admin-token" type="password" autocomplete="off" spellcheck="false" required>
+          <button id="toggle-token" type="button" class="cmd password-toggle" aria-label="显示密钥" aria-pressed="false" data-tip="显示密钥"></button>
+        </div>
+        <div id="login-error" class="form-message" role="alert"></div>
+        <div class="form-actions"><button class="primary" type="submit">登录</button></div>
+      </form>
+    </div>
+  </section>
+
+  <div id="workspace" class="workspace" hidden>
+    <header class="suite-bar">
+      <button id="menu-toggle" class="suite-button" type="button" aria-label="导航" aria-expanded="false" aria-controls="rail" data-tip="导航"></button>
+      <a class="suite-title" href="#overview">标签打印</a>
+      <div class="suite-search"><label class="suite-search-field"><span class="sr-only">搜索</span><input id="global-search" type="search" placeholder="搜索设备或任务" autocomplete="off"></label><div id="global-search-results" class="search-popover" role="listbox" hidden></div></div>
+      <div class="suite-tools">
+        <span id="updated-at" class="suite-status" data-tip="状态自动刷新"></span>
+        <button id="sync-all" class="suite-button wide" type="button" data-tip="同步全部设备"></button>
+        <button id="help-button" class="suite-button" type="button" aria-label="使用说明" data-tip="使用说明"></button>
+        <button id="account-button" class="suite-button persona" type="button" aria-label="账户" data-tip="管理员会话">管</button>
+      </div>
+    </header>
+
+    <nav class="rail" id="rail" aria-label="主导航">
+      <a href="#overview" data-view="overview" data-icon="home">首页</a>
+      <a href="#editor" data-view="editor" data-icon="label">编辑</a>
+      <a href="#data" data-view="data" data-icon="table">数据</a>
+      <a href="#compose" data-view="compose" data-icon="bolt">快速打印</a>
+      <a href="#printers" data-view="printers" data-icon="printer">设备</a>
+      <a href="#jobs" data-view="jobs" data-icon="queue">任务<span id="attention-count" class="badge" hidden></span></a>
+      <a href="#audit" data-view="audit" data-icon="history">记录</a>
+      <a id="licenses-link" class="rail-footer" href="/licenses" target="_blank" rel="noopener" data-icon="document" data-tip="开源许可" aria-label="开源许可"></a>
+    </nav>
+
+    <main class="page" id="main" tabindex="-1">
+      <div id="page-error" class="message error" role="alert" hidden></div>
+
+      <section id="view-overview" class="view">
+        <div class="page-head"><h1>首页</h1><div class="command-bar" id="overview-actions"></div></div>
+        <div class="stat-row" id="metrics" aria-label="统计"></div>
+        <div class="card-grid">
+          <section class="card"><div class="card-head"><h2>设备</h2><a class="link" href="#printers">全部</a></div><div id="overview-printers"></div></section>
+          <section class="card"><div class="card-head"><h2>最近任务</h2><a class="link" href="#jobs">全部</a></div><div id="overview-jobs"></div></section>
+        </div>
+      </section>
+
+      <section id="view-printers" class="view" hidden>
+        <div class="page-head"><h1>设备</h1><div class="command-bar" id="printer-actions"></div><span id="printer-total" class="muted"></span></div>
+        <div class="card flush" id="printer-list"></div>
+        <section id="agent-section" class="agent-section" aria-label="代理"></section>
+      </section>
+
+      <section id="view-jobs" class="view" hidden>
+        <div class="page-head"><h1>任务</h1><div class="command-bar" id="job-actions"></div><span id="job-total" class="muted"></span></div>
+        <div class="pivot" id="job-pivot" role="tablist" aria-label="任务状态"></div>
+        <div class="card flush"><div id="job-list"></div><div id="job-pager" class="pager"></div></div>
+      </section>
+
+      <section id="view-compose" class="view" hidden></section>
+      <section id="view-unified-editor" class="view view-editor" hidden></section>
+      <section id="view-data" class="view" hidden></section>
+
+      <section id="view-audit" class="view" hidden>
+        <div class="page-head"><h1>记录</h1><div class="command-bar" id="audit-actions"></div><span id="audit-total" class="muted"></span></div>
+        <div class="card flush"><div id="audit-list"></div><div id="audit-pager" class="pager"></div></div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="printer-dialog" class="form-dialog"></dialog>
+  <dialog id="agent-dialog" class="form-dialog wide"></dialog>
+  <dialog id="discovery-dialog" class="form-dialog wide"></dialog>
+  <div id="printer-panel-backdrop" class="side-panel-backdrop" hidden></div>
+  <aside id="printer-panel" class="side-panel" hidden aria-label="设备详情"></aside>
+  <div id="toast" role="status" class="toast" hidden></div>
+</body>
+</html>

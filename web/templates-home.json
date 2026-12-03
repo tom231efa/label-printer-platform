@@ -1,0 +1,76 @@
+{
+  "category": "home",
+  "templates": [
+    {"id":"home-box-12","name":"收纳盒","category":"home","tape_mm":12,"keywords":["收纳","整理","储物","箱子","家用","分类","物品"],
+      "document": {"schema_version":1,"width_mm":54,"height_mm":9.8,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"s1","type":"symbol","x_mm":2,"y_mm":0.9,"width_mm":8,"height_mm":8,"rotation":0,"symbol_id":"box"},
+        {"id":"t2","type":"text","x_mm":11,"y_mm":0.3,"width_mm":41,"height_mm":5.6,"rotation":0,"text":"物品类别","font_size_mm":4.4,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"letter_spacing_mm":0.3,"name":"类别"},
+        {"id":"t3","type":"text","x_mm":11,"y_mm":6,"width_mm":41,"height_mm":3.4,"rotation":0,"text":"存放位置","font_size_mm":2.2,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"位置"}
+      ],
+      "table_groups": []}},
+    {"id":"home-spice-9","name":"调料瓶标","category":"home","tape_mm":9,"keywords":["调料","厨房","瓶子","罐子","家用","调味","调料瓶","开封"],
+      "document": {"schema_version":1,"width_mm":44,"height_mm":7,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"f1","type":"frame","x_mm":2,"y_mm":0.25,"width_mm":40,"height_mm":6.5,"rotation":0,"frame_id":"capsule","stroke_mm":0.35},
+        {"id":"t2","type":"text","x_mm":5,"y_mm":0.6,"width_mm":17.4,"height_mm":5.8,"rotation":0,"text":"品名","font_size_mm":3.8,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"letter_spacing_mm":0.6,"name":"品名"},
+        {"id":"r3","type":"rect","x_mm":22.9,"y_mm":1.7,"width_mm":0.25,"height_mm":3.6,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"d4","type":"datetime","x_mm":23.8,"y_mm":0.6,"width_mm":15.2,"height_mm":5.8,"rotation":0,"dt_format":"[开封 ]MM-DD","dt_update_mode":"at_print","font_size_mm":2.6,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"dt_offset":{"years":0,"months":0,"weeks":0,"days":0,"hours":0,"minutes":0},"name":"开封日期"}
+      ],
+      "table_groups": []}},
+    {"id":"home-item-62x29","name":"物品收纳卡","category":"home","label_mm":[62,29],"keywords":["收纳","模切","物品","家用","日期","整理","储物","卡片"],
+      "document": {"schema_version":1,"width_mm":62,"height_mm":29,"dpi":300,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":1.5,"right":1.5,"bottom":1.5,"left":1.5},"margin_uniform":true,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"f1","type":"frame","x_mm":1.5,"y_mm":1.5,"width_mm":59,"height_mm":26,"rotation":0,"frame_id":"title_bar","stroke_mm":0.4,"corner_mm":5.6},
+        {"id":"t2","type":"text","x_mm":1.5,"y_mm":1.6,"width_mm":59,"height_mm":5.4,"rotation":0,"text":"家用收纳","font_size_mm":3,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"letter_spacing_mm":1,"color":"#ffffff"},
+        {"id":"s3","type":"symbol","x_mm":4,"y_mm":10.4,"width_mm":12,"height_mm":12,"rotation":0,"symbol_id":"home"},
+        {"id":"t4","type":"text","x_mm":18.4,"y_mm":8.6,"width_mm":40,"height_mm":7,"rotation":0,"text":"物品名称","font_size_mm":5,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"物品名称"},
+        {"id":"t5","type":"text","x_mm":18.4,"y_mm":16.2,"width_mm":40,"height_mm":3.6,"rotation":0,"text":"存放位置","font_size_mm":2.6,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"位置"},
+        {"id":"d6","type":"datetime","x_mm":18.4,"y_mm":20.6,"width_mm":40,"height_mm":3.6,"rotation":0,"dt_format":"[整理于 ]YYYY-MM-DD","dt_update_mode":"at_print","font_size_mm":2.4,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"dt_offset":{"years":0,"months":0,"weeks":0,"days":0,"hours":0,"minutes":0},"name":"整理日期"}
+      ],
+      "table_groups": []}},
+    {"id":"home-cable-6","name":"电源线标签","category":"home","tape_mm":6,"keywords":["电源线","充电器","适配器","插头","窄带","家用","电线","充电线","线材"],
+      "document": {"schema_version":1,"width_mm":50,"height_mm":4.5,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"s1","type":"symbol","x_mm":2,"y_mm":0.25,"width_mm":4.0,"height_mm":4.0,"rotation":0,"symbol_id":"plug"},
+        {"id":"t2","type":"text","x_mm":6.6,"y_mm":0.25,"width_mm":16.4,"height_mm":4.0,"rotation":0,"text":"设备名称","font_size_mm":3.4,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"link_id":"cord","name":"设备名称"},
+        {"id":"r3","type":"rect","x_mm":24.9,"y_mm":1.0,"width_mm":0.25,"height_mm":2.5,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"s4","type":"symbol","x_mm":27,"y_mm":0.25,"width_mm":4.0,"height_mm":4.0,"rotation":0,"symbol_id":"plug"},
+        {"id":"t5","type":"text","x_mm":31.6,"y_mm":0.25,"width_mm":16.4,"height_mm":4.0,"rotation":0,"text":"设备名称","font_size_mm":3.4,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"link_id":"cord"}
+      ],
+      "table_groups": []}},
+    {"id":"home-oval-38x25","name":"椭圆收纳标","category":"home","label_mm":[37.96,24.98],"media_kinds":["die_cut_oval"],"media_shape":"oval","keywords":["椭圆","模切","收纳","瓶罐","手作","厨房","家用","茶罐"],
+      "document": {"schema_version":1,"width_mm":37.96,"height_mm":24.98,"dpi":360,"type_id":"oval_label","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":1,"right":1,"bottom":1,"left":1},"margin_uniform":true,"image_settings":{},"mirror_output":false,
+      "label_shape":{"kind":"oval"},
+      "objects": [
+        {"id":"e1","type":"ellipse","x_mm":1.0,"y_mm":1.0,"width_mm":35.96,"height_mm":22.98,"rotation":0,"stroke_mm":0.3,"fill":"none"},
+        {"id":"t2","type":"text","x_mm":6.73,"y_mm":5.6,"width_mm":24.5,"height_mm":5.8,"rotation":0,"text":"手工花果茶","font_size_mm":4.0,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"品名"},
+        {"id":"r3","type":"rect","x_mm":9.23,"y_mm":12.4,"width_mm":19.5,"height_mm":0.25,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"t4","type":"text","x_mm":7.23,"y_mm":13.7,"width_mm":23.5,"height_mm":4.9,"rotation":0,"text":"常温密封保存","font_size_mm":2.6,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"保存说明"}
+      ],
+      "guide_regions": [
+        {"x_mm":6.3,"y_mm":4.4,"width_mm":25.36,"height_mm":16.18,"name":"椭圆安全区"}
+      ],
+      "table_groups": []}},
+    {"id":"home-fabric-name-12","name":"布带姓名贴","category":"home","tape_mm":12,"media_kinds":["fabric"],"media_shape":"continuous","keywords":["布带","熨烫","衣物","姓名贴","学生","幼儿园","校服","布料"],
+      "document": {"schema_version":1,"width_mm":48,"height_mm":9.8,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "label_shape":{"kind":"continuous"},
+      "objects": [
+        {"id":"s1","type":"symbol","x_mm":2.2,"y_mm":1.4,"width_mm":7.0,"height_mm":7.0,"rotation":0,"symbol_id":"star"},
+        {"id":"t2","type":"text","x_mm":10.2,"y_mm":0.5,"width_mm":35.6,"height_mm":5.2,"rotation":0,"text":"林小满","font_size_mm":4.2,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"姓名"},
+        {"id":"t3","type":"text","x_mm":10.2,"y_mm":5.9,"width_mm":35.6,"height_mm":3.4,"rotation":0,"text":"一年级二班","font_size_mm":2.4,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"班级"}
+      ],
+      "table_groups": []}},
+    {"id":"home-ribbon-gift-12","name":"缎带礼赠标","category":"home","tape_mm":12,"media_kinds":["ribbon"],"media_shape":"continuous","keywords":["缎带","丝带","礼赠","礼品","祝福","包装","重复","节日"],
+      "document": {"schema_version":1,"width_mm":96,"height_mm":9.8,"dpi":360,"type_id":"ribbon_repeat","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "label_shape":{"kind":"continuous"},
+      "objects": [
+        {"id":"s1","type":"symbol","x_mm":2.5,"y_mm":1.4,"width_mm":7.0,"height_mm":7.0,"rotation":0,"symbol_id":"gift"},
+        {"id":"t2","type":"text","x_mm":11.0,"y_mm":1.4,"width_mm":32.0,"height_mm":7.0,"rotation":0,"text":"祝君顺遂安康","font_size_mm":4.0,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"祝福语"},
+        {"id":"s3","type":"symbol","x_mm":45.0,"y_mm":1.9,"width_mm":6.0,"height_mm":6.0,"rotation":0,"symbol_id":"heart"},
+        {"id":"t4","type":"text","x_mm":53.0,"y_mm":1.4,"width_mm":32.0,"height_mm":7.0,"rotation":0,"text":"祝君顺遂安康","font_size_mm":4.0,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"重复祝福"},
+        {"id":"s5","type":"symbol","x_mm":86.5,"y_mm":1.4,"width_mm":7.0,"height_mm":7.0,"rotation":0,"symbol_id":"gift"}
+      ],
+      "table_groups": []}}
+  ]
+}

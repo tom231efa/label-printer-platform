@@ -1,0 +1,75 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+  user-select: none;
+}
+
+.corner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-right: 1px solid var(--ce-stroke-strong, #cbd5e1);
+  border-bottom: 1px solid var(--ce-stroke-strong, #cbd5e1);
+  background: var(--ce-subtle, #f1f5f9);
+  color: var(--ce-text-2, #475569);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  pointer-events: auto;
+  box-sizing: border-box;
+}
+
+.corner:hover {
+  background: var(--ce-hover, #e2e8f0);
+  color: var(--ce-text, #1e293b);
+}
+
+.corner:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: -2px;
+}
+
+.topRuler {
+  position: absolute;
+  top: 0;
+  display: block;
+  pointer-events: auto;
+  touch-action: none;
+  cursor: ns-resize;
+}
+
+.leftRuler {
+  position: absolute;
+  left: 0;
+  display: block;
+  pointer-events: auto;
+  touch-action: none;
+  cursor: ew-resize;
+}
+
+.locked {
+  cursor: default;
+}
+
+.coordBadge {
+  position: absolute;
+  z-index: 6;
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: var(--ce-brand, #0f6cbd);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 14px;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+}

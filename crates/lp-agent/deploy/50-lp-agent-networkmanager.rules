@@ -1,0 +1,17 @@
+// Least-privilege polkit rule for lp-agent Wi-Fi Direct (SoftAP) via NetworkManager.
+// Allows only the lp-agent system account to scan Wi-Fi, activate/deactivate volatile
+// connections, and manage in-memory connection settings, without granting radio toggles,
+// hostname/global-DNS edits, daemon reload, or hotspot sharing.
+polkit.addRule(function(action, subject) {
+    if (subject.user !== "lp-agent") {
+        return;
+    }
+    var allowedActions = [
+        "org.freedesktop.NetworkManager.network-control",
+        "org.freedesktop.NetworkManager.wifi.scan",
+        "org.freedesktop.NetworkManager.settings.modify.system"
+    ];
+    if (allowedActions.indexOf(action.id) !== -1) {
+        return polkit.Result.YES;
+    }
+});

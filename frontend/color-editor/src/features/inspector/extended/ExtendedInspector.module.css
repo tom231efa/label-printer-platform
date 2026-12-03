@@ -1,0 +1,187 @@
+/* Styles specific to extended inspector panels (barcode, symbol, sticker, frame, table).
+ * All shared panel, header, section, input, button, and lock-banner styles live in
+ * `../core/CoreInspector.module.css` (`coreInspectorStyles`). */
+
+.warnChip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 8px;
+  border: 1px solid #f2e0a6;
+  border-radius: var(--ce-radius, 4px);
+  background: var(--ce-warn-bg, #fff9e6);
+  color: var(--ce-warn, #8a5300);
+  font-size: 11px;
+}
+
+.previewCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid var(--ce-stroke, #e0e0e0);
+  border-radius: var(--ce-radius, 4px);
+  background: var(--ce-subtle, #fafafa);
+}
+
+.previewMain {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.previewTitle {
+  font-weight: 600;
+  color: var(--ce-text, #242424);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.previewSub {
+  font-size: 11px;
+  color: var(--ce-text-2, #616161);
+}
+
+.framePreviewBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  border: 1px solid var(--ce-stroke, #e0e0e0);
+  border-radius: var(--ce-radius, 4px);
+  background: var(--ce-subtle, #fafafa);
+}
+
+.stepperRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.stepperVal {
+  min-width: 28px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.presetGrid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.presetBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding: 2px;
+  border: 1px solid var(--ce-stroke-strong, #d1d1d1);
+  border-radius: var(--ce-radius, 4px);
+  background: var(--ce-surface, #ffffff);
+  color: var(--ce-text, #242424);
+  cursor: pointer;
+}
+
+.presetBtn:disabled {
+  border-color: var(--ce-stroke-strong, #d1d1d1);
+  background: var(--ce-subtle, #fafafa);
+  color: var(--ce-text-3, #6b6b6b);
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+.presetBtn:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: 1px;
+}
+
+.presetBtn[aria-pressed="true"] {
+  border-color: var(--ce-brand, #0f6cbd);
+  background: var(--ce-brand-tint, #ebf3fc);
+  color: var(--ce-brand-pressed, #0c3b5e);
+}
+
+.presetBtn:hover:not(:disabled) {
+  background: var(--ce-hover, #f0f0f0);
+}
+
+.borderRegionRow {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) 86px;
+  align-items: center;
+  gap: 6px;
+}
+
+.cellGrid {
+  display: grid;
+  gap: 2px;
+  padding: 4px;
+  border: 1px solid var(--ce-stroke, #e0e0e0);
+  border-radius: var(--ce-radius, 4px);
+  background: var(--ce-subtle, #fafafa);
+}
+
+.cellBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  padding: 2px 4px;
+  border: 1px solid var(--ce-stroke-strong, #d1d1d1);
+  border-radius: 2px;
+  background: var(--ce-surface, #ffffff);
+  color: var(--ce-text, #242424);
+  font: inherit;
+  font-size: 11px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.cellBtn:hover {
+  background: var(--ce-hover, #f0f0f0);
+}
+
+.cellBtn:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: 1px;
+}
+
+.cellBtnSelected {
+  border-color: var(--ce-brand, #0f6cbd);
+  background: var(--ce-brand-tint, #ebf3fc);
+  color: var(--ce-brand-pressed, #0c3b5e);
+  font-weight: 600;
+}
+
+.cellThumb {
+  max-width: 48px;
+  max-height: 36px;
+  object-fit: contain;
+  border-radius: 2px;
+}
+
+.dtPreview {
+  padding: 6px 8px;
+  border: 1px solid var(--ce-stroke, #e0e0e0);
+  border-radius: var(--ce-radius, 4px);
+  background: var(--ce-subtle, #fafafa);
+  font-family: var(--ce-mono, monospace);
+  font-size: 12px;
+  color: var(--ce-text, #242424);
+}
+
+.dtPreviewWarn {
+  border-color: #f2e0a6;
+  background: var(--ce-warn-bg, #fff9e6);
+  color: var(--ce-warn, #8a5300);
+}

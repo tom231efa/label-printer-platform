@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "default_now": "2026-06-15T09:30:00",
+  "v1": [
+    {
+      "id": "v1-01-text-effects-all9",
+      "file": "v1/01-text-effects-all9.json",
+      "schema_version": 1,
+      "title": "All 9 monochrome text effects, decorations, invert, group and link",
+      "coverage": ["text", "text_effects_9", "double_underline", "double_strike", "invert_text", "thousand_sep", "group_id", "link_id"],
+      "render_options": { "feed_dpi": 360, "head_dpi": 360 }
+    },
+    {
+      "id": "v1-02-text-modes-arc-vertical",
+      "file": "v1/02-text-modes-arc-vertical.json",
+      "schema_version": 1,
+      "title": "Arc text (up/down), vertical text, all 6 text box modes, drag_box and guides",
+      "coverage": ["text", "arc_text", "vertical_text", "text_box_modes_6", "drag_box", "guides"],
+      "render_options": { "feed_dpi": 360, "head_dpi": 360 }
+    },
+    {
+      "id": "v1-03-datetime-and-sequence",
+      "file": "v1/03-datetime-and-sequence.json",
+      "schema_version": 1,
+      "title": "DateTime formats/offsets/full-width digits and multi-segment sequence binding",
+      "coverage": ["datetime", "sequence_segments", "data_binding", "dt_offset_field", "dt_half_width"],
+      "render_options": {
+        "feed_dpi": 360,
+        "head_dpi": 360,
+        "now": "2026-06-15T09:30:00",
+        "index": 1,
+        "row": { "品名": "核心交换机", "保质天数": "30" }
+      }
+    },
+    {
+      "id": "v1-04-shapes-patterns-all10",
+      "file": "v1/04-shapes-patterns-all10.json",
+      "schema_version": 1,
+      "title": "All 10 1-bit fill patterns across rect, ellipse, polygon/star and arc",
+      "coverage": ["rect", "ellipse", "polygon", "arc", "fill_patterns_10", "star", "rounded_rect_xy"],
+      "render_options": { "feed_dpi": 360, "head_dpi": 360 }
+    },
+    {
+      "id": "v1-05-lines-styles-caps",
+      "file": "v1/05-lines-styles-caps.json",
+      "schema_version": 1,
+      "title": "All 6 line styles and all 6 endpoint cap types including rotated diagonal",
+      "coverage": ["line", "line_styles_6", "line_caps_6", "group_id"],
+      "render_options": { "feed_dpi": 360, "head_dpi": 360 }
+    },
+    {
+      "id": "v1-06-frames-batch-a",
+      "file": "v1/06-frames-batch-a.json",
+      "schema_version": 1,
+      "title": "Monochrome decorative frames 1-10 (single through ornate)",
+      "coverage": ["frame", "frames_1_to_10"],
+      "render_options": { "feed_dpi": 360, "head_dpi": 360 }
+    },
+    {
+      "id": "v1-07-frames-batch-b",
+      "file": "v1/07-frames-batch-b.json",
+      "schema_version": 1,
+      "title": "Monochrome decorative frames 11-20 (title_bar through hazard)",
+      "coverage": ["frame", "frames_11_to_20"],
+      "render_options": { "feed_dpi": 360, "head_dpi": 360 }
+    },
+    {
+      "id": "v1-08-symbols-all10-packs",
+      "file": "v1/08-symbols-all10-packs.json",
+      "schema_version": 1,
+      "title": "20 representative symbols across all 10 packs including knockout layers",
+      "coverage": ["symbol", "symbol_packs_10", "knockout_layers", "group_id"],
+      "render_options": { "feed_dpi": 360, "head_dpi": 360 }
+    },
+    {
+      "id": "v1-09-images-crop-key-mirror",
+      "file": "v1/09-images-crop-key-mirror.json",
+      "schema_version": 1,
+      "title": "Images with contain/cover/stretch, crop, white-key transparency, mirror and image_settings",
+      "coverage": ["image", "transparent_bg", "crop", "mirror_x", "mirror_y", "image_settings"],
+      "render_options": { "feed_dpi": 360, "head_dpi": 360 }
+    },
+    {
+      "id": "v1-10-barcodes-1d-2d-mm",
+      "file": "v1/10-barcodes-1d-2d-mm.json",
+      "schema_version": 1,
+      "title": "1D and 2D barcodes covering px/mm size modes, options, 90-deg rotation and binding",
+      "coverage": ["barcode", "barcode_1d", "barcode_2d", "barcode_mm_mode", "barcode_options", "edit_locked"],
+      "render_options": {
+        "feed_dpi": 360,
+        "head_dpi": 360,
+        "row": { "批次": "2026A" }
+      }
+    },
+    {
+      "id": "v1-11-table-merged-borders-cells",
+      "file": "v1/11-table-merged-borders-cells.json",
+      "schema_version": 1,
+      "title": "Merged 3x3 table with regional borders, size lock and text/datetime/barcode/image cells",
+      "coverage": ["table_groups", "table_merged", "table_regional_borders", "table_cell_kinds_4", "lock_table_size"],
+      "render_options": { "feed_dpi": 360, "head_dpi": 360, "now": "2026-06-15T09:30:00" }
+    },
+    {
+      "id": "v1-12-cable-wrap-layout",
+      "file": "v1/12-cable-wrap-layout.json",
+      "schema_version": 1,
+      "title": "Cable wrap layout with repeated text, guide_regions and layout_parameters",
+      "coverage": ["cable_layout", "cable_wrap", "guide_regions", "layout_parameters"],
+      "render_options": { "feed_dpi": 360, "head_dpi": 360 }
+    },
+    {
+      "id": "v1-13-cable-flag-layout",
+      "file": "v1/13-cable-flag-layout.json",
+      "schema_version": 1,
+      "title": "Cable flag ab_invert layout with 180-deg rotated face, dashed folds and guide_regions",
+      "coverage": ["cable_layout", "cable_flag", "guide_regions", "rotated_text_180"],
+      "render_options": { "feed_dpi": 360, "head_dpi": 360 }
+    },
+    {
+      "id": "v1-14-mirror-portrait-auto",
+      "file": "v1/14-mirror-portrait-auto.json",
+      "schema_version": 1,
+      "title": "Mirror output, portrait orientation, auto length, locked and hidden objects",
+      "coverage": ["mirror_output", "portrait", "auto_length", "locked", "hidden", "dpi_300"],
+      "render_options": { "feed_dpi": 300, "head_dpi": 300, "mirror_output": true, "now": "2026-06-15T09:30:00" }
+    },
+    {
+      "id": "v1-15-asymmetric-dpi-720x360",
+      "file": "v1/15-asymmetric-dpi-720x360.json",
+      "schema_version": 1,
+      "title": "Asymmetric DPI (feed_dpi 720 vs head_dpi 360) with table, rotated QR, frame and pattern",
+      "coverage": ["asymmetric_dpi", "table_groups", "barcode_rotated_90", "frame", "symbol", "fill_pattern"],
+      "render_options": { "feed_dpi": 720, "head_dpi": 360 }
+    },
+    {
+      "id": "v1-16-omitted-invert-text-defaults",
+      "file": "v1/16-omitted-invert-text-defaults.json",
+      "schema_version": 1,
+      "title": "Omitted v1 defaults for invert_text, datetime box mode, arc align, variable_length and sequence digits",
+      "coverage": ["invert_text_omitted_bg", "datetime_omitted_mode", "arc_omitted_align", "variable_length_omitted_fix", "sequence_omitted_digits", "table_cell_invert_text"],
+      "render_options": { "feed_dpi": 360, "head_dpi": 360, "now": "2026-06-15T09:30:00", "index": 2 }
+    },
+    {
+      "id": "v1-17-omitted-shapes-table-defaults",
+      "file": "v1/17-omitted-shapes-table-defaults.json",
+      "schema_version": 1,
+      "title": "Omitted v1 defaults for solid shape fill, 1px/0.2mm stroke_mm, partial table borders and white monochrome pattern/line",
+      "coverage": ["solid_fill_omitted_color", "omitted_stroke_mm", "table_partial_borders", "table_omitted_cell_stroke", "mono_white_pattern", "mono_white_line"],
+      "render_options": { "feed_dpi": 360, "head_dpi": 360 }
+    },
+    {
+      "id": "v1-18-table-cell-barcode-mm",
+      "file": "v1/18-table-cell-barcode-mm.json",
+      "schema_version": 1,
+      "title": "Table cells with mm-mode 1D and 2D barcodes (narrow_bar_mm, bar_height_mm) and outer-solid inner-dash borders",
+      "coverage": ["table_groups", "table_cell_barcode_mm", "barcode_mm_mode", "table_regional_borders"],
+      "render_options": { "feed_dpi": 360, "head_dpi": 360 }
+    }
+  ],
+  "v2": [
+    {
+      "id": "v2-01-fullcolor-solid-bg-text-deco",
+      "file": "v2/01-fullcolor-solid-bg-text-deco.json",
+      "schema_version": 2,
+      "color_mode": "full_color",
+      "title": "Full color 50mm solid background, double frame, all 4 text deco styles and vertical text",
+      "coverage": ["full_color", "bg_color", "frame", "text_deco_4", "vertical_text", "opacity"]
+    },
+    {
+      "id": "v2-02-fullcolor-pattern-bg-all-shapes",
+      "file": "v2/02-fullcolor-pattern-bg-all-shapes.json",
+      "schema_version": 2,
+      "color_mode": "full_color",
+      "title": "Full color 25mm with bleed, pattern background, corners frame, all 6 shapes and lines",
+      "coverage": ["full_color", "bleed_mm", "bg_pattern", "frame", "shape_kinds_6", "line_diagonal_dash"]
+    },
+    {
+      "id": "v2-03-fullcolor-image-bg-vertical",
+      "file": "v2/03-fullcolor-image-bg-vertical.json",
+      "schema_version": 2,
+      "color_mode": "full_color",
+      "title": "Full color 19mm vertical auto-length with image photo background, ribbon frame and sticker",
+      "coverage": ["full_color", "vertical_orientation", "auto_length", "bg_image", "frame", "sticker"]
+    },
+    {
+      "id": "v2-04-fullcolor-stickers-palettes",
+      "file": "v2/04-fullcolor-stickers-palettes.json",
+      "schema_version": 2,
+      "color_mode": "full_color",
+      "title": "Full color 50mm wave pattern, ticket frame and 5 category stickers with palette overrides",
+      "coverage": ["full_color", "bg_pattern", "frame", "stickers_5_categories", "palette_overrides"]
+    },
+    {
+      "id": "v2-05-fullcolor-image-masks-all8",
+      "file": "v2/05-fullcolor-image-masks-all8.json",
+      "schema_version": 2,
+      "color_mode": "full_color",
+      "title": "Full color 50mm image gallery covering all 8 trim_shape masks with crop and flip",
+      "coverage": ["full_color", "image", "trim_shapes_8", "crop_rect", "flip"]
+    },
+    {
+      "id": "v2-06-fullcolor-image-filters-all6",
+      "file": "v2/06-fullcolor-image-filters-all6.json",
+      "schema_version": 2,
+      "color_mode": "full_color",
+      "title": "Full color 50mm image gallery covering all 6 filter presets and brightness/contrast/saturation",
+      "coverage": ["full_color", "image", "filters_6", "bicolor_modes"]
+    },
+    {
+      "id": "v2-07-fullcolor-mixed-colors-downgrade",
+      "file": "v2/07-fullcolor-mixed-colors-downgrade.json",
+      "schema_version": 2,
+      "color_mode": "full_color",
+      "title": "Full color 12mm mixed mono/bicolor/full-color/alpha/sticker/photo downgrade test case",
+      "coverage": ["full_color", "mixed_colors", "downgrade_convert_delete", "opacity", "locked", "hidden"]
+    },
+    {
+      "id": "v2-08-fullcolor-narrow-9mm-zero-impact",
+      "file": "v2/08-fullcolor-narrow-9mm-zero-impact.json",
+      "schema_version": 2,
+      "color_mode": "full_color",
+      "title": "Full color 9mm pure monochrome content verifying zero-impact downgrade shortcut",
+      "coverage": ["full_color", "roll_9mm", "zero_impact_downgrade", "frame_null"]
+    },
+    {
+      "id": "v2-09-bicolor-ql62-full-featured",
+      "file": "v2/09-bicolor-ql62-full-featured.json",
+      "schema_version": 2,
+      "color_mode": "bicolor_black_red",
+      "title": "Bicolor 62mm horizontal with hazard pattern/frame, bicolor stickers, text outline and images",
+      "coverage": ["bicolor_black_red", "bg_pattern", "frame", "sticker", "image_threshold_dither", "text_outline"]
+    },
+    {
+      "id": "v2-10-bicolor-ql62-vertical-solid-red",
+      "file": "v2/10-bicolor-ql62-vertical-solid-red.json",
+      "schema_version": 2,
+      "color_mode": "bicolor_black_red",
+      "title": "Bicolor 62mm vertical auto-length with solid red background, white knockout text and cut none",
+      "coverage": ["bicolor_black_red", "vertical_orientation", "auto_length", "bg_color_red", "frame", "cut_mode_none"]
+    },
+    {
+      "id": "v2-11-fullcolor-migration-parity-edges",
+      "file": "v2/11-fullcolor-migration-parity-edges.json",
+      "schema_version": 2,
+      "color_mode": "full_color",
+      "title": "Full color 50mm migration parity edges: stretch image, star ratio 44, short/zero lines, translucent rgba background and colors",
+      "coverage": ["full_color", "image_stretch", "star_ratio_44", "short_line", "zero_line", "rgba_bg", "rgba_colors"]
+    },
+    {
+      "id": "v2-12-bicolor-opacity-zero-and-edges",
+      "file": "v2/12-bicolor-opacity-zero-and-edges.json",
+      "schema_version": 2,
+      "color_mode": "bicolor_black_red",
+      "title": "Bicolor 62mm migration parity edges: opacity 0 visibility preservation across all 5 types, stretch image, star ratio 44, and short/zero lines",
+      "coverage": ["bicolor_black_red", "opacity_zero_hidden", "image_stretch", "star_ratio_44", "short_line", "zero_line"]
+    }
+  ]
+}

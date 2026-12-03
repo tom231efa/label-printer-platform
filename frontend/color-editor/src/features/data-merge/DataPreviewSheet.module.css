@@ -1,0 +1,244 @@
+.sheet {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+  font-size: 12px;
+}
+
+.sheet thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--ce-subtle, #fafafa);
+  border-bottom: 1px solid var(--ce-stroke, #e0e0e0);
+  border-right: 1px solid var(--ce-stroke, #e0e0e0);
+  text-align: left;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.sheet thead th.markCol,
+.sheet tbody td.markCol {
+  width: 32px;
+  text-align: center;
+  padding: 3px 4px;
+  border-right: 1px solid var(--ce-stroke, #e0e0e0);
+  border-bottom: 1px solid var(--ce-stroke, #e0e0e0);
+}
+
+.sheet thead th.numCol {
+  width: 38px;
+  text-align: right;
+  padding: 3px 6px;
+  color: var(--ce-text-3, #8a8886);
+  font-weight: 500;
+  border-right: 1px solid var(--ce-stroke, #e0e0e0);
+  border-bottom: 1px solid var(--ce-stroke, #e0e0e0);
+  background: var(--ce-subtle, #fafafa);
+}
+
+.sheet tbody th.numColCell {
+  width: 38px;
+  padding: 0;
+  border-right: 1px solid var(--ce-stroke, #e0e0e0);
+  border-bottom: 1px solid var(--ce-stroke, #e0e0e0);
+  background: var(--ce-subtle, #fafafa);
+}
+
+.rowNumBtn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  min-height: 24px;
+  padding: 2px 6px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ce-text-3, #8a8886);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.rowNumBtn:hover {
+  background: var(--ce-hover, #f0f0f0);
+  color: var(--ce-text, #242424);
+}
+
+.rowNumBtn:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: -2px;
+}
+
+.rowNumBtnSelected {
+  background: var(--ce-brand-tint, #ebf3fc);
+  color: var(--ce-brand-pressed, #0c3b5e);
+  font-weight: 600;
+}
+
+.fieldHead {
+  padding: 0;
+}
+
+.sheet thead th.jointHead {
+  background: var(--ce-brand-tint, #ebf3fc);
+}
+
+.fieldHeadBtn {
+  display: block;
+  width: 100%;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ce-text, #242424);
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.fieldHeadBtn:hover {
+  color: var(--ce-brand, #0f6cbd);
+  background: var(--ce-hover, #f0f0f0);
+}
+
+.fieldHeadBtn:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: -2px;
+}
+
+.colRenameInput {
+  display: block;
+  width: 100%;
+  min-width: 84px;
+  height: 24px;
+  padding: 1px 6px;
+  border: 1px solid var(--ce-brand, #0f6cbd);
+  border-radius: 2px;
+  background: var(--ce-surface, #ffffff);
+  color: var(--ce-text, #242424);
+  font: inherit;
+  font-weight: 600;
+  outline: 0;
+}
+
+.sheet thead th.addColHead {
+  width: 30px;
+  min-width: 30px;
+  padding: 0;
+  border-right: 0;
+  text-align: center;
+}
+
+.addColBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-width: 28px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ce-text-2, #616161);
+  cursor: pointer;
+}
+
+.addColBtn:hover {
+  background: var(--ce-hover, #f0f0f0);
+  color: var(--ce-brand, #0f6cbd);
+}
+
+.addColBtn:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: -2px;
+}
+
+.sheet tbody tr.dataRow {
+  cursor: pointer;
+}
+
+.sheet tbody tr.selectedRow td,
+.sheet tbody tr.activeRow td,
+.sheet tbody tr.activeRow th.numColCell {
+  background: var(--ce-brand-tint, #ebf3fc);
+}
+
+.sheet tbody tr.dataRow:hover td {
+  background: var(--ce-subtle, #fafafa);
+}
+
+.sheet tbody tr.selectedRow:hover td,
+.sheet tbody tr.activeRow:hover td {
+  background: var(--ce-brand-tint, #ebf3fc);
+}
+
+.dataCell {
+  max-width: 220px;
+  padding: 3px 8px;
+  border-right: 1px solid var(--ce-stroke, #e0e0e0);
+  border-bottom: 1px solid var(--ce-stroke, #e0e0e0);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.jointCell {
+  color: var(--ce-text-2, #616161);
+  background: var(--ce-subtle, #fafafa);
+}
+
+.addColSpacer {
+  width: 30px;
+  padding: 0;
+  border-bottom: 1px solid var(--ce-stroke, #e0e0e0);
+  background: var(--ce-subtle, #fafafa);
+}
+
+.cellEditor {
+  width: 100%;
+  min-width: 100px;
+  padding: 2px 4px;
+  border: 1px solid var(--ce-brand, #0f6cbd);
+  border-radius: 2px;
+  background: var(--ce-surface, #ffffff);
+  color: var(--ce-text, #242424);
+  font: inherit;
+  resize: vertical;
+}
+
+.addRowTr {
+  background: var(--ce-subtle, #fafafa);
+}
+
+.addRowCell {
+  padding: 0;
+  border-bottom: 1px solid var(--ce-stroke, #e0e0e0);
+}
+
+.addRowBtn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  height: 26px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ce-text-2, #616161);
+  cursor: pointer;
+}
+
+.addRowBtn:hover {
+  background: var(--ce-hover, #f0f0f0);
+  color: var(--ce-brand, #0f6cbd);
+}
+
+.addRowBtn:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: -2px;
+}

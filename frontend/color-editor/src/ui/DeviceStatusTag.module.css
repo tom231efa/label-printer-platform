@@ -1,0 +1,45 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  padding: 1px 6px;
+  border: 1px solid var(--ce-stroke-strong, var(--stroke-strong, #d1d1d1));
+  border-radius: var(--ce-radius, var(--radius, 4px));
+  background: var(--ce-neutral-bg, var(--neutral-bg, #f3f3f3));
+  color: var(--ce-text-2, var(--text-2, #616161));
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.good {
+  border-color: var(--ce-good-border, var(--good-border, #9fd89f));
+  background: var(--ce-good-bg, var(--good-bg, #f1faf1));
+  color: var(--ce-good, var(--good, #107c10));
+}
+
+.busy {
+  border-color: var(--ce-busy-border, var(--busy-border, #a8cef0));
+  background: var(--ce-busy-bg, var(--busy-bg, #ebf3fc));
+  color: var(--ce-busy, var(--busy, #0f6cbd));
+}
+
+.warn {
+  border-color: var(--ce-warn-border, var(--warn-border, #e6c656));
+  background: var(--ce-warn-bg, var(--warn-bg, #fff9e6));
+  color: var(--ce-warn, var(--warn, #8a5300));
+}
+
+.bad {
+  border-color: var(--ce-bad-border, var(--bad-border, #e8aeb3));
+  background: var(--ce-bad-bg, var(--bad-bg, #fdf3f4));
+  color: var(--ce-bad, var(--bad, #c50f1f));
+}
+
+.neutral {
+  border-color: var(--ce-stroke-strong, var(--stroke-strong, #d1d1d1));
+  background: var(--ce-neutral-bg, var(--neutral-bg, #f3f3f3));
+  color: var(--ce-text-2, var(--text-2, #616161));
+}

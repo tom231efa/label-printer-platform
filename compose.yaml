@@ -1,0 +1,34 @@
+name: label-printer-platform
+services:
+  platform:
+    build: .
+    ports:
+      - "${LP_BIND:-127.0.0.1:8080}:8080"
+    environment:
+      LP_LISTEN: "0.0.0.0:8080"
+      LP_DATABASE: /data/platform.db
+      LP_ADMIN_TOKEN_FILE: /run/secrets/admin_token
+      LP_WORKERS: "4"
+      LP_PUBLIC_ORIGIN: "${LP_PUBLIC_ORIGIN:-}"
+      LP_ALLOW_HTTP_LOGIN: "${LP_ALLOW_HTTP_LOGIN:-}"
+      LP_ALLOWED_PORTS: "${LP_ALLOWED_PORTS:-}"
+      LP_JOB_PAYLOAD_RETENTION_DAYS: "${LP_JOB_PAYLOAD_RETENTION_DAYS:-}"
+      LP_AUDIT_RETENTION_DAYS: "${LP_AUDIT_RETENTION_DAYS:-}"
+    volumes:
+      - platform-data:/data
+    secrets:
+      - admin_token
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    stop_grace_period: 150s
+secrets:
+  admin_token:
+    file: ./.secrets/admin-token
+volumes:
+  platform-data:

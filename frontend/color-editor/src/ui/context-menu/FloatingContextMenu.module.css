@@ -1,0 +1,130 @@
+.menu {
+  position: fixed;
+  z-index: 600;
+  min-width: 184px;
+  max-width: 260px;
+  padding: 4px;
+  border: 1px solid var(--ce-stroke-strong, #d1d1d1);
+  border-radius: 6px;
+  background: var(--ce-surface, #ffffff);
+  box-shadow: var(--ce-shadow-16, 0 8px 16px rgba(0, 0, 0, 0.14), 0 0 2px rgba(0, 0, 0, 0.12));
+  color: var(--ce-text, #242424);
+  font-family: var(--ce-font, sans-serif);
+  font-size: 12px;
+  line-height: 16px;
+  user-select: none;
+  outline: 0;
+}
+
+.itemRow {
+  position: relative;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 28px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: var(--ce-radius, 4px);
+  background: transparent;
+  color: var(--ce-text, #242424);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.item:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: -2px;
+}
+
+.item:disabled {
+  color: var(--ce-disabled, #bdbdbd);
+  cursor: not-allowed;
+}
+
+.item:hover:not(:disabled),
+.itemActive:not(:disabled) {
+  background: var(--ce-hover, #f0f0f0);
+}
+
+.danger:not(:disabled) {
+  color: var(--ce-bad, #c50f1f);
+}
+
+.danger:hover:not(:disabled),
+.danger.itemActive:not(:disabled) {
+  background: var(--ce-bad-bg, #fdf3f4);
+}
+
+.icon {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+.iconSpacer {
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+
+.label {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.shortcut {
+  flex: none;
+  margin-left: 12px;
+  font-size: 11px;
+  color: var(--ce-text-3, #8a8886);
+}
+
+.chevron {
+  flex: none;
+  margin-left: 8px;
+  width: 14px;
+  height: 14px;
+  stroke: var(--ce-text-2, #616161);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+.separator {
+  border: 0;
+  height: 1px;
+  margin: 4px 6px;
+  background: var(--ce-stroke, #e0e0e0);
+}
+
+.submenu {
+  position: absolute;
+  top: -5px;
+  left: calc(100% + 2px);
+  z-index: 610;
+  min-width: 164px;
+  padding: 4px;
+  border: 1px solid var(--ce-stroke-strong, #d1d1d1);
+  border-radius: 6px;
+  background: var(--ce-surface, #ffffff);
+  box-shadow: var(--ce-shadow-16, 0 8px 16px rgba(0, 0, 0, 0.14), 0 0 2px rgba(0, 0, 0, 0.12));
+}
+
+.submenuLeft {
+  left: auto;
+  right: calc(100% + 2px);
+}

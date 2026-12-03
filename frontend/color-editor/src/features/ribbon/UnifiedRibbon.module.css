@@ -1,0 +1,649 @@
+.ribbonRoot {
+  display: flex;
+  flex-direction: column;
+  background: var(--ce-surface, #ffffff);
+  border-bottom: 1px solid var(--ce-stroke, #e0e0e0);
+  flex: none;
+  min-width: 0;
+}
+
+.tabBar {
+  display: flex;
+  align-items: stretch;
+  gap: 2px;
+  height: 30px;
+  padding: 0 10px;
+  background: var(--ce-subtle, #fafafa);
+  border-bottom: 1px solid var(--ce-stroke, #e0e0e0);
+  min-width: 0;
+}
+
+.tabBtn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0 12px;
+  border: 0;
+  border-radius: var(--ce-radius, 4px) var(--ce-radius, 4px) 0 0;
+  background: transparent;
+  color: var(--ce-text-2, #616161);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    color 0.12s ease,
+    background-color 0.12s ease;
+}
+
+.tabBtn:hover {
+  color: var(--ce-text, #242424);
+  background: var(--ce-hover, #f0f0f0);
+}
+
+.tabBtn:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: -2px;
+}
+
+.tabBtnActive {
+  color: var(--ce-brand, #0f6cbd);
+  background: var(--ce-surface, #ffffff);
+  font-weight: 600;
+}
+
+.tabBtnActive:hover {
+  color: var(--ce-brand, #0f6cbd);
+  background: var(--ce-surface, #ffffff);
+}
+
+.tabBtnActive::after {
+  content: "";
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 0;
+  height: 2px;
+  border-radius: 2px 2px 0 0;
+  background: var(--ce-brand, #0f6cbd);
+}
+
+.panelStrip {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  min-height: 40px;
+  padding: 4px 8px;
+  background: var(--ce-surface, #ffffff);
+  min-width: 0;
+}
+
+.group {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 2px;
+  padding: 0 7px;
+  border-left: 1px solid var(--ce-stroke, #e0e0e0);
+}
+
+.group:first-child {
+  border-left: 0;
+  padding-left: 2px;
+}
+
+.group:last-child {
+  padding-right: 2px;
+}
+
+.cmdBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 30px;
+  height: 30px;
+  padding: 0 7px;
+  border: 1px solid transparent;
+  border-radius: var(--ce-radius, 4px);
+  background: transparent;
+  color: var(--ce-text, #242424);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    background-color 0.1s ease,
+    border-color 0.1s ease,
+    color 0.1s ease;
+}
+
+.cmdBtn:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: 1px;
+}
+
+.cmdBtn:disabled {
+  cursor: not-allowed;
+  color: var(--ce-disabled, #bdbdbd);
+  background: transparent;
+  border-color: transparent;
+}
+
+.cmdBtn:hover:not(:disabled) {
+  background: var(--ce-hover, #f0f0f0);
+}
+
+.cmdBtn:active:not(:disabled) {
+  background: var(--ce-pressed, #e0e0e0);
+}
+
+.cmdBtnIconOnly {
+  width: 30px;
+  padding: 0;
+}
+
+.cmdBtnActive {
+  background: var(--ce-brand-tint, #ebf3fc);
+  border-color: var(--ce-brand, #0f6cbd);
+  color: var(--ce-brand-pressed, #0c3b5e);
+  font-weight: 500;
+}
+
+.cmdBtnActive:hover:not(:disabled) {
+  background: #dcebfa;
+}
+
+.cmdBtnDanger:hover:not(:disabled) {
+  background: var(--ce-bad-bg, #fdf3f4);
+  color: var(--ce-bad, #c50f1f);
+}
+
+.cmdIconWrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cmdSwatchBar {
+  position: absolute;
+  left: 1px;
+  right: 1px;
+  bottom: -2px;
+  height: 3px;
+  border-radius: 1px;
+  border: 0.5px solid rgba(0, 0, 0, 0.25);
+}
+
+.cmdLabel {
+  line-height: 1;
+}
+
+.cmdChevron {
+  margin-left: -2px;
+  opacity: 0.72;
+}
+
+.accentIcon {
+  color: var(--ce-brand, #0f6cbd);
+}
+
+.cmdBtn:disabled .accentIcon {
+  color: var(--ce-disabled, #bdbdbd);
+}
+
+.zoomPercentBtn {
+  min-width: 44px;
+  height: 28px;
+  padding: 0 6px;
+  border: 1px solid transparent;
+  border-radius: var(--ce-radius, 4px);
+  background: transparent;
+  color: var(--ce-text-2, #616161);
+  font: inherit;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.zoomPercentBtn:hover {
+  background: var(--ce-hover, #f0f0f0);
+  color: var(--ce-text, #242424);
+}
+
+.datasetChip {
+  display: inline-flex;
+  align-items: center;
+  max-width: 140px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 12px;
+  background: var(--ce-brand-tint, #ebf3fc);
+  color: var(--ce-brand-pressed, #0c3b5e);
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.modeFallbackBadge {
+  display: inline-flex;
+  align-items: center;
+  height: 26px;
+  padding: 0 10px;
+  border: 1px solid var(--ce-stroke, #e0e0e0);
+  border-radius: var(--ce-radius, 4px);
+  background: var(--ce-subtle, #fafafa);
+  color: var(--ce-text, #242424);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.mediaMenuList {
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.mediaGroupLabel {
+  padding: 4px 10px 2px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ce-text-2, #616161);
+}
+
+.mediaLoadedTag {
+  margin-left: auto;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--ce-brand-tint, #ebf3fc);
+  color: var(--ce-brand-pressed, #0c3b5e);
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Popover grids & palettes */
+.swatchPopover {
+  width: 184px;
+  padding: 8px;
+}
+
+.swatchGrid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 5px;
+}
+
+.swatchGridCompact {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swatchCell {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 1px solid var(--ce-stroke-strong, #d1d1d1);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.swatchCell[aria-pressed="true"] {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: 1px;
+}
+
+.galleryPopover {
+  width: 272px;
+  max-height: 292px;
+  overflow: auto;
+  padding: 6px;
+}
+
+.frameGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.frameTile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 5px 4px;
+  border: 1px solid var(--ce-stroke, #e0e0e0);
+  border-radius: var(--ce-radius, 4px);
+  background: var(--ce-surface, #ffffff);
+  color: var(--ce-text, #242424);
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.frameTile:hover {
+  background: var(--ce-hover, #f0f0f0);
+}
+
+.frameTile[aria-pressed="true"] {
+  border-color: var(--ce-brand, #0f6cbd);
+  background: var(--ce-brand-tint, #ebf3fc);
+  color: var(--ce-brand-pressed, #0c3b5e);
+  font-weight: 600;
+}
+
+.framePreview {
+  width: 58px;
+  height: 30px;
+  display: block;
+}
+
+.tileLabel {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.stickerGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.stickerBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 5px 2px;
+  border: 1px solid transparent;
+  border-radius: var(--ce-radius, 4px);
+  background: transparent;
+  color: var(--ce-text, #242424);
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.stickerBtn:hover {
+  background: var(--ce-hover, #f0f0f0);
+  border-color: var(--ce-stroke, #e0e0e0);
+}
+
+.patternGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.menuEmptyNote {
+  padding: 6px 10px;
+  font-size: 12px;
+  color: var(--ce-text-3, #8a8886);
+  white-space: nowrap;
+}
+
+.menuFooterBtn {
+  width: 100%;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--ce-stroke, #e0e0e0);
+}
+
+.fontSample {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fontMenuScroll {
+  max-height: 280px;
+  overflow-y: auto;
+  min-width: 210px;
+}
+
+.fontMenuGroupLabel {
+  padding: 6px 10px 3px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ce-text-3, #8a8886);
+  user-select: none;
+}
+
+.fontMenuMutedNote {
+  padding: 4px 10px 6px;
+  font-size: 11px;
+  color: var(--ce-text-3, #8a8886);
+  white-space: nowrap;
+}
+
+.fontMenuFooter {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-top: 4px;
+  margin-top: 4px;
+  border-top: 1px solid var(--ce-stroke, #e0e0e0);
+}
+
+.fontMenuFooterActions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  padding: 2px 4px;
+}
+
+.fontMenuFooterBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 28px;
+  padding: 0 8px;
+  border: 1px solid var(--ce-stroke, #e0e0e0);
+  border-radius: var(--ce-radius, 4px);
+  background: var(--ce-surface, #ffffff);
+  color: var(--ce-text, #242424);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.fontMenuFooterBtn:hover {
+  background: var(--ce-hover, #f0f0f0);
+  border-color: var(--ce-stroke-strong, #d1d1d1);
+}
+
+.menuCheckSlot {
+  width: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.menuInlineField {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  font-size: 12px;
+  color: var(--ce-text-2, #616161);
+  white-space: nowrap;
+}
+
+.menuInlineField > span {
+  flex-shrink: 0;
+}
+
+.menuNumberInput {
+  width: 56px;
+  min-width: 56px;
+  flex-shrink: 0;
+  height: 24px;
+  padding: 0 6px;
+  border: 1px solid var(--ce-stroke-strong, #d1d1d1);
+  border-radius: var(--ce-radius, 4px);
+  background: var(--ce-surface, #ffffff);
+  color: var(--ce-text, #242424);
+  font: inherit;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.menuNumberInput:focus-visible {
+  outline: 2px solid var(--ce-brand, #0f6cbd);
+  outline-offset: -1px;
+}
+
+/* Shortcut help modal */
+.shortcutsBackdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.shortcutsScrim {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  padding: 0;
+  background: rgba(0, 0, 0, 0.36);
+  cursor: default;
+}
+
+.shortcutsDialog {
+  position: relative;
+  z-index: 1;
+  width: min(640px, 92vw);
+  max-height: 82vh;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--ce-stroke, #e0e0e0);
+  border-radius: 8px;
+  background: var(--ce-surface, #ffffff);
+  color: var(--ce-text, #242424);
+  box-shadow: var(--ce-shadow-16, 0 8px 16px rgba(0, 0, 0, 0.14));
+  overflow: hidden;
+}
+
+.shortcutsHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--ce-stroke, #e0e0e0);
+}
+
+.shortcutsTitle {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.shortcutsBody {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 20px;
+  padding: 14px 16px;
+  overflow: auto;
+}
+
+.shortcutsSection h3 {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ce-brand, #0f6cbd);
+}
+
+.shortcutsList {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.shortcutsRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+}
+
+.shortcutsRow dt {
+  margin: 0;
+}
+
+.shortcutsRow dd {
+  margin: 0;
+  color: var(--ce-text-2, #616161);
+  text-align: right;
+}
+
+.shortcutsKbd {
+  display: inline-block;
+  padding: 1px 6px;
+  border: 1px solid var(--ce-stroke-strong, #d1d1d1);
+  border-radius: 3px;
+  background: var(--ce-subtle, #fafafa);
+  font-family: var(--ce-mono, monospace);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+@container (max-width: 1160px) {
+  .panelStrip {
+    padding: 3px 6px;
+  }
+
+  .group {
+    padding: 0 5px;
+    gap: 1px;
+  }
+
+  .cmdBtn {
+    min-width: 28px;
+    height: 28px;
+    padding: 0 5px;
+    gap: 3px;
+  }
+
+  .cmdBtnIconOnly {
+    width: 28px;
+  }
+}
+
+@container (max-width: 960px) {
+  .cmdLabel {
+    display: none;
+  }
+
+  .cmdBtn {
+    padding: 0 4px;
+  }
+}

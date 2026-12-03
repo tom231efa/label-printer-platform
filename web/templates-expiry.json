@@ -1,0 +1,75 @@
+{
+  "category": "expiry",
+  "templates": [
+    {"id":"expiry-opened-12","name":"开封日期","category":"expiry","tape_mm":12,"keywords":["开封","日期","保质期","截止","食品","效期","冰箱","厨房"],
+      "document": {"schema_version":1,"width_mm":60,"height_mm":9.8,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"t1","type":"text","x_mm":2,"y_mm":0.4,"width_mm":9,"height_mm":9,"rotation":0,"text":"开封","font_size_mm":3,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"invert_text":true},
+        {"id":"d2","type":"datetime","x_mm":12.4,"y_mm":0.3,"width_mm":30,"height_mm":4.8,"rotation":0,"dt_format":"YYYY-MM-DD","dt_update_mode":"at_print","font_size_mm":3.4,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"dt_offset":{"years":0,"months":0,"weeks":0,"days":0,"hours":0,"minutes":0},"bold":true,"name":"开封日期"},
+        {"id":"d3","type":"datetime","x_mm":12.4,"y_mm":5.2,"width_mm":30,"height_mm":4.2,"rotation":0,"dt_format":"[截止 ]YYYY-MM-DD","dt_update_mode":"at_print","font_size_mm":2.6,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"dt_offset":{"years":0,"months":0,"weeks":0,"days":7,"hours":0,"minutes":0},"name":"截止日期"},
+        {"id":"t4","type":"text","x_mm":43.6,"y_mm":0.6,"width_mm":14.4,"height_mm":2.8,"rotation":0,"text":"经手人","font_size_mm":2,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false},
+        {"id":"r5","type":"rect","x_mm":43.6,"y_mm":3.8,"width_mm":14.4,"height_mm":5.4,"rotation":0,"stroke_mm":0.25}
+      ],
+      "table_groups": []}},
+    {"id":"expiry-sample-24","name":"食品留样","category":"expiry","tape_mm":24,"keywords":["留样","食品","食堂","餐次","表格","日期","48小时","餐饮"],
+      "document": {"schema_version":1,"width_mm":80,"height_mm":18,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"t16","type":"text","x_mm":2,"y_mm":0.4,"width_mm":76,"height_mm":4.8,"rotation":0,"text":"食品留样 · 48 小时","font_size_mm":3.2,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"invert_text":true,"letter_spacing_mm":0.6},
+        {"id":"r1","type":"rect","x_mm":2,"y_mm":5.6,"width_mm":12,"height_mm":6,"rotation":0,"stroke_mm":0.25,"table_group":"t-sample","table_cell":"0:0","group_id":"t-sample"},
+        {"id":"t2","type":"text","x_mm":2.5,"y_mm":5.9,"width_mm":11,"height_mm":5.4,"rotation":0,"text":"品名","font_size_mm":2.3,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"table_group":"t-sample","table_cell":"0:0","group_id":"t-sample"},
+        {"id":"r3","type":"rect","x_mm":14,"y_mm":5.6,"width_mm":26,"height_mm":6,"rotation":0,"stroke_mm":0.25,"table_group":"t-sample","table_cell":"0:1","group_id":"t-sample"},
+        {"id":"t4","type":"text","x_mm":14.5,"y_mm":5.9,"width_mm":25,"height_mm":5.4,"rotation":0,"text":"菜品名称","font_size_mm":2.6,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"品名","table_group":"t-sample","table_cell":"0:1","group_id":"t-sample"},
+        {"id":"r5","type":"rect","x_mm":40,"y_mm":5.6,"width_mm":12,"height_mm":6,"rotation":0,"stroke_mm":0.25,"table_group":"t-sample","table_cell":"0:2","group_id":"t-sample"},
+        {"id":"t6","type":"text","x_mm":40.5,"y_mm":5.9,"width_mm":11,"height_mm":5.4,"rotation":0,"text":"餐次","font_size_mm":2.3,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"table_group":"t-sample","table_cell":"0:2","group_id":"t-sample"},
+        {"id":"r7","type":"rect","x_mm":52,"y_mm":5.6,"width_mm":26,"height_mm":6,"rotation":0,"stroke_mm":0.25,"table_group":"t-sample","table_cell":"0:3","group_id":"t-sample"},
+        {"id":"t8","type":"text","x_mm":52.5,"y_mm":5.9,"width_mm":25,"height_mm":5.4,"rotation":0,"text":"午餐","font_size_mm":2.6,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"餐次","table_group":"t-sample","table_cell":"0:3","group_id":"t-sample"},
+        {"id":"r9","type":"rect","x_mm":2,"y_mm":11.6,"width_mm":12,"height_mm":6,"rotation":0,"stroke_mm":0.25,"table_group":"t-sample","table_cell":"1:0","group_id":"t-sample"},
+        {"id":"t10","type":"text","x_mm":2.5,"y_mm":11.9,"width_mm":11,"height_mm":5.4,"rotation":0,"text":"时间","font_size_mm":2.3,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"table_group":"t-sample","table_cell":"1:0","group_id":"t-sample"},
+        {"id":"r11","type":"rect","x_mm":14,"y_mm":11.6,"width_mm":26,"height_mm":6,"rotation":0,"stroke_mm":0.25,"table_group":"t-sample","table_cell":"1:1","group_id":"t-sample"},
+        {"id":"r12","type":"rect","x_mm":40,"y_mm":11.6,"width_mm":12,"height_mm":6,"rotation":0,"stroke_mm":0.25,"table_group":"t-sample","table_cell":"1:2","group_id":"t-sample"},
+        {"id":"t13","type":"text","x_mm":40.5,"y_mm":11.9,"width_mm":11,"height_mm":5.4,"rotation":0,"text":"留样人","font_size_mm":2.3,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"table_group":"t-sample","table_cell":"1:2","group_id":"t-sample"},
+        {"id":"r14","type":"rect","x_mm":52,"y_mm":11.6,"width_mm":26,"height_mm":6,"rotation":0,"stroke_mm":0.25,"table_group":"t-sample","table_cell":"1:3","group_id":"t-sample"},
+        {"id":"t15","type":"text","x_mm":52.5,"y_mm":11.9,"width_mm":25,"height_mm":5.4,"rotation":0,"text":"姓名","font_size_mm":2.6,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"留样人","table_group":"t-sample","table_cell":"1:3","group_id":"t-sample"},
+        {"id":"d17","type":"datetime","x_mm":14.5,"y_mm":12.2,"width_mm":25,"height_mm":4.8,"rotation":0,"dt_format":"MM-DD HH:mm","dt_update_mode":"at_print","font_size_mm":2.6,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"dt_offset":{"years":0,"months":0,"weeks":0,"days":0,"hours":0,"minutes":0},"name":"留样时间"}
+      ],
+      "table_groups": [
+        {"id":"t-sample","rows":2,"columns":4,"x_mm":2,"y_mm":5.6,"width_mm":76,"height_mm":12,"font_size_mm":2.2,"line_width_mm":0.25,"line_style":"solid","padding_mm":0.5,"cells":[{"row":0,"col":0,"rowspan":1,"colspan":1,"text":"品名","kind":"text"},{"row":0,"col":1,"rowspan":1,"colspan":1,"text":"菜品名称","kind":"text"},{"row":0,"col":2,"rowspan":1,"colspan":1,"text":"餐次","kind":"text"},{"row":0,"col":3,"rowspan":1,"colspan":1,"text":"午餐","kind":"text"},{"row":1,"col":0,"rowspan":1,"colspan":1,"text":"时间","kind":"text"},{"row":1,"col":1,"rowspan":1,"colspan":1,"text":"","kind":"text"},{"row":1,"col":2,"rowspan":1,"colspan":1,"text":"留样人","kind":"text"},{"row":1,"col":3,"rowspan":1,"colspan":1,"text":"姓名","kind":"text"}]}
+      ]}},
+    {"id":"expiry-material-18","name":"物料效期","category":"expiry","tape_mm":18,"keywords":["效期","有效期","生产日期","批号","物料","合格","保质期","检验","批次"],
+      "document": {"schema_version":1,"width_mm":72,"height_mm":15.2,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"t1","type":"text","x_mm":2,"y_mm":0.4,"width_mm":46,"height_mm":5.0,"rotation":0,"text":"物料名称","font_size_mm":4.0,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"物料名称"},
+        {"id":"t2","type":"text","x_mm":2,"y_mm":5.6,"width_mm":18,"height_mm":3.6,"rotation":0,"text":"批号 2611-03","font_size_mm":2.6,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"批号"},
+        {"id":"d3","type":"datetime","x_mm":21,"y_mm":5.6,"width_mm":27,"height_mm":3.6,"rotation":0,"dt_format":"[生产 ]YYYY-MM-DD","dt_update_mode":"manual","font_size_mm":2.6,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"dt_offset":{"years":0,"months":0,"weeks":0,"days":0,"hours":0,"minutes":0},"name":"生产日期"},
+        {"id":"r3","type":"rect","x_mm":2,"y_mm":9.6,"width_mm":46,"height_mm":0.25,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"d4","type":"datetime","x_mm":2,"y_mm":10.2,"width_mm":46,"height_mm":4.4,"rotation":0,"dt_format":"[有效期至 ]YYYY-MM-DD","dt_update_mode":"manual","font_size_mm":3.0,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"dt_offset":{"years":0,"months":0,"weeks":0,"days":365,"hours":0,"minutes":0},"bold":true,"name":"有效期至"},
+        {"id":"f5","type":"frame","x_mm":50.4,"y_mm":0.8,"width_mm":19.6,"height_mm":13.6,"rotation":0,"frame_id":"rounded","stroke_mm":0.35,"corner_mm":1.6},
+        {"id":"s6","type":"symbol","x_mm":56.2,"y_mm":1.8,"width_mm":8,"height_mm":8,"rotation":0,"symbol_id":"check"},
+        {"id":"t7","type":"text","x_mm":51.4,"y_mm":9.8,"width_mm":17.6,"height_mm":3.6,"rotation":0,"text":"检验合格","font_size_mm":2.4,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true}
+      ],
+      "table_groups": []}},
+    {"id":"expiry-cold-9","name":"冷藏标签","category":"expiry","tape_mm":9,"keywords":["冷藏","冷冻","开封","截止","冰箱","冷链","保鲜","食品"],
+      "document": {"schema_version":1,"width_mm":46,"height_mm":7,"dpi":360,"type_id":"","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":0,"right":2,"bottom":0,"left":2},"margin_uniform":false,"image_settings":{},"mirror_output":false,
+      "objects": [
+        {"id":"s1","type":"symbol","x_mm":2,"y_mm":0.4,"width_mm":6.2,"height_mm":6.2,"rotation":0,"symbol_id":"keep-frozen"},
+        {"id":"t2","type":"text","x_mm":8.8,"y_mm":0.2,"width_mm":14.2,"height_mm":3.9,"rotation":0,"text":"冷藏","font_size_mm":3.4,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"letter_spacing_mm":0.3,"name":"存放方式"},
+        {"id":"d3","type":"datetime","x_mm":8.8,"y_mm":4.0,"width_mm":14.2,"height_mm":2.8,"rotation":0,"dt_format":"[开封 ]MM-DD","dt_update_mode":"at_print","font_size_mm":2.4,"line_height":1.15,"align":"left","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"dt_offset":{"years":0,"months":0,"weeks":0,"days":0,"hours":0,"minutes":0},"name":"开封日期"},
+        {"id":"d4","type":"datetime","x_mm":23.6,"y_mm":0.3,"width_mm":20.4,"height_mm":6.4,"rotation":0,"dt_format":"[至 ]MM-DD","dt_update_mode":"at_print","font_size_mm":3.6,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"dt_offset":{"years":0,"months":0,"weeks":0,"days":3,"hours":0,"minutes":0},"bold":true,"name":"截止日期","invert_text":true}
+      ],
+      "table_groups": []}},
+    {"id":"expiry-round-25","name":"圆形效期标","category":"expiry","label_mm":[24.98,24.98],"media_kinds":["die_cut_round"],"media_shape":"round","keywords":["圆形","圆标","效期","检验","合格","日期","封口","模切"],
+      "document": {"schema_version":1,"width_mm":24.98,"height_mm":24.98,"dpi":360,"type_id":"round_label","orientation":"landscape","length_mode":"fixed","margins_mm":{"top":1,"right":1,"bottom":1,"left":1},"margin_uniform":true,"image_settings":{},"mirror_output":false,
+      "label_shape":{"kind":"round"},
+      "objects": [
+        {"id":"e1","type":"ellipse","x_mm":1.0,"y_mm":1.0,"width_mm":22.98,"height_mm":22.98,"rotation":0,"stroke_mm":0.3,"fill":"none"},
+        {"id":"t2","type":"text","x_mm":4.99,"y_mm":5.3,"width_mm":15.0,"height_mm":4.9,"rotation":0,"text":"已检验","font_size_mm":3.5,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"bold":true,"name":"状态"},
+        {"id":"r3","type":"rect","x_mm":5.49,"y_mm":10.8,"width_mm":14.0,"height_mm":0.25,"rotation":0,"stroke_mm":0.05,"fill":"#000000","fill_pattern":"solid"},
+        {"id":"d4","type":"datetime","x_mm":4.19,"y_mm":11.7,"width_mm":16.6,"height_mm":4.4,"rotation":0,"dt_format":"YYYY-MM-DD","dt_update_mode":"at_print","font_size_mm":2.3,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"dt_offset":{"years":0,"months":0,"weeks":0,"days":0,"hours":0,"minutes":0},"bold":true,"name":"检验日期"},
+        {"id":"t5","type":"text","x_mm":5.49,"y_mm":16.4,"width_mm":14.0,"height_mm":3.2,"rotation":0,"text":"质检合格","font_size_mm":2.0,"line_height":1.15,"align":"center","valign":"middle","text_box_mode":"fixed_frame","keep_aspect":false,"name":"结论"}
+      ],
+      "guide_regions": [
+        {"x_mm":4.4,"y_mm":4.4,"width_mm":16.18,"height_mm":16.18,"name":"圆形安全区"}
+      ],
+      "table_groups": []}}
+  ]
+}

@@ -1,0 +1,108 @@
+/* Scoped design tokens mirroring web/style.css.
+ * Inherits host CSS custom properties when embedded and provides exact fallbacks standalone. */
+.ce-root {
+  --ce-brand: var(--brand, #0f6cbd);
+  --ce-brand-hover: var(--brand-hover, #115ea3);
+  --ce-brand-pressed: var(--brand-pressed, #0c3b5e);
+  --ce-brand-tint: var(--brand-tint, #ebf3fc);
+  --ce-bg: var(--bg, #f5f5f5);
+  --ce-surface: var(--surface, #ffffff);
+  --ce-subtle: var(--subtle, #fafafa);
+  --ce-hover: var(--hover, #f0f0f0);
+  --ce-pressed: var(--pressed, #e0e0e0);
+  --ce-stage-bg: #e6e6e6;
+  --ce-stroke: var(--stroke, #e0e0e0);
+  --ce-stroke-strong: var(--stroke-strong, #d1d1d1);
+  --ce-stroke-input: var(--stroke-input, #8a8886);
+  --ce-text: var(--text, #242424);
+  --ce-text-2: var(--text-2, #616161);
+  --ce-text-3: var(--text-3, #8a8886);
+  --ce-disabled: var(--disabled, #bdbdbd);
+  --ce-good: var(--good, #107c10);
+  --ce-good-bg: var(--good-bg, #f1faf1);
+  --ce-good-border: var(--good-border, #9fd89f);
+  --ce-busy: var(--busy, #0f6cbd);
+  --ce-busy-bg: var(--busy-bg, #ebf3fc);
+  --ce-busy-border: var(--busy-border, #a8cef0);
+  --ce-bad: var(--bad, #c50f1f);
+  --ce-bad-bg: var(--bad-bg, #fdf3f4);
+  --ce-bad-border: var(--bad-border, #e8aeb3);
+  --ce-warn: var(--warn, #8a5300);
+  --ce-warn-bg: var(--warn-bg, #fff9e6);
+  --ce-warn-border: var(--warn-border, #e6c656);
+  --ce-neutral-bg: var(--neutral-bg, #f3f3f3);
+  --ce-btn-size: 30px;
+  --ce-btn-gap: 5px;
+  --ce-btn-px: 7px;
+  --ce-btn-primary-px: 12px;
+  --ce-radius: var(--radius, 4px);
+  --ce-shadow-4: var(--shadow-4, 0 2px 4px rgba(0, 0, 0, 0.12), 0 0 2px rgba(0, 0, 0, 0.1));
+  --ce-shadow-16: var(--shadow-16, 0 8px 16px rgba(0, 0, 0, 0.14), 0 0 2px rgba(0, 0, 0, 0.12));
+  --ce-font: var(
+    --font,
+    "Segoe UI",
+    "Segoe UI Web (West European)",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Microsoft YaHei UI",
+    "PingFang SC",
+    "Noto Sans CJK SC",
+    sans-serif
+  );
+  --ce-mono: Consolas, "Cascadia Mono", "Courier New", monospace;
+
+  color: var(--ce-text);
+  font-family: var(--ce-font);
+  font-size: 13px;
+  line-height: 18px;
+  font-variant-numeric: tabular-nums;
+  box-sizing: border-box;
+}
+
+.ce-root *,
+.ce-root *::before,
+.ce-root *::after {
+  box-sizing: border-box;
+}
+
+/* Button baseline for the editor root. The platform style sheet (web/style.css) does not style
+ * buttons inside the editor root, so the full baseline lives here; specificity stays low so all
+ * component CSS Modules win cleanly. */
+:where(.ce-root) button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  min-height: 0;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--ce-radius);
+  background: transparent;
+  font-weight: inherit;
+  white-space: nowrap;
+}
+
+/* A disabled button never keeps the text colour of its enabled look (for example white on a
+ * filled primary button whose background is cleared below). */
+:where(.ce-root) button:disabled {
+  color: var(--ce-disabled);
+  cursor: not-allowed;
+}
+
+:where(.ce-root) button:disabled,
+:where(.ce-root) button:hover:not(:disabled),
+:where(.ce-root) button:active:not(:disabled) {
+  border-color: transparent;
+  background: transparent;
+}
+
+:where(.ce-root) label {
+  margin: 0;
+  font-weight: inherit;
+}
+
+:where(.ce-root) input,
+:where(.ce-root) select,
+:where(.ce-root) textarea {
+  margin: 0;
+}

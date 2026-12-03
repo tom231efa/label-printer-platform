@@ -1,0 +1,300 @@
+{
+  "schema_version": 3,
+  "color_mode": "monochrome",
+  "canvas": {
+    "width_mm": 80,
+    "height_mm": 40,
+    "dpi": 300,
+    "type_id": "contract-synthetic-80x40",
+    "orientation": "landscape",
+    "length_mode": "fixed",
+    "margin_preset": "small",
+    "margins_mm": {
+      "top": 1,
+      "right": 1,
+      "bottom": 1,
+      "left": 1
+    },
+    "margin_uniform": true,
+    "bleed_mm": 0.5
+  },
+  "background": {
+    "kind": "color",
+    "color": "#FFFFFF"
+  },
+  "page_frame": null,
+  "groups": [],
+  "objects": [
+    {
+      "id": "obj-shape",
+      "name": "Pattern Rect",
+      "parent_id": null,
+      "x_mm": 4,
+      "y_mm": 20,
+      "width_mm": 18,
+      "height_mm": 12,
+      "rotation_deg": 0,
+      "flip_x": false,
+      "flip_y": false,
+      "opacity": 1,
+      "visible": true,
+      "locked": false,
+      "type": "shape",
+      "table_group": "tbl-contract",
+      "table_cell": {
+        "row": 0,
+        "col": 0
+      },
+      "shape_kind": "rect",
+      "radius_mm": 1.5,
+      "radius_y_mm": 1.5,
+      "sides": 4,
+      "star": false,
+      "star_ratio": 50,
+      "arc_kind": "pie",
+      "start_angle": 0,
+      "end_angle": 270,
+      "fill_color": "#000000",
+      "fill_pattern": "diag_right",
+      "pattern_color": "#000000",
+      "pattern_bg": "transparent",
+      "pattern_spacing_mm": 2,
+      "stroke_color": "#000000",
+      "stroke_width_mm": 0.3,
+      "line_style": "dash",
+      "dash": [
+        2,
+        1
+      ]
+    }
+  ],
+  "table_groups": [
+    {
+      "id": "tbl-contract",
+      "name": "Contract Table",
+      "rows": 2,
+      "columns": 2,
+      "x_mm": 4,
+      "y_mm": 20,
+      "width_mm": 36,
+      "height_mm": 16,
+      "font_size_mm": 3,
+      "line_width_mm": 0.25,
+      "line_style": "solid",
+      "line_color": "#000000",
+      "padding_mm": 0.6,
+      "borders": {
+        "outer": {
+          "style": "solid",
+          "width_mm": 0.4,
+          "color": "#000000"
+        },
+        "inner_h": {
+          "style": "dash",
+          "width_mm": 0.2,
+          "color": "#000000"
+        },
+        "inner_v": {
+          "style": "dot",
+          "width_mm": 0.2
+        }
+      },
+      "lock_table_size": true,
+      "lock_cell_size": false,
+      "collapsed": false,
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "text": "Text cell with stale image payload ignored for asset extraction",
+          "kind": "text",
+          "image": {
+            "asset_id": "sha256_ignored_non_image_cell",
+            "fit": "contain",
+            "flip_x": false,
+            "flip_y": false,
+            "transparent_bg": false,
+            "crop_rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1,
+              "h": 1
+            }
+          }
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "text": "2026-06-15",
+          "kind": "datetime",
+          "datetime": {
+            "dt_format": "YYYY/MM/DD",
+            "dt_update_mode": "at_print",
+            "dt_fixed_value": "",
+            "dt_offset": {
+              "years": 0,
+              "months": 0,
+              "weeks": 0,
+              "days": 0,
+              "hours": 0,
+              "minutes": 0
+            },
+            "dt_offset_field": "",
+            "dt_offset_field_unit": "days",
+            "dt_offset_field_sign": 1,
+            "dt_half_width": true
+          }
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "rowspan": 1,
+          "colspan": 1,
+          "text": "987654",
+          "kind": "barcode",
+          "barcode": {
+            "symbology": "CODE_128",
+            "size_mode": "mm",
+            "scale": 2,
+            "bar_height": 40,
+            "narrow_bar_mm": 0.25,
+            "bar_height_mm": 6,
+            "include_text": true,
+            "options": {
+              "check_digit": true
+            }
+          }
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 1,
+          "text": "",
+          "kind": "image",
+          "image": {
+            "asset_id": "sha256_cell_contract_03",
+            "inline_source": null,
+            "inline_original": null,
+            "fit": "contain",
+            "flip_x": false,
+            "flip_y": false,
+            "transparent_bg": false,
+            "crop_rect": {
+              "x": 0,
+              "y": 0,
+              "w": 1,
+              "h": 1
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "image_settings": {
+    "algorithm": "floyd_steinberg",
+    "threshold": 140,
+    "brightness": 0.15,
+    "contrast": 1.1,
+    "gamma": 1,
+    "invert": false,
+    "auto_contrast": true,
+    "sharpen": 0.4,
+    "adaptive_window": 15,
+    "adaptive_k": 0.15,
+    "target_width": 800,
+    "target_height": 400,
+    "fit": "contain"
+  },
+  "sequence": {
+    "enabled": true,
+    "field": "SN",
+    "mode": "segments",
+    "radix": 10,
+    "start": 1,
+    "start_text": "1",
+    "step": 1,
+    "digits": 4,
+    "zero_fill": true,
+    "thousand_sep": false,
+    "limit": "9999",
+    "format": "",
+    "prefix": "DEV-",
+    "suffix": "",
+    "repeat": 1,
+    "alpha_start": "A",
+    "substring_template": "ID-001",
+    "substring_start": 3,
+    "substring_length": 3,
+    "substring_kind": "numeric",
+    "segments": [
+      {
+        "kind": "string",
+        "text": "DEV-"
+      },
+      {
+        "kind": "numeric",
+        "radix": 10,
+        "start": 1,
+        "start_text": "1",
+        "step": 1,
+        "repeat": 1,
+        "digits": 4,
+        "zero_fill": true,
+        "thousand_sep": false,
+        "limit": "9999",
+        "format": ""
+      },
+      {
+        "kind": "alphabetic",
+        "alpha_start": "A",
+        "step": 1,
+        "repeat": 2,
+        "limit": "Z"
+      },
+      {
+        "kind": "newline"
+      }
+    ],
+    "continue_offset": 5,
+    "reset_after_print": false,
+    "reset_per_record": true
+  },
+  "guides": [
+    {
+      "id": "guide-x1",
+      "axis": "x",
+      "pos_mm": 20
+    },
+    {
+      "id": "guide-y1",
+      "axis": "y",
+      "pos_mm": 20
+    }
+  ],
+  "guides_locked": false,
+  "guide_regions": [
+    {
+      "x_mm": 4,
+      "y_mm": 3,
+      "width_mm": 72,
+      "height_mm": 34,
+      "name": "Safe Area"
+    }
+  ],
+  "mirror_output": false,
+  "print_prefs": {
+    "mode": "vivid",
+    "brightness": 1,
+    "color_balance": [
+      1,
+      0,
+      -1
+    ],
+    "cut_mode": "half"
+  }
+}

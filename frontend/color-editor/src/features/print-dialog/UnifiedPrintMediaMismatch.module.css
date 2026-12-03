@@ -1,0 +1,19 @@
+.bar {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px 10px;
+  border: 1px solid var(--ce-bad-border);
+  border-radius: 6px;
+  background: var(--ce-bad-bg);
+  color: var(--ce-bad);
+  font-size: 12px;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-weight: 600;
+}

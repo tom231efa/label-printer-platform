@@ -1,0 +1,138 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 30px;
+  padding: 3px 8px;
+  border: 1px solid var(--ce-stroke-strong, var(--stroke-strong, #d1d1d1));
+  border-radius: var(--ce-radius, var(--radius, 4px));
+  background: var(--ce-surface, var(--surface, #ffffff));
+  color: var(--ce-text, var(--text, #242424));
+  font: inherit;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  text-align: left;
+  cursor: pointer;
+}
+
+.trigger:focus-visible,
+.trigger[aria-expanded="true"] {
+  border-color: var(--ce-brand, var(--brand, #0f6cbd));
+  box-shadow: 0 0 0 1px var(--ce-brand, var(--brand, #0f6cbd));
+  outline: none;
+}
+
+.trigger:hover:not(:disabled) {
+  border-color: var(--ce-stroke-input, var(--stroke-input, #8a8886));
+  background: var(--ce-surface, var(--surface, #ffffff));
+}
+
+button.trigger:disabled {
+  border-color: var(--ce-stroke, var(--stroke, #e0e0e0));
+  background: var(--ce-hover, var(--hover, #f0f0f0));
+  color: var(--ce-text-3, var(--text-3, #8a8886));
+  cursor: not-allowed;
+}
+
+.triggerMain {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.deviceName {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.placeholder {
+  color: var(--ce-text-3, var(--text-3, #8a8886));
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.caret {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  color: var(--ce-text-2, var(--text-2, #616161));
+}
+
+.listbox {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 420;
+  max-height: 240px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px;
+  border: 1px solid var(--ce-stroke-strong, var(--stroke-strong, #d1d1d1));
+  border-radius: 6px;
+  background: var(--ce-surface, var(--surface, #ffffff));
+  box-shadow: var(--ce-shadow-16, 0 8px 16px rgba(0, 0, 0, 0.14));
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 6px;
+  width: 100%;
+  min-height: 28px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: var(--ce-radius, var(--radius, 4px));
+  background: transparent;
+  color: var(--ce-text, var(--text, #242424));
+  font: inherit;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  text-align: left;
+  cursor: pointer;
+}
+
+.optionActive,
+.option:hover:not(:disabled) {
+  background: var(--ce-hover, var(--hover, #f0f0f0));
+}
+
+.optionSelected {
+  background: var(--ce-brand-tint, var(--brand-tint, #ebf3fc));
+  color: var(--ce-brand-pressed, var(--brand-pressed, #0c3b5e));
+  font-weight: 600;
+}
+
+.optionSelected.optionActive,
+.optionSelected:hover:not(:disabled) {
+  background: var(--ce-busy-bg, var(--busy-bg, #ebf3fc));
+}
+
+.optionName {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

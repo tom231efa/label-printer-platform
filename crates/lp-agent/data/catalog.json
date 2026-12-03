@@ -1,0 +1,5427 @@
+{
+  "catalog_version": 1,
+  "catalog_hash": "7880193b474072fa944666a9cac2964d9338a1f76520d9bfcb97d3f9766c94e9",
+  "allowed_vendors": [
+    1273,
+    1208,
+    5197
+  ],
+  "models": [
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-P950NW",
+      "protocol_family": "pt-G-core",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8326
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-P950NW",
+          "PT-P950"
+        ],
+        "series_code": 48,
+        "model_code": 112,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "PT-P950NW",
+          "P950NW"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "00000000",
+        "tcp_port": 9100,
+        "series_code": 48,
+        "model_code": 112,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-P900W",
+      "protocol_family": "pt-G-core",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8325
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-P900W"
+        ],
+        "series_code": 48,
+        "model_code": 111,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "PT-P900W",
+          "P900W"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "00000000",
+        "tcp_port": 9100,
+        "series_code": 48,
+        "model_code": 111,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-P900",
+      "protocol_family": "pt-G-core",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8323,
+          8334
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "PT-P900"
+        ],
+        "series_code": 48,
+        "model_code": 113,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-D800W",
+      "protocol_family": "pt-G-core",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8324
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-D800W"
+        ],
+        "series_code": 48,
+        "model_code": 110,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "PT-D800W",
+          "D800W"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "00000000",
+        "tcp_port": 9100,
+        "series_code": 48,
+        "model_code": 110,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-E800W",
+      "protocol_family": "pt-G-core",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8345
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-E800W"
+        ],
+        "series_code": 48,
+        "model_code": 116,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "PT-E800W",
+          "E800W"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "00000000",
+        "tcp_port": 9100,
+        "series_code": 48,
+        "model_code": 116,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-E850TKW",
+      "protocol_family": "pt-G-core",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8323
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "PT-E850TKW"
+        ],
+        "series_code": 48,
+        "model_code": 109,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "PT-E850TKW",
+          "E850TKW"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "00000000",
+        "tcp_port": 9100,
+        "series_code": 48,
+        "model_code": 109,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-E800T",
+      "protocol_family": "pt-G-core",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8321
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-E800T"
+        ],
+        "series_code": 48,
+        "model_code": 107,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-E800TK",
+      "protocol_family": "pt-G-core",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8322
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-E800TK"
+        ],
+        "series_code": 48,
+        "model_code": 108,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-P750W",
+      "protocol_family": "pt-G-e550",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8290
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-P750W"
+        ],
+        "series_code": 48,
+        "model_code": 104,
+        "status_length": 32,
+        "invalidate_bytes": 100,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false,
+        "editor_lite_pids": [
+          8293
+        ]
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "PT-P750W",
+          "P750W"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "00000000",
+        "tcp_port": 9100,
+        "series_code": 48,
+        "model_code": 104,
+        "status_length": 32,
+        "invalidate_bytes": 100,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-E550W",
+      "protocol_family": "pt-G-e550",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8288
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-E550W"
+        ],
+        "series_code": 48,
+        "model_code": 102,
+        "status_length": 32,
+        "invalidate_bytes": 100,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "PT-E550W",
+          "E550W"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "00000000",
+        "tcp_port": 9100,
+        "series_code": 48,
+        "model_code": 102,
+        "status_length": 32,
+        "invalidate_bytes": 100,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-P910BT",
+      "protocol_family": "pt-G-p910bt",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8391
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-P910BT"
+        ],
+        "series_code": 48,
+        "model_code": 120,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 48,
+        "model_code": 120,
+        "invalidate_bytes": 200,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-E920BT",
+      "protocol_family": "pt-G-p910bt",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8779
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-E920BT"
+        ],
+        "series_code": 48,
+        "model_code": 130,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 48,
+        "model_code": 130,
+        "invalidate_bytes": 200,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-P710BT",
+      "protocol_family": "pt-G-p710bt",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8367
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-P710BT"
+        ],
+        "series_code": 48,
+        "model_code": 118,
+        "status_length": 32,
+        "invalidate_bytes": 100,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": true,
+        "series_code": 48,
+        "model_code": 118,
+        "invalidate_bytes": 100,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-P715eBT",
+      "protocol_family": "pt-G-p710bt",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8389
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-P715eBT"
+        ],
+        "series_code": 48,
+        "model_code": 119,
+        "status_length": 32,
+        "invalidate_bytes": 100,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": true,
+        "series_code": 48,
+        "model_code": 119,
+        "invalidate_bytes": 100,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-E720BT",
+      "protocol_family": "pt-G-p710bt",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8778
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "PT-E720BT"
+        ],
+        "series_code": 48,
+        "model_code": 129,
+        "status_length": 32,
+        "invalidate_bytes": 100,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 48,
+        "model_code": 129,
+        "invalidate_bytes": 100,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-E310BT",
+      "protocol_family": "pt-G-e3e5",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8705
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-E310BT"
+        ],
+        "series_code": 48,
+        "model_code": 125,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 48,
+        "model_code": 125,
+        "invalidate_bytes": 200,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-E510",
+      "protocol_family": "pt-G-e3e5",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8706
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-E510"
+        ],
+        "series_code": 48,
+        "model_code": 126,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-E560BT",
+      "protocol_family": "pt-G-e3e5",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8707
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-E560BT"
+        ],
+        "series_code": 48,
+        "model_code": 127,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 48,
+        "model_code": 127,
+        "invalidate_bytes": 200,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-P750Wc",
+      "protocol_family": "pt-G-e3e5",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8785
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-P750Wc"
+        ],
+        "series_code": 48,
+        "model_code": 132,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-D410",
+      "protocol_family": "pt-G-d410",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8415
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-D410"
+        ],
+        "series_code": 48,
+        "model_code": 122,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-D460BT",
+      "protocol_family": "pt-G-d410",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8416
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-D460BT"
+        ],
+        "series_code": 48,
+        "model_code": 123,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 48,
+        "model_code": 123,
+        "invalidate_bytes": 200,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-D610BT",
+      "protocol_family": "pt-G-d410",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8417
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-D610BT"
+        ],
+        "series_code": 48,
+        "model_code": 124,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 48,
+        "model_code": 124,
+        "invalidate_bytes": 200,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-D450",
+      "protocol_family": "pt-G-d450",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8307
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-D450"
+        ],
+        "series_code": 48,
+        "model_code": 105,
+        "status_length": 32,
+        "invalidate_bytes": 100,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-D600",
+      "protocol_family": "pt-G-d450",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8308
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-D600"
+        ],
+        "series_code": 48,
+        "model_code": 106,
+        "status_length": 32,
+        "invalidate_bytes": 100,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-H500",
+      "protocol_family": "pt-g-h500",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8286
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-H500"
+        ],
+        "series_code": 48,
+        "model_code": 100,
+        "status_length": 32,
+        "invalidate_bytes": 100,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-E500",
+      "protocol_family": "pt-g-h500",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8287
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-E500"
+        ],
+        "series_code": 48,
+        "model_code": 101,
+        "status_length": 32,
+        "invalidate_bytes": 100,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-P700",
+      "protocol_family": "pt-g-h500",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8289
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-P700"
+        ],
+        "series_code": 48,
+        "model_code": 103,
+        "status_length": 32,
+        "invalidate_bytes": 100,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false,
+        "editor_lite_pids": [
+          8292
+        ]
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-9800PCN",
+      "protocol_family": "pt-G-9800",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8238
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PT-9800PCN"
+        ],
+        "series_code": 48,
+        "model_code": 97,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-P300BT",
+      "protocol_family": "pt-bt-cube",
+      "requires_local_agent": true,
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": true,
+        "series_code": 48,
+        "model_code": 114,
+        "invalidate_bytes": 100,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-P300BTz",
+      "protocol_family": "pt-bt-cube",
+      "requires_local_agent": true,
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 48,
+        "model_code": 128,
+        "invalidate_bytes": 100,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-P320BT",
+      "protocol_family": "pt-bt-cube",
+      "requires_local_agent": true,
+      "ble": {
+        "protocol": "brother_gatt",
+        "service_uuid": "A76EB9E0-F3AC-4990-84CF-3A94D2426B2B",
+        "tx_uuid": "A76EB9E2-F3AC-4990-84CF-3A94D2426B2B",
+        "rx_uuid": "A76EB9E1-F3AC-4990-84CF-3A94D2426B2B",
+        "write_notify_uuid": "A76EB9E3-F3AC-4990-84CF-3A94D2426B2B",
+        "notify_uuid": "A76EB9E4-F3AC-4990-84CF-3A94D2426B2B",
+        "cccd_uuid": "00002902-0000-1000-8000-00805F9B34FB",
+        "mtu_request": 512,
+        "name_filters": [
+          "PT-P320BT"
+        ],
+        "local_name_pattern": "(.*[^_])_?[0-9]{4}$",
+        "status_command": "1B 69 53",
+        "series_code": 48,
+        "model_code": 131,
+        "status_length": 32,
+        "invalidate_bytes": 100,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_raster",
+      "manufacturer": "Brother",
+      "model": "PT-N25BT",
+      "protocol_family": "pt-bt-cube",
+      "requires_local_agent": true,
+      "ble": {
+        "protocol": "brother_gatt",
+        "service_uuid": "A76EB9E0-F3AC-4990-84CF-3A94D2426B2B",
+        "tx_uuid": "A76EB9E2-F3AC-4990-84CF-3A94D2426B2B",
+        "rx_uuid": "A76EB9E1-F3AC-4990-84CF-3A94D2426B2B",
+        "write_notify_uuid": "A76EB9E3-F3AC-4990-84CF-3A94D2426B2B",
+        "notify_uuid": "A76EB9E4-F3AC-4990-84CF-3A94D2426B2B",
+        "cccd_uuid": "00002902-0000-1000-8000-00805F9B34FB",
+        "mtu_request": 512,
+        "name_filters": [
+          "PT-N25BT"
+        ],
+        "local_name_pattern": "(.*[^_])_?[0-9]{4}$",
+        "status_command": "1B 69 53",
+        "series_code": 65,
+        "model_code": 48,
+        "status_length": 32,
+        "invalidate_bytes": 100,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_ql",
+      "manufacturer": "Brother",
+      "model": "QL-580N",
+      "protocol_family": "ql-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8233
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-580N"
+        ],
+        "series_code": 52,
+        "model_code": 51,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_ql",
+      "manufacturer": "Brother",
+      "model": "QL-600",
+      "protocol_family": "ql-g",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8384
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-600"
+        ],
+        "series_code": 52,
+        "model_code": 71,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_ql",
+      "manufacturer": "Brother",
+      "model": "QL-700",
+      "protocol_family": "ql-g",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8258
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-700"
+        ],
+        "series_code": 52,
+        "model_code": 53,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false,
+        "editor_lite_pids": [
+          8265
+        ]
+      }
+    },
+    {
+      "adapter": "brother_ql",
+      "manufacturer": "Brother",
+      "model": "QL-710W",
+      "protocol_family": "ql-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8259
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-710W"
+        ],
+        "series_code": 52,
+        "model_code": 54,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_ql",
+      "manufacturer": "Brother",
+      "model": "QL-720NW",
+      "protocol_family": "ql-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8260
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-720NW"
+        ],
+        "series_code": 52,
+        "model_code": 55,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_ql",
+      "manufacturer": "Brother",
+      "model": "QL-800",
+      "protocol_family": "ql-g",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8347
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-800"
+        ],
+        "series_code": 52,
+        "model_code": 56,
+        "status_length": 32,
+        "invalidate_bytes": 400,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false,
+        "editor_lite_pids": [
+          8350
+        ]
+      }
+    },
+    {
+      "adapter": "brother_ql",
+      "manufacturer": "Brother",
+      "model": "QL-810W",
+      "protocol_family": "ql-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8348
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-810W",
+          "QL-810Wc"
+        ],
+        "series_code": 52,
+        "model_code": 57,
+        "status_length": 32,
+        "invalidate_bytes": 400,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false,
+        "editor_lite_pids": [
+          8351
+        ]
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "QL-810W"
+        ],
+        "default_password_policy": "brother_prefix_serial5_once",
+        "default_password_hint": "810",
+        "tcp_port": 9100,
+        "series_code": 52,
+        "model_code": 57,
+        "status_length": 32,
+        "invalidate_bytes": 400,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_ql",
+      "manufacturer": "Brother",
+      "model": "QL-820NWB",
+      "protocol_family": "ql-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8349
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-820NWB",
+          "QL-820NWBc"
+        ],
+        "series_code": 52,
+        "model_code": 65,
+        "status_length": 32,
+        "invalidate_bytes": 400,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 52,
+        "model_code": 65,
+        "invalidate_bytes": 400,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "QL-820NWB"
+        ],
+        "default_password_policy": "brother_prefix_serial5_once",
+        "default_password_hint": "820",
+        "tcp_port": 9100,
+        "series_code": 52,
+        "model_code": 65,
+        "status_length": 32,
+        "invalidate_bytes": 400,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_ql",
+      "manufacturer": "Brother",
+      "model": "QL-1060N",
+      "protocol_family": "ql-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8234
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-1060N"
+        ],
+        "series_code": 52,
+        "model_code": 52,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_ql",
+      "manufacturer": "Brother",
+      "model": "QL-1100",
+      "protocol_family": "ql-g",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8359
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-1100",
+          "QL-1100c"
+        ],
+        "series_code": 52,
+        "model_code": 67,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false,
+        "editor_lite_pids": [
+          8361
+        ]
+      }
+    },
+    {
+      "adapter": "brother_ql",
+      "manufacturer": "Brother",
+      "model": "QL-1110NWB",
+      "protocol_family": "ql-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8360
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-1110NWB",
+          "QL-1110NWBc"
+        ],
+        "series_code": 52,
+        "model_code": 68,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 52,
+        "model_code": 68,
+        "invalidate_bytes": 350,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "QL-1110NWB"
+        ],
+        "default_password_policy": "brother_prefix_serial5_once",
+        "default_password_hint": "111",
+        "tcp_port": 9100,
+        "series_code": 52,
+        "model_code": 68,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_ql",
+      "manufacturer": "Brother",
+      "model": "QL-1115NWB",
+      "protocol_family": "ql-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8363
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-1115NWB"
+        ],
+        "series_code": 52,
+        "model_code": 69,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 52,
+        "model_code": 69,
+        "invalidate_bytes": 350,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "QL-1115NWB"
+        ],
+        "default_password_policy": "brother_prefix_serial5_once",
+        "default_password_hint": "111",
+        "tcp_port": 9100,
+        "series_code": 52,
+        "model_code": 69,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_ql2",
+      "manufacturer": "Brother",
+      "model": "QL-2010",
+      "protocol_family": "ql2-bson",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8743
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-2010",
+          "Brother QL-2010"
+        ],
+        "series_code": 68,
+        "model_code": 50,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_ql2",
+      "manufacturer": "Brother",
+      "model": "QL-2110",
+      "protocol_family": "ql2-bson",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8744
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-2110",
+          "Brother QL-2110"
+        ],
+        "series_code": 68,
+        "model_code": 51,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_ql2",
+      "manufacturer": "Brother",
+      "model": "QL-2140NW",
+      "protocol_family": "ql2-bson",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8745
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-2140NW",
+          "Brother QL-2140NW"
+        ],
+        "series_code": 68,
+        "model_code": 52,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_ql2_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "QL-2140NW"
+        ],
+        "default_password_policy": "brother_prefix_serial5_once",
+        "default_password_hint": "111",
+        "tcp_port": 9100,
+        "series_code": 68,
+        "model_code": 52,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": true
+      }
+    },
+    {
+      "adapter": "brother_ql2",
+      "manufacturer": "Brother",
+      "model": "QL-2150NWB",
+      "protocol_family": "ql2-bson",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8746
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-2150NWB",
+          "Brother QL-2150NWB"
+        ],
+        "series_code": 68,
+        "model_code": 53,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 68,
+        "model_code": 53,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_ql2_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "QL-2150NWB"
+        ],
+        "default_password_policy": "brother_prefix_serial5_once",
+        "default_password_hint": "111",
+        "tcp_port": 9100,
+        "series_code": 68,
+        "model_code": 53,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": true
+      }
+    },
+    {
+      "adapter": "brother_ql2",
+      "manufacturer": "Brother",
+      "model": "QL-4110",
+      "protocol_family": "ql2-bson",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8747
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-4110",
+          "Brother QL-4110"
+        ],
+        "series_code": 68,
+        "model_code": 54,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_ql2",
+      "manufacturer": "Brother",
+      "model": "QL-4150NWB",
+      "protocol_family": "ql2-bson",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8748
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "QL-4150NWB",
+          "Brother QL-4150NWB"
+        ],
+        "series_code": 68,
+        "model_code": 55,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 68,
+        "model_code": 55,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_ql2_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "QL-4150NWB"
+        ],
+        "default_password_policy": "brother_prefix_serial5_once",
+        "default_password_hint": "111",
+        "tcp_port": 9100,
+        "series_code": 68,
+        "model_code": 55,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": true
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "RJ-2035B",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8396
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-2035B",
+          "RJ-2035B (203 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "name_filters": [
+          "RJ-2035B"
+        ],
+        "status_command": "\u001b!S",
+        "insecure_rfcomm": false,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "RJ-2055WB",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8397
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-2055WB",
+          "RJ-2055WB (203 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "name_filters": [
+          "RJ-2055WB"
+        ],
+        "status_command": "\u001b!S",
+        "insecure_rfcomm": false,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "RJ-3035B",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8398
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-3035B",
+          "RJ-3035B (203 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "name_filters": [
+          "RJ-3035B"
+        ],
+        "status_command": "\u001b!S",
+        "insecure_rfcomm": false,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "RJ-3055WB",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8399
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-3055WB",
+          "RJ-3055WB (203 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "name_filters": [
+          "RJ-3055WB"
+        ],
+        "status_command": "\u001b!S",
+        "insecure_rfcomm": false,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TD-4420TN",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8385
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4420TN",
+          "TD-4420TN (203 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TD-4520TN",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8386
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4520TN",
+          "TD-4520TN (300 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TD-4650TNWB",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8392
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4650TNWB",
+          "TD-4650TNWB (203 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "name_filters": [
+          "TD-4650TNWB"
+        ],
+        "status_command": "\u001b!S",
+        "insecure_rfcomm": false,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TD-4650TNWBR",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8394
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4650TNWBR",
+          "TD-4650TNWBR (203 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "name_filters": [
+          "TD-4650TNWBR"
+        ],
+        "status_command": "\u001b!S",
+        "insecure_rfcomm": false,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TD-4750TNWB",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8393
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4750TNWB",
+          "TD-4750TNWB (300 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "name_filters": [
+          "TD-4750TNWB"
+        ],
+        "status_command": "\u001b!S",
+        "insecure_rfcomm": false,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TD-4750TNWBR",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8395
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4750TNWBR",
+          "TD-4750TNWBR (300 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "name_filters": [
+          "TD-4750TNWBR"
+        ],
+        "status_command": "\u001b!S",
+        "insecure_rfcomm": false,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TJ-4005DN",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8436
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TJ-4005DN",
+          "TJ-4005DN (203 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TJ-4010TN",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8437
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TJ-4010TN",
+          "TJ-4010TN (203 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TJ-4020TN",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8400
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TJ-4020TN",
+          "TJ-4020TN (203 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TJ-4021TN",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8402
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TJ-4021TN",
+          "TJ-4021TN (203 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TJ-4021TNR",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8404
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TJ-4021TNR",
+          "TJ-4021TNR (203 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TJ-4120TN",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8401
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TJ-4120TN",
+          "TJ-4120TN (300 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TJ-4121TN",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8403
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TJ-4121TN",
+          "TJ-4121TN (300 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TJ-4121TNR",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8405
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TJ-4121TNR",
+          "TJ-4121TNR (300 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TJ-4420TN",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8406
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TJ-4420TN",
+          "TJ-4420TN (203 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TJ-4422TN",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8409
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TJ-4422TN",
+          "TJ-4422TN (203 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TJ-4520TN",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8407
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TJ-4520TN",
+          "TJ-4520TN (300 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TJ-4522TN",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8410
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TJ-4522TN",
+          "TJ-4522TN (300 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TJ-4620TN",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8408
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TJ-4620TN",
+          "TJ-4620TN (600 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TJ-6421TN",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8740
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TJ-6421TN",
+          "TJ-6421TN (203 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_fbpl",
+      "manufacturer": "Brother",
+      "model": "TJ-6521TN",
+      "protocol_family": "fbpl-series43",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8741
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TJ-6521TN",
+          "TJ-6521TN (300 dpi)"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2020",
+      "protocol_family": "td-g-2000",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8277
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2020",
+          "TD-2020A"
+        ],
+        "series_code": 53,
+        "model_code": 51,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2030A",
+      "protocol_family": "td-g-2000",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8438
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2030A"
+        ],
+        "series_code": 53,
+        "model_code": 68,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2120N",
+      "protocol_family": "td-g-2000",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8279
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2120N"
+        ],
+        "series_code": 53,
+        "model_code": 53,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2125N",
+      "protocol_family": "td-g-2000",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8439
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2125N"
+        ],
+        "series_code": 53,
+        "model_code": 69,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2125NWB",
+      "protocol_family": "td-g-2000",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8440
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2125NWB"
+        ],
+        "series_code": 53,
+        "model_code": 70,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 53,
+        "model_code": 70,
+        "invalidate_bytes": 200,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "TD-2125NWB"
+        ],
+        "default_password_policy": "brother_prefix_serial5_once",
+        "default_password_hint": "212",
+        "tcp_port": 9100,
+        "series_code": 53,
+        "model_code": 70,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2130N",
+      "protocol_family": "td-g-2000",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8280
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2130N"
+        ],
+        "series_code": 53,
+        "model_code": 54,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2135N",
+      "protocol_family": "td-g-2000",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8441
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2135N"
+        ],
+        "series_code": 53,
+        "model_code": 71,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2135NWB",
+      "protocol_family": "td-g-2000",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8442
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2135NWB"
+        ],
+        "series_code": 53,
+        "model_code": 72,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 53,
+        "model_code": 72,
+        "invalidate_bytes": 200,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "TD-2135NWB"
+        ],
+        "default_password_policy": "brother_prefix_serial5_once",
+        "default_password_hint": "213",
+        "tcp_port": 9100,
+        "series_code": 53,
+        "model_code": 72,
+        "status_length": 32,
+        "invalidate_bytes": 200,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4000",
+      "protocol_family": "td-g-4000",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8249
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4000"
+        ],
+        "series_code": 53,
+        "model_code": 49,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4100N",
+      "protocol_family": "td-g-4000",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8250
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4100N"
+        ],
+        "series_code": 53,
+        "model_code": 50,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2310D (203 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8708
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2310D (203 dpi)",
+          "TD-2310D"
+        ],
+        "series_code": 53,
+        "model_code": 84,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2310D (300 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8709
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2310D (300 dpi)",
+          "TD-2310D"
+        ],
+        "series_code": 53,
+        "model_code": 85,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2320D (203 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8710
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2320D (203 dpi)",
+          "TD-2320D"
+        ],
+        "series_code": 53,
+        "model_code": 86,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2320D (300 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8711
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2320D (300 dpi)",
+          "TD-2320D"
+        ],
+        "series_code": 53,
+        "model_code": 87,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2320DF (203 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8712
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2320DF (203 dpi)",
+          "TD-2320DF"
+        ],
+        "series_code": 53,
+        "model_code": 88,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2320DF (300 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8713
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2320DF (300 dpi)",
+          "TD-2320DF"
+        ],
+        "series_code": 53,
+        "model_code": 89,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2320DSA (203 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8714
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2320DSA (203 dpi)",
+          "TD-2320DSA"
+        ],
+        "series_code": 53,
+        "model_code": 90,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2320DSA (300 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8715
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2320DSA (300 dpi)",
+          "TD-2320DSA"
+        ],
+        "series_code": 53,
+        "model_code": 97,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2350D (203 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8716
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2350D (203 dpi)",
+          "TD-2350D"
+        ],
+        "series_code": 53,
+        "model_code": 98,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 53,
+        "model_code": 98,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "TD-2350D"
+        ],
+        "default_password_policy": "user_required",
+        "tcp_port": 9100,
+        "series_code": 53,
+        "model_code": 98,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2350D (300 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8717
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2350D (300 dpi)",
+          "TD-2350D"
+        ],
+        "series_code": 53,
+        "model_code": 99,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 53,
+        "model_code": 99,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "TD-2350D"
+        ],
+        "default_password_policy": "user_required",
+        "tcp_port": 9100,
+        "series_code": 53,
+        "model_code": 99,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2350DF (203 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8718
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2350DF (203 dpi)",
+          "TD-2350DF"
+        ],
+        "series_code": 53,
+        "model_code": 100,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 53,
+        "model_code": 100,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "TD-2350DF"
+        ],
+        "default_password_policy": "user_required",
+        "tcp_port": 9100,
+        "series_code": 53,
+        "model_code": 100,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2350DF (300 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8719
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2350DF (300 dpi)",
+          "TD-2350DF"
+        ],
+        "series_code": 53,
+        "model_code": 101,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 53,
+        "model_code": 101,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "TD-2350DF"
+        ],
+        "default_password_policy": "user_required",
+        "tcp_port": 9100,
+        "series_code": 53,
+        "model_code": 101,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2350DSA (203 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8720
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2350DSA (203 dpi)",
+          "TD-2350DSA"
+        ],
+        "series_code": 53,
+        "model_code": 102,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 53,
+        "model_code": 102,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "TD-2350DSA"
+        ],
+        "default_password_policy": "user_required",
+        "tcp_port": 9100,
+        "series_code": 53,
+        "model_code": 102,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2350DSA (300 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8721
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2350DSA (300 dpi)",
+          "TD-2350DSA"
+        ],
+        "series_code": 53,
+        "model_code": 103,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 53,
+        "model_code": 103,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "TD-2350DSA"
+        ],
+        "default_password_policy": "user_required",
+        "tcp_port": 9100,
+        "series_code": 53,
+        "model_code": 103,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2350DFSA (203 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8722
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2350DFSA (203 dpi)",
+          "TD-2350DFSA"
+        ],
+        "series_code": 53,
+        "model_code": 104,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 53,
+        "model_code": 104,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "TD-2350DFSA"
+        ],
+        "default_password_policy": "user_required",
+        "tcp_port": 9100,
+        "series_code": 53,
+        "model_code": 104,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-2350DFSA (300 dpi)",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8723
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-2350DFSA (300 dpi)",
+          "TD-2350DFSA"
+        ],
+        "series_code": 53,
+        "model_code": 105,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 53,
+        "model_code": 105,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "TD-2350DFSA"
+        ],
+        "default_password_policy": "user_required",
+        "tcp_port": 9100,
+        "series_code": 53,
+        "model_code": 105,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4210D",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8434
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4210D"
+        ],
+        "series_code": 53,
+        "model_code": 67,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4410D",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8374
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4410D"
+        ],
+        "series_code": 53,
+        "model_code": 55,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4420DN",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8375
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4420DN",
+          "TD-4420DNFC"
+        ],
+        "series_code": 53,
+        "model_code": 56,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4510D",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8376
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4510D"
+        ],
+        "series_code": 53,
+        "model_code": 57,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4520DN",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8377
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4520DN"
+        ],
+        "series_code": 53,
+        "model_code": 65,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4550DNWB",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8378
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4550DNWB",
+          "TD-4550DNWBFC"
+        ],
+        "series_code": 53,
+        "model_code": 66,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 53,
+        "model_code": 66,
+        "invalidate_bytes": 350,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "TD-4550DNWB"
+        ],
+        "default_password_policy": "brother_prefix_serial5_once",
+        "default_password_hint": "455",
+        "tcp_port": 9100,
+        "series_code": 53,
+        "model_code": 66,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4215D",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8752
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4215D"
+        ],
+        "series_code": 53,
+        "model_code": 106,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4415D",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8753
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4415D"
+        ],
+        "series_code": 53,
+        "model_code": 107,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4425DN",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8755
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4425DN"
+        ],
+        "series_code": 53,
+        "model_code": 109,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4425DNF",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8759
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4425DNF"
+        ],
+        "series_code": 53,
+        "model_code": 113,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4455DNWB",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8757
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4455DNWB"
+        ],
+        "series_code": 53,
+        "model_code": 111,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 53,
+        "model_code": 111,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "TD-4455DNWB"
+        ],
+        "default_password_policy": "user_required",
+        "tcp_port": 9100,
+        "series_code": 53,
+        "model_code": 111,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4525DN",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8756
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4525DN"
+        ],
+        "series_code": 53,
+        "model_code": 110,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4555DNWB",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8758
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4555DNWB"
+        ],
+        "series_code": 53,
+        "model_code": 112,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 53,
+        "model_code": 112,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "TD-4555DNWB"
+        ],
+        "default_password_policy": "user_required",
+        "tcp_port": 9100,
+        "series_code": 53,
+        "model_code": 112,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "TD-4555DNWBF",
+      "protocol_family": "td-g-modern",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8760
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "TD-4555DNWBF"
+        ],
+        "series_code": 53,
+        "model_code": 114,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 53,
+        "model_code": 114,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "TD-4555DNWBF"
+        ],
+        "default_password_policy": "user_required",
+        "tcp_port": 9100,
+        "series_code": 53,
+        "model_code": 114,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-2030",
+      "protocol_family": "rj-g",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8337
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-2030"
+        ],
+        "series_code": 55,
+        "model_code": 54,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 54,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-2031",
+      "protocol_family": "rj-g",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8787
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-2031"
+        ],
+        "series_code": 55,
+        "model_code": 75,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 75,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-2050",
+      "protocol_family": "rj-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8338
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-2050"
+        ],
+        "series_code": 55,
+        "model_code": 55,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 55,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "RJ-2050"
+        ],
+        "default_password_policy": "brother_prefix_serial5_once",
+        "default_password_hint": "205",
+        "tcp_port": 9100,
+        "series_code": 55,
+        "model_code": 55,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-2131",
+      "protocol_family": "rj-g",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8778
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "RJ-2131"
+        ],
+        "series_code": 55,
+        "model_code": 76,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 76,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-2140",
+      "protocol_family": "rj-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8339
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-2140"
+        ],
+        "series_code": 55,
+        "model_code": 56,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "RJ-2140"
+        ],
+        "default_password_policy": "brother_prefix_serial5_once",
+        "default_password_hint": "214",
+        "tcp_port": 9100,
+        "series_code": 55,
+        "model_code": 56,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-2150",
+      "protocol_family": "rj-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8340
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-2150"
+        ],
+        "series_code": 55,
+        "model_code": 57,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 57,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "RJ-2150"
+        ],
+        "default_password_policy": "brother_prefix_serial5_once",
+        "default_password_hint": "215",
+        "tcp_port": 9100,
+        "series_code": 55,
+        "model_code": 57,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-3050",
+      "protocol_family": "rj-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8296
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-3050"
+        ],
+        "series_code": 55,
+        "model_code": 51,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 51,
+        "invalidate_bytes": 350,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "RJ-3050"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "00000000",
+        "tcp_port": 9100,
+        "series_code": 55,
+        "model_code": 51,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-3050Ai",
+      "protocol_family": "rj-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8353
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-3050Ai"
+        ],
+        "series_code": 55,
+        "model_code": 65,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 65,
+        "invalidate_bytes": 350,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "RJ-3050Ai"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "00000000",
+        "tcp_port": 9100,
+        "series_code": 55,
+        "model_code": 65,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-3150",
+      "protocol_family": "rj-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8297
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-3150"
+        ],
+        "series_code": 55,
+        "model_code": 52,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 52,
+        "invalidate_bytes": 350,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "RJ-3150"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "00000000",
+        "tcp_port": 9100,
+        "series_code": 55,
+        "model_code": 52,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-3150Ai",
+      "protocol_family": "rj-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8354
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-3150Ai"
+        ],
+        "series_code": 55,
+        "model_code": 66,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 66,
+        "invalidate_bytes": 350,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "RJ-3150Ai"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "00000000",
+        "tcp_port": 9100,
+        "series_code": 55,
+        "model_code": 66,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-3230B",
+      "protocol_family": "rj-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8411
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-3230B"
+        ],
+        "series_code": 55,
+        "model_code": 69,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 69,
+        "invalidate_bytes": 350,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-3235B",
+      "protocol_family": "rj-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8761
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-3235B"
+        ],
+        "series_code": 55,
+        "model_code": 71,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 71,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-3250WB",
+      "protocol_family": "rj-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8412
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-3250WB"
+        ],
+        "series_code": 55,
+        "model_code": 70,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 70,
+        "invalidate_bytes": 350,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "RJ-3250WB"
+        ],
+        "default_password_policy": "user_required",
+        "tcp_port": 9100,
+        "series_code": 55,
+        "model_code": 70,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-3255WB",
+      "protocol_family": "rj-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8762
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-3255WB"
+        ],
+        "series_code": 55,
+        "model_code": 72,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 72,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "RJ-3255WB"
+        ],
+        "default_password_policy": "user_required",
+        "tcp_port": 9100,
+        "series_code": 55,
+        "model_code": 72,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-4030",
+      "protocol_family": "rj-g",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8261
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-4030"
+        ],
+        "series_code": 55,
+        "model_code": 49,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 49,
+        "invalidate_bytes": 350,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-4030Ai",
+      "protocol_family": "rj-g",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8335
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-4030Ai"
+        ],
+        "series_code": 55,
+        "model_code": 53,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 53,
+        "invalidate_bytes": 350,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-4040",
+      "protocol_family": "rj-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8262
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-4040"
+        ],
+        "series_code": 55,
+        "model_code": 50,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-4230B",
+      "protocol_family": "rj-g",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8369
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-4230B"
+        ],
+        "series_code": 55,
+        "model_code": 67,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 67,
+        "invalidate_bytes": 350,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-4235B",
+      "protocol_family": "rj-g",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8763
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-4235B"
+        ],
+        "series_code": 55,
+        "model_code": 73,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 73,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-4250WB",
+      "protocol_family": "rj-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8370
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-4250WB"
+        ],
+        "series_code": 55,
+        "model_code": 68,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 68,
+        "invalidate_bytes": 350,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "RJ-4250WB"
+        ],
+        "default_password_policy": "brother_prefix_serial5_once",
+        "default_password_hint": "425",
+        "tcp_port": 9100,
+        "series_code": 55,
+        "model_code": 68,
+        "status_length": 32,
+        "invalidate_bytes": 350,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_tdrj",
+      "manufacturer": "Brother",
+      "model": "RJ-4255WB",
+      "protocol_family": "rj-g",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8764
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "RJ-4255WB"
+        ],
+        "series_code": 55,
+        "model_code": 74,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "status_command": "1B 69 53",
+        "insecure_rfcomm": false,
+        "series_code": 55,
+        "model_code": 74,
+        "invalidate_bytes": 661,
+        "has_page_counter": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_snmp_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "RJ-4255WB"
+        ],
+        "default_password_policy": "user_required",
+        "tcp_port": 9100,
+        "series_code": 55,
+        "model_code": 74,
+        "status_length": 32,
+        "invalidate_bytes": 661,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "brother_vc500w",
+      "manufacturer": "Brother",
+      "model": "VC-500W",
+      "protocol_family": "vc-zink",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1273,
+        "pids": [
+          8368
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "VC-500W",
+          "Brother VC-500W"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\BrotherVC-500W0385"
+        ],
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "wifi_direct": {
+        "protocol": "brother_vc500w_tcp9100",
+        "ssid_prefixes": [
+          "Brother VC-500W",
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "Brother VC-500W"
+        ],
+        "default_password_policy": "open",
+        "fallback_ip": [
+          192,
+          168,
+          0,
+          1
+        ],
+        "tcp_port": 9100,
+        "supports_tape_feed": false,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-Z5000",
+      "protocol_family": "esclw_l4_78b",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-Z5000"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-Z50000014"
+        ],
+        "status_length": 78,
+        "uses_ownership_lock": true,
+        "has_page_counter": true,
+        "supports_device_settings": true
+      },
+      "wifi_direct": {
+        "protocol": "epson_tprt_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "LW-Z5000",
+          "Z5000"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "12345678",
+        "tcp_port": 9100,
+        "status_length": 78,
+        "supports_tape_feed": true,
+        "supports_device_settings": true,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-Z5010",
+      "protocol_family": "esclw_l4_78b",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-Z5010"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-Z50109015"
+        ],
+        "status_length": 78,
+        "uses_ownership_lock": true,
+        "has_page_counter": true,
+        "supports_device_settings": true
+      },
+      "wifi_direct": {
+        "protocol": "epson_tprt_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "LW-Z5010",
+          "Z5010"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "12345678",
+        "tcp_port": 9100,
+        "status_length": 78,
+        "supports_tape_feed": true,
+        "supports_device_settings": true,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-1000P",
+      "protocol_family": "esclw_l3_20b",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-1000P"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-1000P2D31"
+        ],
+        "status_length": 20,
+        "uses_ownership_lock": true,
+        "has_page_counter": true,
+        "supports_device_settings": false
+      },
+      "wifi_direct": {
+        "protocol": "epson_tprt_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "LW-1000P"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "12345678",
+        "tcp_port": 9100,
+        "status_length": 20,
+        "supports_tape_feed": true,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "OK1000P",
+      "protocol_family": "esclw_l3_20b",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "OK1000P"
+        ],
+        "status_length": 20,
+        "uses_ownership_lock": true,
+        "has_page_counter": true,
+        "supports_device_settings": false
+      },
+      "wifi_direct": {
+        "protocol": "epson_tprt_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "OK1000P"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "12345678",
+        "tcp_port": 9100,
+        "status_length": 20,
+        "supports_tape_feed": true,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-PX800",
+      "protocol_family": "esclw_l3_20b",
+      "requires_local_agent": false,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-PX800"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-PX8006F11"
+        ],
+        "status_length": 20,
+        "uses_ownership_lock": true,
+        "has_page_counter": true,
+        "supports_device_settings": false
+      },
+      "wifi_direct": {
+        "protocol": "epson_tprt_tcp9100",
+        "ssid_prefixes": [
+          "DIRECT-"
+        ],
+        "ssid_model_tokens": [
+          "LW-PX800"
+        ],
+        "default_password_policy": "fixed_once",
+        "default_password_hint": "12345678",
+        "tcp_port": 9100,
+        "status_length": 20,
+        "supports_tape_feed": true,
+        "supports_device_settings": false,
+        "supports_cancel": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-Z900",
+      "protocol_family": "esclw_20b_z900",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-Z900"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-Z90017F0"
+        ],
+        "status_length": 20,
+        "uses_ownership_lock": true,
+        "has_page_counter": true,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-PX900",
+      "protocol_family": "esclw_20b_z900",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-PX900"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-PX900AF42"
+        ],
+        "status_length": 20,
+        "uses_ownership_lock": true,
+        "has_page_counter": true,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-600P",
+      "protocol_family": "esclw_l1_8b",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-600P"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-600P6D3D"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "name_filters": [
+          "LW-600P",
+          "LW-600P@"
+        ],
+        "status_command": "Q",
+        "insecure_rfcomm": false,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-PX400",
+      "protocol_family": "esclw_l1_8b",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-PX400"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-PX4006CD1"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "name_filters": [
+          "LW-PX400",
+          "LW-PX400@"
+        ],
+        "status_command": "Q",
+        "insecure_rfcomm": false,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "OK600P",
+      "protocol_family": "esclw_l1_8b",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "OK600P"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "name_filters": [
+          "OK600P",
+          "OK600P@"
+        ],
+        "status_command": "Q",
+        "insecure_rfcomm": false,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-C410",
+      "protocol_family": "esclw_l1_8b",
+      "requires_local_agent": true,
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "name_filters": [
+          "LW-C410",
+          "LW-C410@"
+        ],
+        "status_command": "Q",
+        "insecure_rfcomm": false,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-Z710",
+      "protocol_family": "esclw_l1_8b",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-Z710"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-Z7104690"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      },
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "name_filters": [
+          "LW-Z710",
+          "LW-Z710@"
+        ],
+        "status_command": "Q",
+        "insecure_rfcomm": false,
+        "has_page_counter": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-700",
+      "protocol_family": "esclw_l1_8b",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-700"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-700BD92"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "K-Sun",
+      "model": "2020LSTB",
+      "protocol_family": "esclw_l1_8b",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 5197,
+        "pids": [
+          8210
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "LABELShop(R) GR",
+          "2020LSTB"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\K-SUNLABELShop(R)_GR0659"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "OK730",
+      "protocol_family": "esclw_l1_8b",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "OK730"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-K740",
+      "protocol_family": "esclw_l1_8b",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-K740"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-K7402896"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-900P",
+      "protocol_family": "esclw_l1_8b",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-900P"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-900P793E"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "K-Sun",
+      "model": "PEARLabel 360",
+      "protocol_family": "esclw_l1_8b",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 5197,
+        "pids": [
+          8211
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PEARLabel 360"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\K-SUNPEARLabel_360A4E6"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "OK900P",
+      "protocol_family": "esclw_l1_8b",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "OK900P"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "K-Sun",
+      "model": "PEARLabel 270",
+      "protocol_family": "esclw_l1_8b",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 5197,
+        "pids": [
+          8212
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PEARLabel 270"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\K-SUNPEARLabel_270F4B6"
+        ],
+        "status_length": 8,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-Z700",
+      "protocol_family": "esclw_20b_nospeed",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-Z700"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-Z700D491"
+        ],
+        "status_length": 20,
+        "uses_ownership_lock": true,
+        "has_page_counter": true,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-PX700",
+      "protocol_family": "esclw_20b_nospeed",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-PX700"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-PX7006C21"
+        ],
+        "status_length": 20,
+        "uses_ownership_lock": true,
+        "has_page_counter": true,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-K600",
+      "protocol_family": "esclw_20b_nospeed",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-K600"
+        ],
+        "status_length": 20,
+        "uses_ownership_lock": true,
+        "has_page_counter": true,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-PX750",
+      "protocol_family": "esclw_20b_nospeed",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-PX750"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-PX7503C22"
+        ],
+        "status_length": 20,
+        "uses_ownership_lock": true,
+        "has_page_counter": true,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-C610",
+      "protocol_family": "esclw_l5_bt2_ble",
+      "requires_local_agent": true,
+      "bluetooth_classic": {
+        "spp_uuid": "00001101-0000-1000-8000-00805F9B34FB",
+        "name_filters": [
+          "LW-C610",
+          "LW-C610@"
+        ],
+        "status_command": "I",
+        "insecure_rfcomm": false,
+        "has_page_counter": true
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-C630",
+      "protocol_family": "esclw_l5_bt2_ble",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-C630"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-C630B8C7"
+        ],
+        "status_length": 22,
+        "uses_ownership_lock": true,
+        "has_page_counter": true,
+        "supports_device_settings": false
+      },
+      "ble": {
+        "protocol": "epson_dsps",
+        "service_uuid": "0783b03e-8535-b5a0-7140-a304d2495cb7",
+        "tx_uuid": "0783b03e-8535-b5a0-7140-a304d2495cba",
+        "rx_uuid": "0783b03e-8535-b5a0-7140-a304d2495cb8",
+        "flow_control_uuid": "0783b03e-8535-b5a0-7140-a304d2495cb9",
+        "cccd_uuid": "00002902-0000-1000-8000-00805f9b34fb",
+        "mtu_request": 247,
+        "name_filters": [
+          "LW-C630",
+          "LW-C630@"
+        ],
+        "status_command": "I",
+        "status_length": 22,
+        "speed_type": 0,
+        "has_page_counter": true
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-Z730",
+      "protocol_family": "esclw_l5_bt2_ble",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-Z730"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-Z7302491"
+        ],
+        "status_length": 22,
+        "uses_ownership_lock": true,
+        "has_page_counter": true,
+        "supports_device_settings": false
+      },
+      "ble": {
+        "protocol": "epson_dsps",
+        "service_uuid": "0783b03e-8535-b5a0-7140-a304d2495cb7",
+        "tx_uuid": "0783b03e-8535-b5a0-7140-a304d2495cba",
+        "rx_uuid": "0783b03e-8535-b5a0-7140-a304d2495cb8",
+        "flow_control_uuid": "0783b03e-8535-b5a0-7140-a304d2495cb9",
+        "cccd_uuid": "00002902-0000-1000-8000-00805f9b34fb",
+        "mtu_request": 247,
+        "name_filters": [
+          "LW-Z730",
+          "LW-Z730@"
+        ],
+        "status_command": "I",
+        "status_length": 22,
+        "speed_type": 0,
+        "has_page_counter": true
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "LW-C650",
+      "protocol_family": "esclw_l5_bt2_ble",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "LW-C650"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONLW-C65018C4"
+        ],
+        "status_length": 22,
+        "uses_ownership_lock": true,
+        "has_page_counter": true,
+        "supports_device_settings": false
+      },
+      "ble": {
+        "protocol": "epson_dsps",
+        "service_uuid": "0783b03e-8535-b5a0-7140-a304d2495cb7",
+        "tx_uuid": "0783b03e-8535-b5a0-7140-a304d2495cba",
+        "rx_uuid": "0783b03e-8535-b5a0-7140-a304d2495cb8",
+        "flow_control_uuid": "0783b03e-8535-b5a0-7140-a304d2495cb9",
+        "cccd_uuid": "00002902-0000-1000-8000-00805f9b34fb",
+        "mtu_request": 247,
+        "name_filters": [
+          "LW-C650",
+          "LW-C650@"
+        ],
+        "status_command": "I",
+        "status_length": 22,
+        "speed_type": 1,
+        "has_page_counter": true
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "Epson",
+      "model": "Pro100",
+      "protocol_family": "esclw_l2_pro100_12b",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 1208,
+        "pids": [
+          1797,
+          1796
+        ],
+        "requires_disambiguation": true,
+        "device_id_models": [
+          "Pro100"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\EPSONPro1005F29"
+        ],
+        "status_length": 12,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    },
+    {
+      "adapter": "epson_labelworks",
+      "manufacturer": "K-Sun",
+      "model": "PEARLabel 400iXL",
+      "protocol_family": "esclw_l2_pro100_12b",
+      "requires_local_agent": true,
+      "usb": {
+        "vid": 5197,
+        "pids": [
+          8213
+        ],
+        "requires_disambiguation": false,
+        "device_id_models": [
+          "PEARLabel 400iXL"
+        ],
+        "hardware_ids": [
+          "USBPRINT\\K-SUNPEARLabel_400iXA9F8"
+        ],
+        "status_length": 12,
+        "uses_ownership_lock": false,
+        "has_page_counter": false,
+        "supports_device_settings": false
+      }
+    }
+  ]
+}
